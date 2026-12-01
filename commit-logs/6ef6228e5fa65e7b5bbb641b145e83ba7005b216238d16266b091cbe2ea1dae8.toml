@@ -7,3 +7,13 @@ branch = "sshKeyGen_HT-BETA"
 sha = "c0a15e68564cf93f1fc199938f5280a5c7c79afe"
 message = "sshKeyGen-1.0.0 GitIdentities plan: a tutorial to get your keys and accounts organised, and doctor guiding them into the UniversalKey"
 authored_at = "2026-12-01T23:23:28+01:00"
+
+[[published]]
+entry = 12
+repository = ".dev"
+sha = "c0a15e68564cf93f1fc199938f5280a5c7c79afe"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-01T22:23:55+00:00"
+remote_commit = "c0a15e68564cf93f1fc199938f5280a5c7c79afe"
+observed_at = "2026-12-01T22:23:55+00:00"

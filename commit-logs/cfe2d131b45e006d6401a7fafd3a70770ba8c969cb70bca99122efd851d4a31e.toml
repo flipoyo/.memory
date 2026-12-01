@@ -1,0 +1,29 @@
+[[commit]]
+entry = 14
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "21b0b6795b3806785778a9c69e453de5a10fd680"
+message = "sshKeyGen-1.0.0 implement now runs one worker per lane in parallel, each in its own worktree, under one orchestrator\nGitIdentities is planned in lanes, waves and gates, with the decisions that unlock them"
+authored_at = "2026-12-01T23:45:33+01:00"
+
+[[commit]]
+entry = 14
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "673201ed35dccf62885718cd546c1771c4e7726d"
+message = "sshKeyGen-1.0.0 implement now runs one worker per lane in parallel, each in its own worktree, under one orchestrator\nGitIdentities is planned in lanes, waves and gates, with the decisions that unlock them"
+authored_at = "2026-12-01T23:45:33+01:00"
+
+[[commit]]
+entry = 14
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "05ea60a14b3fd1512dccd11914a254e25981f006"
+message = "sshKeyGen-1.0.0 implement now runs one worker per lane in parallel, each in its own worktree, under one orchestrator\nGitIdentities is planned in lanes, waves and gates, with the decisions that unlock them"
+authored_at = "2026-12-01T23:45:33+01:00"
