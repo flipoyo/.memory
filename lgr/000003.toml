@@ -1,0 +1,22 @@
+[entry]
+seq = 3
+prev = "sha256:2d4452b2b1409a12eb20af7d279efdd64d258331bfd1952a22c521ec31b7f761"
+recorded_at = "2026-12-01T12:44:03Z"
+command = "checkout"
+argv = [
+    "checkout",
+    "HT-BETA",
+]
+state_id = "state(c4534d86f93caa52e5292951bf2b382b1a3ca3d5a7547063a4e772ddbf073ad1)"
+state_dir = "state"
+outcome = "ok"
+commit_log = ""
+entry_hash = "sha256:faf629350b9ed5e437972a6f85b750c6c1676240ec83b3489790f06631b52c94"
+environment = "env(dd029dbd3f36bd94d791a9a2c7e98a1fe6a74201489b0aacf3ebb815c17781a7)"
+
+[entry.toolchain]
+cgitsync = "8.16.2"
+dvc = "none"
+git = "git version 2.53.0"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
