@@ -1,0 +1,23 @@
+[entry]
+seq = 2
+prev = "sha256:8573021ebb721a73afbcf4f0584e1967591bf3299841426108cd4d7e888e55ce"
+recorded_at = "2026-12-01T13:27:37Z"
+command = "branch"
+argv = [
+    "branch",
+    "create",
+    "HT-BETA",
+]
+state_id = "state(23c2f9f0095745089f2aa38955e1dcfb918f85e5c4d8078135411a865f056f97)"
+state_dir = "state"
+outcome = "ok"
+commit_log = ""
+entry_hash = "sha256:75867a1e355724561bafa152c20eb73615cc8b00a34a07b7f6c38005e724c18e"
+environment = "env(ba8ce2c15fcc20ea981d26513771095d52cea1c4397062c168a91e8c815c1920)"
+
+[entry.toolchain]
+cgitsync = "8.16.2"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
