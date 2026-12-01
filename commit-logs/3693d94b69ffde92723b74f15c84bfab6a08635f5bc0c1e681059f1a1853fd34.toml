@@ -7,3 +7,13 @@ branch = "adminSys_HT-BETA"
 sha = "a978e1f3510f4571d0bbe6b54af1ae67db1f9983"
 message = "adminSys-0.1.6 AsPackage: plan the work as parallel lanes behind a contract step\nReplace milestones M1-M5 with C0, two waves of file-owning lanes and three joins\nOnly D7 blocks the contract; each other decision blocks only its lane"
 authored_at = "2026-12-02T00:07:25+01:00"
+
+[[published]]
+entry = 11
+repository = ".dev"
+sha = "a978e1f3510f4571d0bbe6b54af1ae67db1f9983"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-01T23:07:49+00:00"
+remote_commit = "a978e1f3510f4571d0bbe6b54af1ae67db1f9983"
+observed_at = "2026-12-01T23:07:49+00:00"
