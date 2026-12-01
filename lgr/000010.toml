@@ -1,0 +1,23 @@
+[entry]
+seq = 10
+prev = "sha256:59de1496d27916e4afacb3aee6b387d6b8f81548478e3e74d0d89048950a3d95"
+recorded_at = "2026-12-01T23:07:26Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "adminSys-0.1.6 AsPackage: plan the work as parallel lanes behind a contract step\nReplace milestones M1-M5 with C0, two waves of file-owning lanes and three joins\nOnly D7 blocks the contract; each other decision blocks only its lane",
+]
+state_id = "state(3693d94b69ffde92723b74f15c84bfab6a08635f5bc0c1e681059f1a1853fd34)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:fbe28edd2a27cd7e231b1b68ac8a97d25b6c72f038b814eac687ab99fa50f3cc"
+entry_hash = "sha256:1e7d8a7774926c9f431487df85acccf5f516468dd846d181a498b4181952a89e"
+environment = "env(ad8a19402198c2ea15498f0e9a7713454aba3e9b2f6bef15049e660f06159f9c)"
+
+[entry.toolchain]
+cgitsync = "8.16.2"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

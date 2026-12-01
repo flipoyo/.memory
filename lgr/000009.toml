@@ -1,0 +1,22 @@
+[entry]
+seq = 9
+prev = "sha256:8c0bcacc0463104e48514255d4452cc83bbb394ed94c4186f7a814aaad137940"
+recorded_at = "2026-12-01T21:19:24Z"
+command = "clone"
+argv = [
+    "bootstrap",
+    ".config/as-dev-beta.cgs",
+]
+state_id = "state(98bc0a1b4e60710b4c088ba544ed4d60a7df5317b2bae7c00f963c5480f2bbab)"
+state_dir = "state"
+outcome = "ok"
+commit_log = ""
+entry_hash = "sha256:59de1496d27916e4afacb3aee6b387d6b8f81548478e3e74d0d89048950a3d95"
+environment = "env(4c70d17b567a37a4829d20b5281c2054a364814542fbca096a0a0296148b5140)"
+
+[entry.toolchain]
+cgitsync = "8.16.2"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
