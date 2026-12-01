@@ -1,0 +1,29 @@
+[[commit]]
+entry = 17
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "99294d1f1126572b2abf650a4a2ffbc8a24cf504"
+message = "sshKeyGen-1.0.0 update agent: pull the shared mounts that are behind and re-derive the fill-ins, digest and orders from what changed"
+authored_at = "2026-12-01T23:56:40+01:00"
+
+[[commit]]
+entry = 17
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "d3e8c28ba046661b2e255ea670565fe9d26c86d8"
+message = "sshKeyGen-1.0.0 update agent: pull the shared mounts that are behind and re-derive the fill-ins, digest and orders from what changed"
+authored_at = "2026-12-01T23:56:40+01:00"
+
+[[commit]]
+entry = 17
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "ff1987c51c74e4f04dec9197d221dee37f870d07"
+message = "sshKeyGen-1.0.0 update agent: pull the shared mounts that are behind and re-derive the fill-ins, digest and orders from what changed"
+authored_at = "2026-12-01T23:56:40+01:00"

@@ -27,3 +27,33 @@ branch = "sshKeyGen_HT-BETA"
 sha = "05ea60a14b3fd1512dccd11914a254e25981f006"
 message = "sshKeyGen-1.0.0 implement now runs one worker per lane in parallel, each in its own worktree, under one orchestrator\nGitIdentities is planned in lanes, waves and gates, with the decisions that unlock them"
 authored_at = "2026-12-01T23:45:33+01:00"
+
+[[published]]
+entry = 15
+repository = ".localSpec"
+sha = "21b0b6795b3806785778a9c69e453de5a10fd680"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-01T22:46:03+00:00"
+remote_commit = "21b0b6795b3806785778a9c69e453de5a10fd680"
+observed_at = "2026-12-01T22:46:03+00:00"
+
+[[published]]
+entry = 15
+repository = ".dev"
+sha = "673201ed35dccf62885718cd546c1771c4e7726d"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-01T22:46:03+00:00"
+remote_commit = "673201ed35dccf62885718cd546c1771c4e7726d"
+observed_at = "2026-12-01T22:46:03+00:00"
+
+[[published]]
+entry = 15
+repository = ".claude"
+sha = "05ea60a14b3fd1512dccd11914a254e25981f006"
+remote = "github:flipoyo/.claude"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-01T22:46:03+00:00"
+remote_commit = "05ea60a14b3fd1512dccd11914a254e25981f006"
+observed_at = "2026-12-01T22:46:03+00:00"

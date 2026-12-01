@@ -1,0 +1,23 @@
+[entry]
+seq = 17
+prev = "sha256:f4ecbef4f5ff68d41c7e2c174c017375de7f38b5053c7ffeaafeec1cb9ac6421"
+recorded_at = "2026-12-01T22:56:40Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "sshKeyGen-1.0.0 update agent: pull the shared mounts that are behind and re-derive the fill-ins, digest and orders from what changed",
+]
+state_id = "state(1033325ea7accce3bc488d8aa14a436cba58e5e6a5ea5f128f3c827a063ed5e3)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:693213a7ed5630d4eb07f08c8ed68b5f49e30d9cde987247903088da71d06bc2"
+entry_hash = "sha256:b329524074af05978a47e22f3db5828a4a949ca8396715be8f088ec1e4529393"
+environment = "env(24d27fa896c74477e0699d542339f9ae10368f508b8fb8322daabc453a4a8458)"
+
+[entry.toolchain]
+cgitsync = "8.16.2"
+dvc = "none"
+git = "git version 2.53.0"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
