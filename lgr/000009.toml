@@ -1,0 +1,23 @@
+[entry]
+seq = 9
+prev = "sha256:f8103448417e38df9bd1d9697bf1244b24bbef0c8f333dde7a2923b8d868248c"
+recorded_at = "2026-12-01T14:45:00Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "sshKeyGen-1.0.0 the package is now sshKeyGen and the command genkey, use of  UniversalKey in ~/.cgs/.ukey\nImports, error names and the test-profile variable change; move an existing file once, its bytes are unchanged\ngenkey now opens and grows files of every level atCGS writes, tested on files from atCGS and from genkey 0.4.3",
+]
+state_id = "state(d5b142fc1bf142222a0ff5ee5b63adfea9f223ec90608d4751a9001cc7661451)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:fb8da2106e7f846cb731adb004893924578fa295611a489aa1b1c94a11e93a0c"
+entry_hash = "sha256:da8d8bd9602c094145e35ff363dfa758769b2107f661c3b5b339ef0206bf4cf4"
+environment = "env(f0adf86c521edb2630ea34a80acac0a1d718ea86dff68a30f2fedc486e2d61c1)"
+
+[entry.toolchain]
+cgitsync = "8.16.2"
+dvc = "none"
+git = "git version 2.53.0"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
