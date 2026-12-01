@@ -1,0 +1,39 @@
+[[commit]]
+entry = 35
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "cgs_HT-BETA"
+sha = "c05d40bb15c4447a70910d8a9dd349adf862b3e5"
+message = "cgs-1.14.0 atCGS on HT-BETA with the agentic layout of ComplexGitSync: pyproject atcgs and pixi run cgs, workspace .config/cgs-dev-beta.cgs, one environment pinning ComplexGitSync HT-BETA, CGS-ALPHA retired\nGLYPH becomes UniversalKey as in sshKeyGen: ~/.cgs/.ukey/<uid>.ukey and ATCGS_UKEYS, same bytes, old file moved once; generate-ukey\nDocs checked by test_docs and check-spectree; private bump-version, specs, digest and DevTickets in .agent/.local; plain SemVer from here"
+authored_at = "2026-12-02T00:21:14+01:00"
+
+[[commit]]
+entry = 35
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "cgs_HT-BETA"
+sha = "57228dc61a9852256c01ba58e2d08522f053b767"
+message = "cgs-1.14.0 atCGS on HT-BETA with the agentic layout of ComplexGitSync: pyproject atcgs and pixi run cgs, workspace .config/cgs-dev-beta.cgs, one environment pinning ComplexGitSync HT-BETA, CGS-ALPHA retired\nGLYPH becomes UniversalKey as in sshKeyGen: ~/.cgs/.ukey/<uid>.ukey and ATCGS_UKEYS, same bytes, old file moved once; generate-ukey\nDocs checked by test_docs and check-spectree; private bump-version, specs, digest and DevTickets in .agent/.local; plain SemVer from here"
+authored_at = "2026-12-02T00:21:14+01:00"
+
+[[commit]]
+entry = 35
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "cgs_HT-BETA"
+sha = "8e720da20c65b56903ce371544004d17ceec16fa"
+message = "cgs-1.14.0 atCGS on HT-BETA with the agentic layout of ComplexGitSync: pyproject atcgs and pixi run cgs, workspace .config/cgs-dev-beta.cgs, one environment pinning ComplexGitSync HT-BETA, CGS-ALPHA retired\nGLYPH becomes UniversalKey as in sshKeyGen: ~/.cgs/.ukey/<uid>.ukey and ATCGS_UKEYS, same bytes, old file moved once; generate-ukey\nDocs checked by test_docs and check-spectree; private bump-version, specs, digest and DevTickets in .agent/.local; plain SemVer from here"
+authored_at = "2026-12-02T00:21:14+01:00"
+
+[[commit]]
+entry = 35
+repository = "cgs"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "27a6ba0ea0181c394bec42decfb5aff080c01cd0"
+message = "cgs-1.14.0 atCGS on HT-BETA with the agentic layout of ComplexGitSync: pyproject atcgs and pixi run cgs, workspace .config/cgs-dev-beta.cgs, one environment pinning ComplexGitSync HT-BETA, CGS-ALPHA retired\nGLYPH becomes UniversalKey as in sshKeyGen: ~/.cgs/.ukey/<uid>.ukey and ATCGS_UKEYS, same bytes, old file moved once; generate-ukey\nDocs checked by test_docs and check-spectree; private bump-version, specs, digest and DevTickets in .agent/.local; plain SemVer from here"
+authored_at = "2026-12-02T00:21:14+01:00"

@@ -1,0 +1,23 @@
+[entry]
+seq = 35
+prev = "sha256:871206d789cb1e0f2c0957f2162c37c08f8f8bbc31ffbac443b41cb5a0527d4e"
+recorded_at = "2026-12-01T23:21:14Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "cgs-1.14.0 atCGS on HT-BETA with the agentic layout of ComplexGitSync: pyproject atcgs and pixi run cgs, workspace .config/cgs-dev-beta.cgs, one environment pinning ComplexGitSync HT-BETA, CGS-ALPHA retired\nGLYPH becomes UniversalKey as in sshKeyGen: ~/.cgs/.ukey/<uid>.ukey and ATCGS_UKEYS, same bytes, old file moved once; generate-ukey\nDocs checked by test_docs and check-spectree; private bump-version, specs, digest and DevTickets in .agent/.local; plain SemVer from here",
+]
+state_id = "state(f2c63b0a22d017517e9a5eb7abab6f28fe3e5fd072433385d1fd6ed52df6aff2)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:99b2506358a1db3ff2769be21a8d65814756c18f0d6a106f9911c407aee0f56c"
+entry_hash = "sha256:fc68737372203f76bb4d167eab8f46b87581d97ad1496c353c72477cdde17ac5"
+environment = "env(398bb35a5c049f84b389de93748554339288a7410de7d160f7f8aec044688061)"
+
+[entry.toolchain]
+cgitsync = "8.18.1"
+dvc = "none"
+git = "git version 2.53.0"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
