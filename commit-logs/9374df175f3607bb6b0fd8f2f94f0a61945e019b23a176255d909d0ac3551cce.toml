@@ -1,0 +1,9 @@
+[[commit]]
+entry = 7
+repository = "sshKeyGen"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "4bb187198d3852a1744f7cbd42da1219cd72ebb8"
+message = "sshKeyGen-1.0.0 the package is now sshKeyGen and the command genkey, use of  UniversalKey in ~/.cgs/.ukey\nImports, error names and the test-profile variable change; move an existing file once, its bytes are unchanged\ngenkey now opens and grows files of every level atCGS writes, tested on files from atCGS and from genkey 0.4.3"
+authored_at = "2026-12-01T15:40:59+01:00"
