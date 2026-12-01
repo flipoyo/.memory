@@ -27,3 +27,23 @@ branch = "CGS-ALPHA"
 sha = "9b9974dac4d4ea594bc5d55599135a11f689d645"
 message = "cgs-1.9.1-alpha user README around MOLONARI; TUTOS register, twin, subtwins; operator guide"
 authored_at = "2026-11-05T20:38:09+01:00"
+
+[[published]]
+entry = 36
+repository = ".dev"
+sha = "747b2d3b77c91b5f9a5f162f1a6340af865d5921"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/cgs_HT-BETA"
+at = "2026-12-01T23:31:01+00:00"
+remote_commit = "039a50c0fec195f9bef5b75ce8f9c73cdbba7255"
+observed_at = "2026-12-01T23:31:01+00:00"
+
+[[published]]
+entry = 36
+repository = "cgs"
+sha = "9b9974dac4d4ea594bc5d55599135a11f689d645"
+remote = "github:flipoyo/atCGS"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-01T23:31:01+00:00"
+remote_commit = "bf54071eb59d31d3136c78a91917120e755ddff1"
+observed_at = "2026-12-01T23:31:01+00:00"

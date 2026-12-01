@@ -37,3 +37,43 @@ branch = "HT-BETA"
 sha = "27a6ba0ea0181c394bec42decfb5aff080c01cd0"
 message = "cgs-1.14.0 atCGS on HT-BETA with the agentic layout of ComplexGitSync: pyproject atcgs and pixi run cgs, workspace .config/cgs-dev-beta.cgs, one environment pinning ComplexGitSync HT-BETA, CGS-ALPHA retired\nGLYPH becomes UniversalKey as in sshKeyGen: ~/.cgs/.ukey/<uid>.ukey and ATCGS_UKEYS, same bytes, old file moved once; generate-ukey\nDocs checked by test_docs and check-spectree; private bump-version, specs, digest and DevTickets in .agent/.local; plain SemVer from here"
 authored_at = "2026-12-02T00:21:14+01:00"
+
+[[published]]
+entry = 36
+repository = ".localSpec"
+sha = "c05d40bb15c4447a70910d8a9dd349adf862b3e5"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/cgs_HT-BETA"
+at = "2026-12-01T23:31:01+00:00"
+remote_commit = "a44da14350990182cd7c51aeae3b454f615b2fa1"
+observed_at = "2026-12-01T23:31:01+00:00"
+
+[[published]]
+entry = 36
+repository = ".dev"
+sha = "57228dc61a9852256c01ba58e2d08522f053b767"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/cgs_HT-BETA"
+at = "2026-12-01T23:31:01+00:00"
+remote_commit = "039a50c0fec195f9bef5b75ce8f9c73cdbba7255"
+observed_at = "2026-12-01T23:31:01+00:00"
+
+[[published]]
+entry = 36
+repository = ".claude"
+sha = "8e720da20c65b56903ce371544004d17ceec16fa"
+remote = "github:flipoyo/.claude"
+ref = "refs/heads/cgs_HT-BETA"
+at = "2026-12-01T23:31:01+00:00"
+remote_commit = "59b87e334a2220401c6ec54352ae891e15e8eae7"
+observed_at = "2026-12-01T23:31:01+00:00"
+
+[[published]]
+entry = 36
+repository = "cgs"
+sha = "27a6ba0ea0181c394bec42decfb5aff080c01cd0"
+remote = "github:flipoyo/atCGS"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-01T23:31:01+00:00"
+remote_commit = "bf54071eb59d31d3136c78a91917120e755ddff1"
+observed_at = "2026-12-01T23:31:01+00:00"

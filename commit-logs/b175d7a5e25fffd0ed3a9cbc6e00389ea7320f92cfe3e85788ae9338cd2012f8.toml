@@ -1,0 +1,29 @@
+[[commit]]
+entry = 39
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "cgs_HT-BETA"
+sha = "b31795226573cd93f192d783407a954162b2252c"
+message = "cgs-1.14.0 update agent: CLAUDE.md states the orders of update agent with atCGS tools named, and the implement orders run one worker per lane in its own worktree under one orchestrator\natcgs-dev.md and the digest follow DevSpec ab4d819: parallel lanes and the update agent command"
+authored_at = "2026-12-02T00:56:48+01:00"
+
+[[commit]]
+entry = 39
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "cgs_HT-BETA"
+sha = "01ebe3dd7969ff80dd1802f28309d4e8807b952c"
+message = "cgs-1.14.0 update agent: CLAUDE.md states the orders of update agent with atCGS tools named, and the implement orders run one worker per lane in its own worktree under one orchestrator\natcgs-dev.md and the digest follow DevSpec ab4d819: parallel lanes and the update agent command"
+authored_at = "2026-12-02T00:56:48+01:00"
+
+[[commit]]
+entry = 39
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "cgs_HT-BETA"
+sha = "c2fe3cf4127c8e7f04d710126bc5220d8b8695b2"
+message = "cgs-1.14.0 update agent: CLAUDE.md states the orders of update agent with atCGS tools named, and the implement orders run one worker per lane in its own worktree under one orchestrator\natcgs-dev.md and the digest follow DevSpec ab4d819: parallel lanes and the update agent command"
+authored_at = "2026-12-02T00:56:48+01:00"
