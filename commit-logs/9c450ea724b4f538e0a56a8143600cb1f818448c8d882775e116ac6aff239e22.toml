@@ -1,0 +1,19 @@
+[[commit]]
+entry = 20
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "a500bc5db61a750f545e1a6063b9819984ca6ad3"
+message = "sshKeyGen-1.0.0 tickets are anonymous: no address, account or name in a ticket, the values are asked of the owner at execution"
+authored_at = "2026-12-02T00:39:43+01:00"
+
+[[commit]]
+entry = 20
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "6a58bf55e54cf6d7d85673393d59d9da4817eeb7"
+message = "sshKeyGen-1.0.0 tickets are anonymous: no address, account or name in a ticket, the values are asked of the owner at execution"
+authored_at = "2026-12-02T00:39:43+01:00"

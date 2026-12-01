@@ -27,3 +27,33 @@ branch = "sshKeyGen_HT-BETA"
 sha = "ff1987c51c74e4f04dec9197d221dee37f870d07"
 message = "sshKeyGen-1.0.0 update agent: pull the shared mounts that are behind and re-derive the fill-ins, digest and orders from what changed"
 authored_at = "2026-12-01T23:56:40+01:00"
+
+[[published]]
+entry = 18
+repository = ".localSpec"
+sha = "99294d1f1126572b2abf650a4a2ffbc8a24cf504"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-01T22:56:59+00:00"
+remote_commit = "99294d1f1126572b2abf650a4a2ffbc8a24cf504"
+observed_at = "2026-12-01T22:56:59+00:00"
+
+[[published]]
+entry = 18
+repository = ".dev"
+sha = "d3e8c28ba046661b2e255ea670565fe9d26c86d8"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-01T22:56:59+00:00"
+remote_commit = "d3e8c28ba046661b2e255ea670565fe9d26c86d8"
+observed_at = "2026-12-01T22:56:59+00:00"
+
+[[published]]
+entry = 18
+repository = ".claude"
+sha = "ff1987c51c74e4f04dec9197d221dee37f870d07"
+remote = "github:flipoyo/.claude"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-01T22:56:59+00:00"
+remote_commit = "ff1987c51c74e4f04dec9197d221dee37f870d07"
+observed_at = "2026-12-01T22:56:59+00:00"
