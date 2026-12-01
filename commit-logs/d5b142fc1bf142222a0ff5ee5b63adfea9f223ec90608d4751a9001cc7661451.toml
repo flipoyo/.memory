@@ -27,3 +27,33 @@ branch = "sshKeyGen_HT-BETA"
 sha = "70f98109c5ea3e11bfb4779a2a750765c38577d1"
 message = "sshKeyGen-1.0.0 the package is now sshKeyGen and the command genkey, use of  UniversalKey in ~/.cgs/.ukey\nImports, error names and the test-profile variable change; move an existing file once, its bytes are unchanged\ngenkey now opens and grows files of every level atCGS writes, tested on files from atCGS and from genkey 0.4.3"
 authored_at = "2026-12-01T15:44:59+01:00"
+
+[[published]]
+entry = 10
+repository = ".localSpec"
+sha = "9e5493a9721b0568caba6e502a4342fc0b9f82f1"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-01T14:45:21+00:00"
+remote_commit = "9e5493a9721b0568caba6e502a4342fc0b9f82f1"
+observed_at = "2026-12-01T14:45:21+00:00"
+
+[[published]]
+entry = 10
+repository = ".dev"
+sha = "090216e559c58cfe74e74e3e7769022c1aa2f74f"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-01T14:45:21+00:00"
+remote_commit = "090216e559c58cfe74e74e3e7769022c1aa2f74f"
+observed_at = "2026-12-01T14:45:21+00:00"
+
+[[published]]
+entry = 10
+repository = ".claude"
+sha = "70f98109c5ea3e11bfb4779a2a750765c38577d1"
+remote = "github:flipoyo/.claude"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-01T14:45:21+00:00"
+remote_commit = "70f98109c5ea3e11bfb4779a2a750765c38577d1"
+observed_at = "2026-12-01T14:45:21+00:00"

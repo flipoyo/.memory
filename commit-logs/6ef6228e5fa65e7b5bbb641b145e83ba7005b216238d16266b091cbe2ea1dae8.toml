@@ -1,0 +1,9 @@
+[[commit]]
+entry = 11
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "c0a15e68564cf93f1fc199938f5280a5c7c79afe"
+message = "sshKeyGen-1.0.0 GitIdentities plan: a tutorial to get your keys and accounts organised, and doctor guiding them into the UniversalKey"
+authored_at = "2026-12-01T23:23:28+01:00"
