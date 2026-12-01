@@ -1,0 +1,23 @@
+[entry]
+seq = 17
+prev = "sha256:853f98cda049c95e1c172dc124ef712cf4dad47635c03e17d2a88a5b051e41cc"
+recorded_at = "2026-12-01T23:54:40Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "adminSys-0.1.6 update agent: follow DevSpec to ab4d819 (lanes, update agent orders)\nCLAUDE.md states the update agent orders with git pull --ff-only per mount, ComplexGitSync excluded\nAGENT.md and as-dev: the orchestrator writes one record per lane, releases once per gate",
+]
+state_id = "state(97af7f4977f0289db0f995a576f078562498fcf450a9bf7d1e61e3ec599a0198)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:f26e3356fc743f5e57378e09c2b927503397ed602ad77158d5ae8538b80cc893"
+entry_hash = "sha256:4ad1131270de738a7e3c61ace97da89cbdc06803bd276cfc4af66c21a1a11741"
+environment = "env(ad8a19402198c2ea15498f0e9a7713454aba3e9b2f6bef15049e660f06159f9c)"
+
+[entry.toolchain]
+cgitsync = "8.16.2"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

@@ -37,3 +37,43 @@ branch = "HT-BETA"
 sha = "f394a5d94ba1e09ebab9a83e553bc1803a86cb36"
 message = "adminSys-0.1.6 Agent rules for parallel lanes: lead, one worker per lane, one orchestrator\nCLAUDE.md order 7, AGENT.md Lanes, as-dev pair rule and digest follow AgentConduct 4.3\nAsPackage: orchestrator freezes interfaces, two waves of lanes, one release per gate"
 authored_at = "2026-12-02T00:36:34+01:00"
+
+[[published]]
+entry = 14
+repository = ".localSpec"
+sha = "47f34da87ce2f0352b8075d2e62b78655c1b4776"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-01T23:37:00+00:00"
+remote_commit = "47f34da87ce2f0352b8075d2e62b78655c1b4776"
+observed_at = "2026-12-01T23:37:00+00:00"
+
+[[published]]
+entry = 14
+repository = ".dev"
+sha = "6359d47643e1d8607aa1940cb392d8b600afd107"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-01T23:37:00+00:00"
+remote_commit = "6359d47643e1d8607aa1940cb392d8b600afd107"
+observed_at = "2026-12-01T23:37:00+00:00"
+
+[[published]]
+entry = 14
+repository = ".claude"
+sha = "35fef13e6abdf57b84090044f1fc35bd1ef6575e"
+remote = "github:flipoyo/.claude"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-01T23:37:00+00:00"
+remote_commit = "35fef13e6abdf57b84090044f1fc35bd1ef6575e"
+observed_at = "2026-12-01T23:37:00+00:00"
+
+[[published]]
+entry = 14
+repository = "adminSys"
+sha = "f394a5d94ba1e09ebab9a83e553bc1803a86cb36"
+remote = "github:flipoyo/adminSys"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-01T23:37:00+00:00"
+remote_commit = "f394a5d94ba1e09ebab9a83e553bc1803a86cb36"
+observed_at = "2026-12-01T23:37:00+00:00"

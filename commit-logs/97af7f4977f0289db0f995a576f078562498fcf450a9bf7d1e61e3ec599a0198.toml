@@ -1,0 +1,29 @@
+[[commit]]
+entry = 17
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "0b557010c6b4a849b15377e2665004ca0ea1c92a"
+message = "adminSys-0.1.6 update agent: follow DevSpec to ab4d819 (lanes, update agent orders)\nCLAUDE.md states the update agent orders with git pull --ff-only per mount, ComplexGitSync excluded\nAGENT.md and as-dev: the orchestrator writes one record per lane, releases once per gate"
+authored_at = "2026-12-02T00:54:40+01:00"
+
+[[commit]]
+entry = 17
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "2e768e13d2745e8d7f901114de5bb1148be4f454"
+message = "adminSys-0.1.6 update agent: follow DevSpec to ab4d819 (lanes, update agent orders)\nCLAUDE.md states the update agent orders with git pull --ff-only per mount, ComplexGitSync excluded\nAGENT.md and as-dev: the orchestrator writes one record per lane, releases once per gate"
+authored_at = "2026-12-02T00:54:40+01:00"
+
+[[commit]]
+entry = 17
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "cbb19ac8f20526286a3ddab109cf02bdd793d03b"
+message = "adminSys-0.1.6 update agent: follow DevSpec to ab4d819 (lanes, update agent orders)\nCLAUDE.md states the update agent orders with git pull --ff-only per mount, ComplexGitSync excluded\nAGENT.md and as-dev: the orchestrator writes one record per lane, releases once per gate"
+authored_at = "2026-12-02T00:54:40+01:00"
