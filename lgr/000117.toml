@@ -1,0 +1,23 @@
+[entry]
+seq = 117
+prev = "sha256:40b18bc9f675453af19cb3868254a7c53774c8f1491304ec718ae14e5f9e11be"
+recorded_at = "2026-12-02T16:27:53Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "cgitsync-9.0.0 SharedMainBranch: main is shared and never prefixed, so a shared repository is on main or on project_D, D passing down the tree, and the branch key of an entry is removed and refused by name\nA repository declared with two different default_branch values is refused by name, and an old project branch is reported by status and never renamed; this changes the branch each repository is derived onto, so it is a MAJOR release\nUser guide, specs, digest and CHANGELOG updated, PDFs rebuilt",
+]
+state_id = "state(f05083bb5d7f1817ceef3ff0eaac1f1dee06f122d5fb7bb7ff084eea689d8c21)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:9569c6d917da09695e6ca8ba619b11ecad562091b5843a71c5484b9a598bcd4b"
+entry_hash = "sha256:d6cdaed48306afe25007fa5bcdfad06da92d1532ab3243998a698daeec727a78"
+environment = "env(60e397f607b57f730be1a9d707ee90ea20690802dae875654a4e60fc7125c4b1)"
+
+[entry.toolchain]
+cgitsync = "9.0.0"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

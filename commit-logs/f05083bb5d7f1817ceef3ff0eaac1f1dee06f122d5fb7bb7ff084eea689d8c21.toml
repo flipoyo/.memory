@@ -1,0 +1,39 @@
+[[commit]]
+entry = 117
+repository = "DocComplexGitSync"
+repo_id = "root:docs"
+scope = "project"
+branch = "ComplexGitSync_HT-BETA"
+sha = "22099e60ba8ce58ae50765a126bbee04c1e64ec4"
+message = "cgitsync-9.0.0 SharedMainBranch: main is shared and never prefixed, so a shared repository is on main or on project_D, D passing down the tree, and the branch key of an entry is removed and refused by name\nA repository declared with two different default_branch values is refused by name, and an old project branch is reported by status and never renamed; this changes the branch each repository is derived onto, so it is a MAJOR release\nUser guide, specs, digest and CHANGELOG updated, PDFs rebuilt"
+authored_at = "2026-12-02T17:27:52+01:00"
+
+[[commit]]
+entry = 117
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "49df54d953667d09a31aae147dde11c351a280d9"
+message = "cgitsync-9.0.0 SharedMainBranch: main is shared and never prefixed, so a shared repository is on main or on project_D, D passing down the tree, and the branch key of an entry is removed and refused by name\nA repository declared with two different default_branch values is refused by name, and an old project branch is reported by status and never renamed; this changes the branch each repository is derived onto, so it is a MAJOR release\nUser guide, specs, digest and CHANGELOG updated, PDFs rebuilt"
+authored_at = "2026-12-02T17:27:52+01:00"
+
+[[commit]]
+entry = 117
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "05bc2d498c9244c904e3084effc6a3b301646919"
+message = "cgitsync-9.0.0 SharedMainBranch: main is shared and never prefixed, so a shared repository is on main or on project_D, D passing down the tree, and the branch key of an entry is removed and refused by name\nA repository declared with two different default_branch values is refused by name, and an old project branch is reported by status and never renamed; this changes the branch each repository is derived onto, so it is a MAJOR release\nUser guide, specs, digest and CHANGELOG updated, PDFs rebuilt"
+authored_at = "2026-12-02T17:27:52+01:00"
+
+[[commit]]
+entry = 117
+repository = "ComplexGitSync"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "1eddcc33237bf4c7473b4d48ae44754cc9c56383"
+message = "cgitsync-9.0.0 SharedMainBranch: main is shared and never prefixed, so a shared repository is on main or on project_D, D passing down the tree, and the branch key of an entry is removed and refused by name\nA repository declared with two different default_branch values is refused by name, and an old project branch is reported by status and never renamed; this changes the branch each repository is derived onto, so it is a MAJOR release\nUser guide, specs, digest and CHANGELOG updated, PDFs rebuilt"
+authored_at = "2026-12-02T17:27:53+01:00"
