@@ -1,0 +1,9 @@
+[[commit]]
+entry = 55
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "cawaqs"
+sha = "9cc332254b37a526d90a7fc3e92f6c61079dd349"
+message = "cawaqs-4.4.0 write dependency ticket HT-BETA-20261202_TreeBranchDrift for ComplexGitSync: the GitTree snapshot keeps its branch map after a hand checkout and merge and still reports ALIGNED, and a pending self-history record is local only\nSelf-history record of Merge4XIntoMain copied by hand from the retired Operating Space\nNo version bump, no code change"
+authored_at = "2026-12-02T21:38:49+01:00"

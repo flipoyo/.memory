@@ -1,0 +1,23 @@
+[entry]
+seq = 55
+prev = "sha256:a0001c6581db8385d0eacc79dca91bfd5c09acfa91fcbe3f4df94148880feb27"
+recorded_at = "2026-12-02T20:38:50Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "cawaqs-4.4.0 write dependency ticket HT-BETA-20261202_TreeBranchDrift for ComplexGitSync: the GitTree snapshot keeps its branch map after a hand checkout and merge and still reports ALIGNED, and a pending self-history record is local only\nSelf-history record of Merge4XIntoMain copied by hand from the retired Operating Space\nNo version bump, no code change",
+]
+state_id = "state(45ac1b36dff3339cd5f87b843b34d0bd26a586d82b06e3b9001f2f88c62bc45d)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:8075e382347cffd351b774334cc83863cccc1d07e55a6389996267bf2b9980d1"
+entry_hash = "sha256:78e1a8d69e46b6f941a58d658aa3dcd67651501e46840e93f1d1f9e2f3a6e8f1"
+environment = "env(2dcc47737b0a9d856e0bbf80a829de5bad4a2a5e70bbd43675f828a837ad81ba)"
+
+[entry.toolchain]
+cgitsync = "9.0.2"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

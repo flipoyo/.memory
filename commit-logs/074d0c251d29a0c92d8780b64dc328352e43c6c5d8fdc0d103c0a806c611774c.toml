@@ -1,0 +1,9 @@
+[[commit]]
+entry = 56
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "cawaqs"
+sha = "9280b3c1e6d15dfad1831e905579ad8746dbf6a7"
+message = "cawaqs-4.4.0 transfer ticket TreeBranchDrift (P1 to P4) to ComplexGitSync HT-BETA, closed here\nThe GitTree snapshot keeps its branch map after a hand checkout and merge and still reports ALIGNED; a pending self-history record is local only\nNo version bump, no code change"
+authored_at = "2026-12-02T21:41:19+01:00"
