@@ -7,3 +7,13 @@ branch = "ComplexGitSync_HT-BETA"
 sha = "aa753ba06224221b783880501ce03c89171d67a6"
 message = "cgitsync-8.18.1 HTBS roadmap: StrictDerivedBranch (DEV2 1-3) makes a shared dependency's branch project_branch for every branch, main included, a MAJOR release\nPrivate/local mounts and the memory keep the project's name on main; a branch with the old name is reported, never renamed\nPinToolVersion is 1-4 and waits for it; MergeIntoOpenLine is corrected; the owner's request is filed as a closed short ticket"
 authored_at = "2026-12-02T15:26:10+01:00"
+
+[[published]]
+entry = 114
+repository = ".dev"
+sha = "aa753ba06224221b783880501ce03c89171d67a6"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-02T14:26:37+00:00"
+remote_commit = "aa753ba06224221b783880501ce03c89171d67a6"
+observed_at = "2026-12-02T14:26:37+00:00"

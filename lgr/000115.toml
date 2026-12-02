@@ -1,0 +1,23 @@
+[entry]
+seq = 115
+prev = "sha256:02b54056c1d2ed20804a5b53909afc1aef953597884aeb2b4159ee780be0b222"
+recorded_at = "2026-12-02T15:26:49Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "cgitsync-8.18.1 HTBS roadmap: SharedMainBranch (DEV2 1-3) keeps main shared and never prefixed, and puts every other line of a shared repository on project_D, a MAJOR release\nA leaf inherits its parent's D unless it declares its own, and the project's name is applied once; StrictDerivedBranch is dropped, MergeIntoOpenLine is 1-4, PinToolVersion 1-5\nThe owner's request main-is-shared is filed, with why the project name was used on main and what in cgitsync goes against the new rule",
+]
+state_id = "state(800cecdd816776451422d5b8d1401b32a003028aff6fd38d6371c9f7e38e9233)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:89b8afdab17f1f048dc2c995cb6f656c40bec02cefd32b146abac9614944df63"
+entry_hash = "sha256:721e25a51cde3c1026ef2f9dcc36e2f59a796e21bb61222002b924873652a702"
+environment = "env(bea612f4dbffc65b18ca6a4432c7f01a18557f81549ed517d4a328fd7af4cc5e)"
+
+[entry.toolchain]
+cgitsync = "8.18.1"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

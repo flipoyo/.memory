@@ -1,0 +1,9 @@
+[[commit]]
+entry = 115
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "34dcd382fe73f68e8557d78ffae7786611ff8203"
+message = "cgitsync-8.18.1 HTBS roadmap: SharedMainBranch (DEV2 1-3) keeps main shared and never prefixed, and puts every other line of a shared repository on project_D, a MAJOR release\nA leaf inherits its parent's D unless it declares its own, and the project's name is applied once; StrictDerivedBranch is dropped, MergeIntoOpenLine is 1-4, PinToolVersion 1-5\nThe owner's request main-is-shared is filed, with why the project name was used on main and what in cgitsync goes against the new rule"
+authored_at = "2026-12-02T16:26:48+01:00"
