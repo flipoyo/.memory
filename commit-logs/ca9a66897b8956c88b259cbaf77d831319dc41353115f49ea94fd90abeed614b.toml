@@ -1,0 +1,39 @@
+[[commit]]
+entry = 20
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "4ab8923b38b19b1b71b3b87dbb73a2284a9a80bb"
+message = "adminSys-0.1.7 update agent: pixi run agentic --help lists the owner commands, and --check fails when that list and the orders in CLAUDE.md differ\nCLAUDE.md states the orders of transfer ticket, write DevPlanTicket and plan, and an implement run never writes outside its own tree\nThe digest, the manifest and the DevTickets README follow; a commit message holds no apostrophe, quote, backtick or dollar sign"
+authored_at = "2026-12-02T18:26:27+01:00"
+
+[[commit]]
+entry = 20
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "14dd0b21a6221ae275a7c541636e5bb159d8b571"
+message = "adminSys-0.1.7 update agent: pixi run agentic --help lists the owner commands, and --check fails when that list and the orders in CLAUDE.md differ\nCLAUDE.md states the orders of transfer ticket, write DevPlanTicket and plan, and an implement run never writes outside its own tree\nThe digest, the manifest and the DevTickets README follow; a commit message holds no apostrophe, quote, backtick or dollar sign"
+authored_at = "2026-12-02T18:26:27+01:00"
+
+[[commit]]
+entry = 20
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "dc327748a50135c01f3d16ef29c76e13a890ecef"
+message = "adminSys-0.1.7 update agent: pixi run agentic --help lists the owner commands, and --check fails when that list and the orders in CLAUDE.md differ\nCLAUDE.md states the orders of transfer ticket, write DevPlanTicket and plan, and an implement run never writes outside its own tree\nThe digest, the manifest and the DevTickets README follow; a commit message holds no apostrophe, quote, backtick or dollar sign"
+authored_at = "2026-12-02T18:26:27+01:00"
+
+[[commit]]
+entry = 20
+repository = "adminSys"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "7a1429a9c5cdb4d4ab9d092072557f042a611f1d"
+message = "adminSys-0.1.7 update agent: pixi run agentic --help lists the owner commands, and --check fails when that list and the orders in CLAUDE.md differ\nCLAUDE.md states the orders of transfer ticket, write DevPlanTicket and plan, and an implement run never writes outside its own tree\nThe digest, the manifest and the DevTickets README follow; a commit message holds no apostrophe, quote, backtick or dollar sign"
+authored_at = "2026-12-02T18:26:27+01:00"

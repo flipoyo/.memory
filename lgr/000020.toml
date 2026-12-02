@@ -1,0 +1,23 @@
+[entry]
+seq = 20
+prev = "sha256:92beb5cf01423d58fa4388b02f01969846b97358af424491419ce8a0bbe529c0"
+recorded_at = "2026-12-02T17:26:28Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "adminSys-0.1.7 update agent: pixi run agentic --help lists the owner commands, and --check fails when that list and the orders in CLAUDE.md differ\nCLAUDE.md states the orders of transfer ticket, write DevPlanTicket and plan, and an implement run never writes outside its own tree\nThe digest, the manifest and the DevTickets README follow; a commit message holds no apostrophe, quote, backtick or dollar sign",
+]
+state_id = "state(ca9a66897b8956c88b259cbaf77d831319dc41353115f49ea94fd90abeed614b)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:8f9f054cf7ea45ac432d300aaec4e24664a0207c00dd3ce7ad88c38a368419b5"
+entry_hash = "sha256:daddf8d8c523d022ef8d966cfff6505e3c7e2c99fd96397ec787db99b9e21a66"
+environment = "env(c3a1722c49483f0effb5789cc3cd495b4212867e37d2df943aba56f0bddd5a07)"
+
+[entry.toolchain]
+cgitsync = "8.16.2"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
