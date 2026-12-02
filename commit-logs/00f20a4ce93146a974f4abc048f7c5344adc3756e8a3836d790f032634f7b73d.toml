@@ -1,0 +1,39 @@
+[[commit]]
+entry = 41
+repository = "scripts"
+repo_id = "root:src/scripts"
+scope = "project"
+branch = "cawaqs_4X"
+sha = "bff9a7dd0c1561440d88c8e3bf93fe67dbc7a74e"
+message = "cawaqs-4.3.4 write DevPlanTicket CgsReleasePin: the tool is fixed on the ComplexGitSync release branch HT-BETA-v9.0.2 before the rehearsal\nMerge4XIntoMain roadmap: gate G2b, MergeRehearsal re-ranked 1-4 and Merge4XIntoMain 1-5; short ticket cgitsync-9.0.2-is-on-HT-BETA closed\nNo version bump, no code change"
+authored_at = "2026-12-02T19:40:51+01:00"
+
+[[commit]]
+entry = 41
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "cawaqs_4X"
+sha = "1603d276775426185b5696e4cdb671517fe2fc22"
+message = "cawaqs-4.3.4 write DevPlanTicket CgsReleasePin: the tool is fixed on the ComplexGitSync release branch HT-BETA-v9.0.2 before the rehearsal\nMerge4XIntoMain roadmap: gate G2b, MergeRehearsal re-ranked 1-4 and Merge4XIntoMain 1-5; short ticket cgitsync-9.0.2-is-on-HT-BETA closed\nNo version bump, no code change"
+authored_at = "2026-12-02T19:40:51+01:00"
+
+[[commit]]
+entry = 41
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "cawaqs_4X"
+sha = "05b86952aeb2ef4235544ac67d6a6172d3b27f86"
+message = "cawaqs-4.3.4 write DevPlanTicket CgsReleasePin: the tool is fixed on the ComplexGitSync release branch HT-BETA-v9.0.2 before the rehearsal\nMerge4XIntoMain roadmap: gate G2b, MergeRehearsal re-ranked 1-4 and Merge4XIntoMain 1-5; short ticket cgitsync-9.0.2-is-on-HT-BETA closed\nNo version bump, no code change"
+authored_at = "2026-12-02T19:40:51+01:00"
+
+[[commit]]
+entry = 41
+repository = "cawaqs"
+repo_id = "root"
+scope = "project"
+branch = "4X"
+sha = "4597d7debfdc800c4a09ab3c4616d74e864e13cb"
+message = "cawaqs-4.3.4 write DevPlanTicket CgsReleasePin: the tool is fixed on the ComplexGitSync release branch HT-BETA-v9.0.2 before the rehearsal\nMerge4XIntoMain roadmap: gate G2b, MergeRehearsal re-ranked 1-4 and Merge4XIntoMain 1-5; short ticket cgitsync-9.0.2-is-on-HT-BETA closed\nNo version bump, no code change"
+authored_at = "2026-12-02T19:40:51+01:00"

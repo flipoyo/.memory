@@ -37,3 +37,43 @@ branch = "4X"
 sha = "f83a5c3d36cf63b3f5f8013ac78a2a4f11229878"
 message = "cawaqs-4.3.3 update agent: owner commands transfer ticket, write DevPlanTicket and plan, one Operating Space rule, no quote character in commit messages\npixi run agentic lists and checks the owner commands; DevTickets dependency/CGS is now dependencies/ComplexGitSync\nNo version bump, no code change"
 authored_at = "2026-12-02T17:19:58+01:00"
+
+[[published]]
+entry = 40
+repository = ".localSpec"
+sha = "8c43ac30126957254bb8c26feb4d1196c7467793"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/cawaqs_4X"
+at = "2026-12-02T16:21:04+00:00"
+remote_commit = "8c43ac30126957254bb8c26feb4d1196c7467793"
+observed_at = "2026-12-02T16:21:04+00:00"
+
+[[published]]
+entry = 40
+repository = ".dev"
+sha = "18c4923a7fac175ed4cd905e60edb643c236117a"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/cawaqs_4X"
+at = "2026-12-02T16:21:04+00:00"
+remote_commit = "18c4923a7fac175ed4cd905e60edb643c236117a"
+observed_at = "2026-12-02T16:21:04+00:00"
+
+[[published]]
+entry = 40
+repository = ".claude"
+sha = "398996eda5495c6db68154d71b31029bdea409d3"
+remote = "github:flipoyo/.claude"
+ref = "refs/heads/cawaqs_4X"
+at = "2026-12-02T16:21:04+00:00"
+remote_commit = "398996eda5495c6db68154d71b31029bdea409d3"
+observed_at = "2026-12-02T16:21:04+00:00"
+
+[[published]]
+entry = 40
+repository = "cawaqs"
+sha = "f83a5c3d36cf63b3f5f8013ac78a2a4f11229878"
+remote = "gitlab:cawaqs/cawaqs"
+ref = "refs/heads/4X"
+at = "2026-12-02T16:21:04+00:00"
+remote_commit = "f83a5c3d36cf63b3f5f8013ac78a2a4f11229878"
+observed_at = "2026-12-02T16:21:04+00:00"
