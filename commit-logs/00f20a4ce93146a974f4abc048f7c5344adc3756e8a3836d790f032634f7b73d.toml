@@ -37,3 +37,43 @@ branch = "4X"
 sha = "4597d7debfdc800c4a09ab3c4616d74e864e13cb"
 message = "cawaqs-4.3.4 write DevPlanTicket CgsReleasePin: the tool is fixed on the ComplexGitSync release branch HT-BETA-v9.0.2 before the rehearsal\nMerge4XIntoMain roadmap: gate G2b, MergeRehearsal re-ranked 1-4 and Merge4XIntoMain 1-5; short ticket cgitsync-9.0.2-is-on-HT-BETA closed\nNo version bump, no code change"
 authored_at = "2026-12-02T19:40:51+01:00"
+
+[[published]]
+entry = 42
+repository = "scripts"
+sha = "bff9a7dd0c1561440d88c8e3bf93fe67dbc7a74e"
+remote = "gitlab:gutil/scripts"
+ref = "refs/heads/cawaqs_4X"
+at = "2026-12-02T18:41:48+00:00"
+remote_commit = "bff9a7dd0c1561440d88c8e3bf93fe67dbc7a74e"
+observed_at = "2026-12-02T18:41:48+00:00"
+
+[[published]]
+entry = 42
+repository = ".localSpec"
+sha = "1603d276775426185b5696e4cdb671517fe2fc22"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/cawaqs_4X"
+at = "2026-12-02T18:41:48+00:00"
+remote_commit = "1603d276775426185b5696e4cdb671517fe2fc22"
+observed_at = "2026-12-02T18:41:48+00:00"
+
+[[published]]
+entry = 42
+repository = ".dev"
+sha = "05b86952aeb2ef4235544ac67d6a6172d3b27f86"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/cawaqs_4X"
+at = "2026-12-02T18:41:48+00:00"
+remote_commit = "05b86952aeb2ef4235544ac67d6a6172d3b27f86"
+observed_at = "2026-12-02T18:41:48+00:00"
+
+[[published]]
+entry = 42
+repository = "cawaqs"
+sha = "4597d7debfdc800c4a09ab3c4616d74e864e13cb"
+remote = "gitlab:cawaqs/cawaqs"
+ref = "refs/heads/4X"
+at = "2026-12-02T18:41:48+00:00"
+remote_commit = "4597d7debfdc800c4a09ab3c4616d74e864e13cb"
+observed_at = "2026-12-02T18:41:48+00:00"

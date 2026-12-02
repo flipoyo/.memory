@@ -1,0 +1,9 @@
+[[commit]]
+entry = 44
+repository = "cawaqs"
+repo_id = "root"
+scope = "project"
+branch = "4X"
+sha = "8d62be684fc8cbfacb17f4e25090c536eae297a0"
+message = "cawaqs-4.3.5 CgsReleasePin: the cgs environment, pixi.lock and the dev .cgs take ComplexGitSync from the release branch HT-BETA-v9.0.2 (9.0.2, da22647)\nMerge dry run of 4X into main read again on it: same plan as 9.0.1, root refuses on five files\nPatch: the cgitsync that install.sh uses is now fixed, no command or interface of CaWaQS changed"
+authored_at = "2026-12-02T19:54:11+01:00"

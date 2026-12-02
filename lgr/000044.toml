@@ -1,0 +1,22 @@
+[entry]
+seq = 44
+prev = "sha256:7336b5c28a8ae334afea37bb944d54ab190c1ce01cfa1529f842ea6cba1691b8"
+recorded_at = "2026-12-02T18:54:12Z"
+command = "commit"
+argv = [
+    "commit",
+    "cawaqs-4.3.5 CgsReleasePin: the cgs environment, pixi.lock and the dev .cgs take ComplexGitSync from the release branch HT-BETA-v9.0.2 (9.0.2, da22647)\nMerge dry run of 4X into main read again on it: same plan as 9.0.1, root refuses on five files\nPatch: the cgitsync that install.sh uses is now fixed, no command or interface of CaWaQS changed",
+]
+state_id = "state(1be8a30e14821285505c1a1ed36c1d09db0789581f68e85f84a09d6e91fc5e17)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:d9cc449ef5046122826659a0a37d2a4759e7a4b04be620d7d2dce231b73bf324"
+entry_hash = "sha256:0d0bda5c42cf43e4d1f808126255a0894a9ff3e42ad6f393efc16dcc0db48483"
+environment = "env(ffbb279bd83778ecb00f0ae248fce3e389a21ef40548bb4f00c8b9e823fd5d83)"
+
+[entry.toolchain]
+cgitsync = "9.0.2"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
