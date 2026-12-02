@@ -1,0 +1,9 @@
+[[commit]]
+entry = 32
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "cawaqs_4X"
+sha = "a0753f60481dd919adcd93840d7717a1a6716436"
+message = "cawaqs-4.3.3 Merge4XIntoMain roadmap: MainMergeReadiness opens cawaqs in every library and makes the build scripts take it as the main line, as the GitTree does\nBy the owner convention a library reference branch is named after the project and its main is kept in sync with cawaqs\nCgsPinForMain is dropped; MergeRehearsal waits for readiness; the merge goes into cawaqs and each library main then follows it"
+authored_at = "2026-12-02T15:10:28+01:00"

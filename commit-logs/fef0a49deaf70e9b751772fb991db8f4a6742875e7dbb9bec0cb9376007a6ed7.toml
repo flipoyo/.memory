@@ -27,3 +27,33 @@ branch = "4X"
 sha = "2f3fcbb80065739258947339a0c0c027c36cf225"
 message = "cawaqs-4.3.3 libprint 1.26: main comment fixes (8377c2c) merged into cawaqs_4X, keeping its API for both log header forms\nREADME copies repaired to 4.3.2 and moved to 4.3.3 by bump-version\ntest_lib.c added: checks both forms of LP_log_file_header and LP_file_header"
 authored_at = "2026-12-02T14:51:18+01:00"
+
+[[published]]
+entry = 31
+repository = "libprint"
+sha = "004a98dbca8ccb122de735add23e8a235dd46eff"
+remote = "gitlab:gutil/libprint"
+ref = "refs/heads/cawaqs_4X"
+at = "2026-12-02T13:52:23+00:00"
+remote_commit = "004a98dbca8ccb122de735add23e8a235dd46eff"
+observed_at = "2026-12-02T13:52:23+00:00"
+
+[[published]]
+entry = 31
+repository = ".dev"
+sha = "b0e7a300844150bf608f3ac3f2e70e86a77679a6"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/cawaqs_4X"
+at = "2026-12-02T13:52:23+00:00"
+remote_commit = "b0e7a300844150bf608f3ac3f2e70e86a77679a6"
+observed_at = "2026-12-02T13:52:23+00:00"
+
+[[published]]
+entry = 31
+repository = "cawaqs"
+sha = "2f3fcbb80065739258947339a0c0c027c36cf225"
+remote = "gitlab:cawaqs/cawaqs"
+ref = "refs/heads/4X"
+at = "2026-12-02T13:52:23+00:00"
+remote_commit = "2f3fcbb80065739258947339a0c0c027c36cf225"
+observed_at = "2026-12-02T13:52:23+00:00"

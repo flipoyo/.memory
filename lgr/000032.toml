@@ -1,0 +1,23 @@
+[entry]
+seq = 32
+prev = "sha256:7a62a3455654675ff50ddef19b5a4c288c6385284bbfa81a0f7006300c135f32"
+recorded_at = "2026-12-02T14:10:28Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "cawaqs-4.3.3 Merge4XIntoMain roadmap: MainMergeReadiness opens cawaqs in every library and makes the build scripts take it as the main line, as the GitTree does\nBy the owner convention a library reference branch is named after the project and its main is kept in sync with cawaqs\nCgsPinForMain is dropped; MergeRehearsal waits for readiness; the merge goes into cawaqs and each library main then follows it",
+]
+state_id = "state(08fca6da4e36da92f69aa7629148e25ad4a6d52b431a85031398c16f799437cf)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:59e225649505eff059b66f4866183c3d97b9cf6c6f865279b07b3298d598d129"
+entry_hash = "sha256:c5204d0738df11d8f24eaf62ae493f129e6bd35ad521c979fe0ea8c564ac7bd8"
+environment = "env(ab76f8712f31d366693b7f381f8f2ec2e757b79c34acc36111069901aa7204c8)"
+
+[entry.toolchain]
+cgitsync = "8.18.1"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

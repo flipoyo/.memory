@@ -7,3 +7,13 @@ branch = "4X"
 sha = "137a79e1b4e7869be97f08970233c40ee08ff6fc"
 message = "cawaqs-4.3.1 patch after 4.3.0: make_Cawaqs_from_branches.sh fix (scripts branch chosen before parse_project_branch.sh is read, stops on failure)\nAlso recorded: D1 -std=gnu99 -Wall trial in audit.md (not adopted, 901 warnings) and BuildSemVerAgenticC archived\nNot yet accepted: -b NOPE fallback to main, deferred until cawaqs_4X is merged on main"
 authored_at = "2026-11-25T01:51:12+01:00"
+
+[[published]]
+entry = 31
+repository = "cawaqs"
+sha = "137a79e1b4e7869be97f08970233c40ee08ff6fc"
+remote = "gitlab:cawaqs/cawaqs"
+ref = "refs/heads/4X"
+at = "2026-12-02T13:52:23+00:00"
+remote_commit = "2f3fcbb80065739258947339a0c0c027c36cf225"
+observed_at = "2026-12-02T13:52:23+00:00"
