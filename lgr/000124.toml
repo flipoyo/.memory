@@ -1,0 +1,23 @@
+[entry]
+seq = 124
+prev = "sha256:35eade5d0272c88c98bbc6dddbc42f1c7f9d59bb4d2ac5ba0d4c03900c65945d"
+recorded_at = "2026-12-02T17:46:35Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "cgitsync-9.0.2 PinToolVersion: a .cgs that types tag on any entry but its root is now refused by name before anything is cloned, and the user guide says how to pin the tool on a release branch nobody moves\nThe root keeps tag, and release freeze, release load and the .gts are unchanged; the refusal names the repository and the form that works\nCHANGELOG and PDFs updated; the release branch HT-BETA-v9.0.2 is created and protected by the owner by hand",
+]
+state_id = "state(fbaee75a01e5fa444d11c0500141a77ebb116587d9c2351c4480a20477694033)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:bd2be00fedb1de9a5036914a8cce0b68bd7412a4618afd0638e660ebc12773a1"
+entry_hash = "sha256:166ff11b49ed294664f330534bb0d5d5a3f4182c3996e8e11aae7e5b1f55e97c"
+environment = "env(c349ab5aee0a240371a3f376b8bdcb88c004a092c5ce0f0adb819db153164d9a)"
+
+[entry.toolchain]
+cgitsync = "9.0.2"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
