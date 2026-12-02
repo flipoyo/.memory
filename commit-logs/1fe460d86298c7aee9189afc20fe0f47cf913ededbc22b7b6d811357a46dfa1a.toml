@@ -7,3 +7,13 @@ branch = "cawaqs_4X"
 sha = "42e123f51d2052532d609e4af1a9b5bb1f2ff936"
 message = "cawaqs-4.3.3 Merge4XIntoMain roadmap: a library line for CaWaQS main is cawaqs_main, by the owner strict rule project_branch with no exception\nMainMergeReadiness waits for ComplexGitSync 9.0.0 to move the cgs pin and open cawaqs_main; the scripts already compute it, and only make_Cawaqs.sh changes\nMergeRehearsal, Merge4XIntoMain and the README now name cawaqs_main, and each library main follows it"
 authored_at = "2026-12-02T15:28:23+01:00"
+
+[[published]]
+entry = 35
+repository = ".dev"
+sha = "42e123f51d2052532d609e4af1a9b5bb1f2ff936"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/cawaqs_4X"
+at = "2026-12-02T14:28:57+00:00"
+remote_commit = "42e123f51d2052532d609e4af1a9b5bb1f2ff936"
+observed_at = "2026-12-02T14:28:57+00:00"

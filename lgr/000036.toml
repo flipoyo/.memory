@@ -1,0 +1,23 @@
+[entry]
+seq = 36
+prev = "sha256:d912c79d028d98a5863842ca29b5544b0895a16aa3a741231ce99ea60d61dff5"
+recorded_at = "2026-12-02T15:19:28Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "cawaqs-4.3.3 Merge4XIntoMain roadmap: a library main is shared and never prefixed, so CaWaQS main uses each library own main and there is no cawaqs_main\nMainMergeReadiness makes the scripts give main for -b main, keeps make_Cawaqs.sh as it is, and moves the cgs pin to cgitsync 9.x\nMergeRehearsal and Merge4XIntoMain merge 4X into each library main; the step syncing main is removed",
+]
+state_id = "state(dac0e3b1f236583089251555eaccbeb9a26d4ca7662c3ad78624b55d8b5611be)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:97ac1d35521776eb49d97f1c9e7e27503039b377fbd39d4f492446d73644e66a"
+entry_hash = "sha256:6f978613c52eb4e641a9aa438d5c3239b0e3185620375423e8aaab862048c233"
+environment = "env(ab76f8712f31d366693b7f381f8f2ec2e757b79c34acc36111069901aa7204c8)"
+
+[entry.toolchain]
+cgitsync = "8.18.1"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

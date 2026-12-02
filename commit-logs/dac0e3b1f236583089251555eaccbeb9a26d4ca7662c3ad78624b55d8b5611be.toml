@@ -1,0 +1,9 @@
+[[commit]]
+entry = 36
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "cawaqs_4X"
+sha = "ade1ba9135f1e92658865edb12b867e6afd3fdf1"
+message = "cawaqs-4.3.3 Merge4XIntoMain roadmap: a library main is shared and never prefixed, so CaWaQS main uses each library own main and there is no cawaqs_main\nMainMergeReadiness makes the scripts give main for -b main, keeps make_Cawaqs.sh as it is, and moves the cgs pin to cgitsync 9.x\nMergeRehearsal and Merge4XIntoMain merge 4X into each library main; the step syncing main is removed"
+authored_at = "2026-12-02T16:19:27+01:00"
