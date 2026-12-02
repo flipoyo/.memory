@@ -37,3 +37,43 @@ branch = "HT-BETA"
 sha = "da22647ef47e5bfac5b47cd52a73f1e215dd8d5f"
 message = "cgitsync-9.0.2 PinToolVersion: a .cgs that types tag on any entry but its root is now refused by name before anything is cloned, and the user guide says how to pin the tool on a release branch nobody moves\nThe root keeps tag, and release freeze, release load and the .gts are unchanged; the refusal names the repository and the form that works\nCHANGELOG and PDFs updated; the release branch HT-BETA-v9.0.2 is created and protected by the owner by hand"
 authored_at = "2026-12-02T18:46:35+01:00"
+
+[[published]]
+entry = 125
+repository = "DocComplexGitSync"
+sha = "b7f71ecde3589279735745db3e569057ce311db9"
+remote = "github:flipoyo/DocComplexGitSync"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-02T17:49:04+00:00"
+remote_commit = "b7f71ecde3589279735745db3e569057ce311db9"
+observed_at = "2026-12-02T17:49:04+00:00"
+
+[[published]]
+entry = 125
+repository = ".localSpec"
+sha = "f597630637a2b494d964bf092c82cef725a1968a"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-02T17:49:04+00:00"
+remote_commit = "f597630637a2b494d964bf092c82cef725a1968a"
+observed_at = "2026-12-02T17:49:04+00:00"
+
+[[published]]
+entry = 125
+repository = ".dev"
+sha = "72a91b7b86d1363d6ae18620605571adfdf95430"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-02T17:49:04+00:00"
+remote_commit = "72a91b7b86d1363d6ae18620605571adfdf95430"
+observed_at = "2026-12-02T17:49:04+00:00"
+
+[[published]]
+entry = 125
+repository = "ComplexGitSync"
+sha = "da22647ef47e5bfac5b47cd52a73f1e215dd8d5f"
+remote = "github:flipoyo/ComplexGitSync"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-02T17:49:04+00:00"
+remote_commit = "da22647ef47e5bfac5b47cd52a73f1e215dd8d5f"
+observed_at = "2026-12-02T17:49:04+00:00"

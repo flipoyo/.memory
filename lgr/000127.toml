@@ -1,0 +1,23 @@
+[entry]
+seq = 127
+prev = "sha256:3a27e456cb97939cb12ae9179d5551ebbaa29537f6b4f72ff677c645ff0ac58c"
+recorded_at = "2026-12-02T17:56:05Z"
+command = "pull"
+argv = [
+    "release",
+    "freeze",
+    "cgitsync-9.0.2 PinToolVersion: release of the tool on its release branch",
+]
+state_id = "state(c026fde6953a44679fef4042444b0aeaac760fbc9bc8c6288d77071bb90dc55b)"
+state_dir = "state"
+outcome = "ok"
+commit_log = ""
+entry_hash = "sha256:4ef08ea0bfa6c11966705d736d80b892494f8efccf7f09ceda056a315b5f726f"
+environment = "env(c349ab5aee0a240371a3f376b8bdcb88c004a092c5ce0f0adb819db153164d9a)"
+
+[entry.toolchain]
+cgitsync = "9.0.2"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
