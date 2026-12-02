@@ -1,0 +1,23 @@
+[entry]
+seq = 41
+prev = "sha256:975bfb7ce705aec8d7a4cdcc88a26d4330f715ad94478d69f53d76fb7a0c965a"
+recorded_at = "2026-12-02T00:16:17Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "cgs-1.14.0 roles-clarification short ticket: the owner request kept verbatim, with the agent opinion as a draft spec\nTwo axes, repository roles OPX DEV USR PUB and machine levels ORX DEVX USRX, derived per twin and never widened; the Owner is the pinned key that signs both\nDecisions D1 to D5 open for the owner; adminSys /dat vs /data and the GX4G definitions to check",
+]
+state_id = "state(bc6cc3dde5b1a75ec12ec7d1890ab4344cffab6d59462e78cac5db5432c535fd)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:644f088e196aa000327b4a39c80c8dcdc99d93d2b30fbd714f903701a5b2f4c9"
+entry_hash = "sha256:113540387a1c2bb5be98ca0c63fba76ce8c0eec21128a5beb51f90cd5cdb5d4e"
+environment = "env(398bb35a5c049f84b389de93748554339288a7410de7d160f7f8aec044688061)"
+
+[entry.toolchain]
+cgitsync = "8.18.1"
+dvc = "none"
+git = "git version 2.53.0"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
