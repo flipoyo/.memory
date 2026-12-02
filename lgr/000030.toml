@@ -1,0 +1,23 @@
+[entry]
+seq = 30
+prev = "sha256:c0481817eba31b624c82ee5b5cff642862b743656b8c3ee88bdfa940e710fc0b"
+recorded_at = "2026-12-02T13:51:19Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "cawaqs-4.3.3 libprint 1.26: main comment fixes (8377c2c) merged into cawaqs_4X, keeping its API for both log header forms\nREADME copies repaired to 4.3.2 and moved to 4.3.3 by bump-version\ntest_lib.c added: checks both forms of LP_log_file_header and LP_file_header",
+]
+state_id = "state(fef0a49deaf70e9b751772fb991db8f4a6742875e7dbb9bec0cb9376007a6ed7)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:5becf04d5fe49a588e1d40835fe7c5ecea8d93667cc5f53514a7a31de7cefbce"
+entry_hash = "sha256:697a5896c5b066dff2646f8b5f64cb4fe007f798cc77474942ecfb3568fffb09"
+environment = "env(ab76f8712f31d366693b7f381f8f2ec2e757b79c34acc36111069901aa7204c8)"
+
+[entry.toolchain]
+cgitsync = "8.18.1"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

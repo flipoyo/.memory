@@ -27,3 +27,33 @@ branch = "cawaqs_4X"
 sha = "6f246ca182281a819936be8c15ce94d4a3fba969"
 message = "cawaqs-4.3.2 update agent: CLAUDE.md states the orders of SpecTree §7 and AgentConduct §4.3 lanes, a root-only lane in a worktree and a lane touching a library or scripts never in parallel\nThe implement orders read a ticket roadmap first and update it on archiving; the digest carries the update agent, lane and roadmap rules. cawaqs-4.3.2 Merge4XIntoMain roadmap: ORX runs cgitsync merge 4X --into main; DEV1 holds LibprintReconcile (libprint 1.26), MergeRehearsal and CgsPinForMain\nComplexGitSync request SharedMainLine: a shared repository main line is its own main; DevTickets README lists the roadmap; short ticket merge-4XintoMain closed\nNo version, no code change; README stale 4.3.1 is LibprintReconcile L0"
 authored_at = "2026-12-02T12:23:10+01:00"
+
+[[published]]
+entry = 29
+repository = ".localSpec"
+sha = "229760e7498ab6bb78ccc52f837773b875c13b0e"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/cawaqs_4X"
+at = "2026-12-02T11:23:45+00:00"
+remote_commit = "229760e7498ab6bb78ccc52f837773b875c13b0e"
+observed_at = "2026-12-02T11:23:45+00:00"
+
+[[published]]
+entry = 29
+repository = ".dev"
+sha = "1301d6a1efb1753b4d152b1cad13db73606e19b2"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/cawaqs_4X"
+at = "2026-12-02T11:23:45+00:00"
+remote_commit = "1301d6a1efb1753b4d152b1cad13db73606e19b2"
+observed_at = "2026-12-02T11:23:45+00:00"
+
+[[published]]
+entry = 29
+repository = ".claude"
+sha = "6f246ca182281a819936be8c15ce94d4a3fba969"
+remote = "github:flipoyo/.claude"
+ref = "refs/heads/cawaqs_4X"
+at = "2026-12-02T11:23:45+00:00"
+remote_commit = "6f246ca182281a819936be8c15ce94d4a3fba969"
+observed_at = "2026-12-02T11:23:45+00:00"
