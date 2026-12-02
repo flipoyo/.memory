@@ -1,0 +1,23 @@
+[entry]
+seq = 133
+prev = "sha256:935d799df957c159bf48ac6b57e018e0be4835bdb487639f33b7121d2628f88b"
+recorded_at = "2026-12-02T20:12:51Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "cgitsync-9.0.2 ticket from cawaqs that highlight a wrong behaviour of cgitsync : pushes made right after manual git operations",
+]
+state_id = "state(859d619ea8c2c5c8ba30b741b401c73dc8592d8c42f489b6a036c7fc4fddb910)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:881cd43eb9657de931e71380a695127560380aaa35ede2a0fca931a4f42ceaf3"
+entry_hash = "sha256:ae4f47902eeafcb8b78333abd9287c97a135ada1dabe5c4972c9ec742e0c9d38"
+environment = "env(c349ab5aee0a240371a3f376b8bdcb88c004a092c5ce0f0adb819db153164d9a)"
+
+[entry.toolchain]
+cgitsync = "9.0.2"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
