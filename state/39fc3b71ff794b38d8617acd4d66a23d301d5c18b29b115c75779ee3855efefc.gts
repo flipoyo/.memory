@@ -1,14 +1,14 @@
 [document]
 CGS_VERSION = "8.14.2"
-generated_at = "2026-11-27T11:14:27Z"
-command_origin = "clone"
+generated_at = "2026-11-25T19:27:23Z"
+command_origin = "push"
 integrity_schema = 1
 hash_canonicalisation = 4
 snapshot_hash = "39fc3b71ff794b38d8617acd4d66a23d301d5c18b29b115c75779ee3855efefc"
 
 [project]
 name = "ComplexGitSync"
-root_absolute_path = "$HOME/.cgs/ComplexGitSync-20261127111335"
+root_absolute_path = "$HOME/.cgs/ComplexGitSync-20261125175710"
 
 [tree_state]
 lifecycle_state = "READY"

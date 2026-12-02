@@ -1,0 +1,23 @@
+[entry]
+seq = 107
+prev = "sha256:a2b20aafedb91027263b02fc90678422790af35cb8025b215b3831ff92e1b9d0"
+recorded_at = "2026-12-02T00:46:46Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "cgitsync-8.18.1 update agent: CLAUDE.md states the orders of SpecTree §7, pulling only the shared mounts that moved with git pull --ff-only and re-deriving fill-ins, digest and orders from their diff\nThe implement orders gain AgentConduct §4.3's parallel lanes: one worker per lane launched at once with isolation worktree, root-repository files only, under one orchestrator\nThe digest carries both rules; no version, no code change",
+]
+state_id = "state(623597cef25093782b9acacb49f0cb2313dbb4250ae6a8126cf6a902bfa7ae33)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:eef3f44950619e5b5740c4ad539e4856b5d7858c503d46027f004df2f4dcbceb"
+entry_hash = "sha256:2db27f5cbf212fd62d0f47612e93efe124d4661d547476df9112003f564fa5a4"
+environment = "env(db6a82646bd24f23accdd7df10ef0fe26c6b28bc270bfcc00caca48b0f696365)"
+
+[entry.toolchain]
+cgitsync = "8.18.1"
+dvc = "none"
+git = "git version 2.53.0"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
