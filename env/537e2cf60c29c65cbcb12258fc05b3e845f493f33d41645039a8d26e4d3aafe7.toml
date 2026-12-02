@@ -1,0 +1,96 @@
+format_version = 1
+environment_root = ""
+credentials = [
+    { provider = "github", tool = "gh", available = true, authenticated = true },
+    { provider = "gitlab", tool = "glab", available = false, authenticated = false },
+]
+
+[machine]
+architecture = "x86_64"
+pixi_platform = "linux-64"
+os_name = "ubuntu"
+os_version = "22.04"
+libc_name = "glibc"
+libc_version = "2.35"
+kernel_release = "6.8.0-149-generic"
+
+[[tools]]
+name = "cgitsync"
+raw = "8.18.1"
+version = "8.18.1"
+
+[[tools]]
+name = "dvc"
+raw = "none"
+version = "none"
+
+[[tools]]
+name = "gh"
+raw = "gh version 2.4.0+dfsg1 (2022-03-23 Ubuntu 2.4.0+dfsg1-2)"
+version = "2.4.0+dfsg1"
+
+[[tools]]
+name = "git"
+raw = "git version 2.56.1"
+version = "2.56.1"
+
+[[tools]]
+name = "git-lfs"
+raw = "none"
+version = "none"
+
+[[tools]]
+name = "glab"
+raw = "none"
+version = "none"
+
+[[tools]]
+name = "pixi"
+raw = "pixi 0.65.0"
+version = "0.65.0"
+
+[[tools]]
+name = "python"
+raw = "3.13.18"
+version = "3.13.18"
+
+[[tools]]
+name = "ssh"
+raw = "OpenSSH_8.9p1 Ubuntu-3ubuntu0.18, OpenSSL 3.0.2 15 Mar 2022"
+version = "8.9"
+
+[[manifests]]
+repository = "root:ComplexGitSync"
+path = "ComplexGitSync/pixi.lock"
+digest = "sha256:d733a97c4968ed1bf74a2e18a6130a220f3b12bfb9d45588275f8eac8155cd48"
+platforms = [
+    "linux-64",
+    "osx-arm64",
+    "win-64",
+]
+
+[[manifests]]
+repository = "root:ComplexGitSync"
+path = "ComplexGitSync/pixi.toml"
+digest = "sha256:7046be883483826719b43a0cc06c7ec7f8ce9ff2df481594a45e217c2fbfe268"
+platforms = []
+
+[[manifests]]
+repository = "root:ComplexGitSync"
+path = "ComplexGitSync/pyproject.toml"
+digest = "sha256:93a1e7fb50012a5aca11dfc05ef5e6cac89c1c69635de9859219b6b6ad39bb0f"
+platforms = []
+
+[[manifests]]
+repository = "root"
+path = "pixi.lock"
+digest = "sha256:a53a2feafb152ffb80e8edeced706aa2608c929ac7bd4d47585f3878c8726008"
+platforms = [
+    "linux-64",
+]
+
+[[manifests]]
+repository = "root"
+path = "pixi.toml"
+digest = "sha256:c067c23f99f96af4434e4b8d9df4c957281de6e42b2970e0b34ed90205d7941b"
+platforms = []

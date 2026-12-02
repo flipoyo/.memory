@@ -1,0 +1,23 @@
+[entry]
+seq = 28
+prev = "sha256:6acd93d09536a89f4cf86e1b393fff54d37ebd3e599eba385c0e8eeb84d2f71f"
+recorded_at = "2026-12-02T11:23:11Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "cawaqs-4.3.2 update agent: CLAUDE.md states the orders of SpecTree §7 and AgentConduct §4.3 lanes, a root-only lane in a worktree and a lane touching a library or scripts never in parallel\nThe implement orders read a ticket roadmap first and update it on archiving; the digest carries the update agent, lane and roadmap rules. cawaqs-4.3.2 Merge4XIntoMain roadmap: ORX runs cgitsync merge 4X --into main; DEV1 holds LibprintReconcile (libprint 1.26), MergeRehearsal and CgsPinForMain\nComplexGitSync request SharedMainLine: a shared repository main line is its own main; DevTickets README lists the roadmap; short ticket merge-4XintoMain closed\nNo version, no code change; README stale 4.3.1 is LibprintReconcile L0",
+]
+state_id = "state(3fc30a4d53c1162617cf6906927865b1917d826efb167537463d94fe80b2f596)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:77bacbe06e16d1a9d0fb9cd82e08915f6c8d35219896d4584defd58dc76f08a0"
+entry_hash = "sha256:e55486dfb6431260df7f95d2823521bffbd71b2a6b8d329c0e0af6476380dbaa"
+environment = "env(537e2cf60c29c65cbcb12258fc05b3e845f493f33d41645039a8d26e4d3aafe7)"
+
+[entry.toolchain]
+cgitsync = "8.18.1"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

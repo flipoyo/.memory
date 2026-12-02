@@ -1,0 +1,22 @@
+[entry]
+seq = 27
+prev = "sha256:0f9f96aa374662d51338fa1d1487c8d0d16ee2109cba6f3ca6ff89f6d4536f06"
+recorded_at = "2026-12-02T10:41:14Z"
+command = "clone"
+argv = [
+    "bootstrap",
+    ".config/cawaqs-dev-4X.cgs",
+]
+state_id = "state(b06d67aecf64073bb1986edecbcea8c1b53f70489f3048fc6459a692338ee266)"
+state_dir = "state"
+outcome = "ok"
+commit_log = ""
+entry_hash = "sha256:6acd93d09536a89f4cf86e1b393fff54d37ebd3e599eba385c0e8eeb84d2f71f"
+environment = "env(eff6b28c8887f26d7bb1c716ac86d4cb79bb0f5b38cecda037bb934895286c8e)"
+
+[entry.toolchain]
+cgitsync = "8.18.1"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
