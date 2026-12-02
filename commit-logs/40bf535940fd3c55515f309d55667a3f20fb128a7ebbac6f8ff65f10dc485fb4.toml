@@ -1,0 +1,39 @@
+[[commit]]
+entry = 39
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "cawaqs_4X"
+sha = "8c43ac30126957254bb8c26feb4d1196c7467793"
+message = "cawaqs-4.3.3 update agent: owner commands transfer ticket, write DevPlanTicket and plan, one Operating Space rule, no quote character in commit messages\npixi run agentic lists and checks the owner commands; DevTickets dependency/CGS is now dependencies/ComplexGitSync\nNo version bump, no code change"
+authored_at = "2026-12-02T17:19:58+01:00"
+
+[[commit]]
+entry = 39
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "cawaqs_4X"
+sha = "18c4923a7fac175ed4cd905e60edb643c236117a"
+message = "cawaqs-4.3.3 update agent: owner commands transfer ticket, write DevPlanTicket and plan, one Operating Space rule, no quote character in commit messages\npixi run agentic lists and checks the owner commands; DevTickets dependency/CGS is now dependencies/ComplexGitSync\nNo version bump, no code change"
+authored_at = "2026-12-02T17:19:58+01:00"
+
+[[commit]]
+entry = 39
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "cawaqs_4X"
+sha = "398996eda5495c6db68154d71b31029bdea409d3"
+message = "cawaqs-4.3.3 update agent: owner commands transfer ticket, write DevPlanTicket and plan, one Operating Space rule, no quote character in commit messages\npixi run agentic lists and checks the owner commands; DevTickets dependency/CGS is now dependencies/ComplexGitSync\nNo version bump, no code change"
+authored_at = "2026-12-02T17:19:58+01:00"
+
+[[commit]]
+entry = 39
+repository = "cawaqs"
+repo_id = "root"
+scope = "project"
+branch = "4X"
+sha = "f83a5c3d36cf63b3f5f8013ac78a2a4f11229878"
+message = "cawaqs-4.3.3 update agent: owner commands transfer ticket, write DevPlanTicket and plan, one Operating Space rule, no quote character in commit messages\npixi run agentic lists and checks the owner commands; DevTickets dependency/CGS is now dependencies/ComplexGitSync\nNo version bump, no code change"
+authored_at = "2026-12-02T17:19:58+01:00"
