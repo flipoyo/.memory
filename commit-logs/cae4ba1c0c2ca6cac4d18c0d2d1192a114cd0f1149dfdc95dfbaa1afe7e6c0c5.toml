@@ -37,3 +37,43 @@ branch = "HT-BETA"
 sha = "688308a8d7861777d4b31ebb2b2ed04c8eca6d79"
 message = "cgs-1.14.1 update agent: the owner commands transfer ticket, write DevPlanTicket and plan, the rule that nobody writes outside the Operating Space, pixi run agentic with its check, commit messages without quote characters\ncontract_check.py moved from scripts to the private .dev mount, and update agent now finds a shared mount that was cloned afresh and is newer than the local level\nNo change under atcgs"
 authored_at = "2026-12-02T18:33:01+01:00"
+
+[[published]]
+entry = 45
+repository = ".localSpec"
+sha = "450bf19a0300f63ce6433dff791d4d65948a0283"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/cgs_HT-BETA"
+at = "2026-12-02T17:33:40+00:00"
+remote_commit = "450bf19a0300f63ce6433dff791d4d65948a0283"
+observed_at = "2026-12-02T17:33:40+00:00"
+
+[[published]]
+entry = 45
+repository = ".dev"
+sha = "d1749c2de38528c3b5d1cd255881e3b927b948df"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/cgs_HT-BETA"
+at = "2026-12-02T17:33:40+00:00"
+remote_commit = "d1749c2de38528c3b5d1cd255881e3b927b948df"
+observed_at = "2026-12-02T17:33:40+00:00"
+
+[[published]]
+entry = 45
+repository = ".claude"
+sha = "82b633e609a473c9f96057fcaca157b424379c17"
+remote = "github:flipoyo/.claude"
+ref = "refs/heads/cgs_HT-BETA"
+at = "2026-12-02T17:33:40+00:00"
+remote_commit = "82b633e609a473c9f96057fcaca157b424379c17"
+observed_at = "2026-12-02T17:33:40+00:00"
+
+[[published]]
+entry = 45
+repository = "cgs"
+sha = "688308a8d7861777d4b31ebb2b2ed04c8eca6d79"
+remote = "github:flipoyo/atCGS"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-02T17:33:40+00:00"
+remote_commit = "688308a8d7861777d4b31ebb2b2ed04c8eca6d79"
+observed_at = "2026-12-02T17:33:40+00:00"

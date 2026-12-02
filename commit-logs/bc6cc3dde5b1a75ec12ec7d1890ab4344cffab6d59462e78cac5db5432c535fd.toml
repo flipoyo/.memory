@@ -7,3 +7,13 @@ branch = "cgs_HT-BETA"
 sha = "50feece92795fbe100d7f1b3dfb963fc7ab99f29"
 message = "cgs-1.14.0 roles-clarification short ticket: the owner request kept verbatim, with the agent opinion as a draft spec\nTwo axes, repository roles OPX DEV USR PUB and machine levels ORX DEVX USRX, derived per twin and never widened; the Owner is the pinned key that signs both\nDecisions D1 to D5 open for the owner; adminSys /dat vs /data and the GX4G definitions to check"
 authored_at = "2026-12-02T01:16:16+01:00"
+
+[[published]]
+entry = 45
+repository = ".dev"
+sha = "50feece92795fbe100d7f1b3dfb963fc7ab99f29"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/cgs_HT-BETA"
+at = "2026-12-02T17:33:40+00:00"
+remote_commit = "d1749c2de38528c3b5d1cd255881e3b927b948df"
+observed_at = "2026-12-02T17:33:40+00:00"
