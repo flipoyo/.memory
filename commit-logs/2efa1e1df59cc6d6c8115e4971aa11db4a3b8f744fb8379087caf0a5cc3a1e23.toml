@@ -1,0 +1,9 @@
+[[commit]]
+entry = 131
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "716b8ab198027105890715b05215a3f1dac06569"
+message = "cgitsync-9.0.2 PinToolVersion archived: the release branch HT-BETA-v9.0.2 is cut, protected and tested on GitHub, and the pre-release ComplexGitSync-9.0.2 is immutable\nHtbsReady is now the one ticket ready on the HTBS roadmap; a dependency ticket tells CaWaQS that cgitsync 9.0.2 is on HT-BETA, and it is transferred to its short tickets\nTwo gaps are noted in the archived ticket: no test of a second initialise, and an exported cgs with a tag on a dependency that TagPin will lift"
+authored_at = "2026-12-02T19:36:10+01:00"

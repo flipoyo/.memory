@@ -1,0 +1,23 @@
+[entry]
+seq = 131
+prev = "sha256:d6aa549c91a6399ae6620278e0b08f0e369aaa32e4924c35576da3b51c2e89aa"
+recorded_at = "2026-12-02T18:36:11Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "cgitsync-9.0.2 PinToolVersion archived: the release branch HT-BETA-v9.0.2 is cut, protected and tested on GitHub, and the pre-release ComplexGitSync-9.0.2 is immutable\nHtbsReady is now the one ticket ready on the HTBS roadmap; a dependency ticket tells CaWaQS that cgitsync 9.0.2 is on HT-BETA, and it is transferred to its short tickets\nTwo gaps are noted in the archived ticket: no test of a second initialise, and an exported cgs with a tag on a dependency that TagPin will lift",
+]
+state_id = "state(2efa1e1df59cc6d6c8115e4971aa11db4a3b8f744fb8379087caf0a5cc3a1e23)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:94f69f28aac5ab3966631e196822b17a8c8c8beffa089107034fb25c3cd12f9e"
+entry_hash = "sha256:10295e554172b2dea382c072a63d25b1fc6ca7c6694a87b532769f1915eb3687"
+environment = "env(c349ab5aee0a240371a3f376b8bdcb88c004a092c5ce0f0adb819db153164d9a)"
+
+[entry.toolchain]
+cgitsync = "9.0.2"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

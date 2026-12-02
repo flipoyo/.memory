@@ -1,0 +1,31 @@
+[entry]
+seq = 129
+prev = "sha256:1df75954f678e5f78e67d245264d6da2058fa6ebfd23fd7aa3b449c67f0b96bb"
+recorded_at = "2026-12-02T17:56:43Z"
+command = "freeze_release"
+argv = [
+    "release",
+    "freeze",
+    "cgitsync-9.0.2 PinToolVersion: release of the tool on its release branch",
+]
+state_id = "state(8b3025908d7ca4061984177a8a7912fd061ac9845826eb34e69d94dbb6bec533)"
+state_dir = "state"
+outcome = "ok"
+commit_log = ""
+entry_hash = "sha256:44da9397c0f6e00685795fde5313414b8d5f31ecfe466674a00de7366d46a6ce"
+environment = "env(c349ab5aee0a240371a3f376b8bdcb88c004a092c5ce0f0adb819db153164d9a)"
+
+[entry.toolchain]
+cgitsync = "9.0.2"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
+
+[entry.release]
+"artefact:agent_contract" = "Anthropic Consumer Terms of Service, effective 2025-10-08 (consumer-subscription access path)"
+"artefact:src" = "0004.62"
+git_tag = "ComplexGitSync-9.0.2"
+project = "ComplexGitSync"
+"project:version" = "9.0.2"
+semver = "9.0.2"
