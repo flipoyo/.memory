@@ -1,0 +1,39 @@
+[[commit]]
+entry = 44
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "cgs_HT-BETA"
+sha = "450bf19a0300f63ce6433dff791d4d65948a0283"
+message = "cgs-1.14.1 update agent: the owner commands transfer ticket, write DevPlanTicket and plan, the rule that nobody writes outside the Operating Space, pixi run agentic with its check, commit messages without quote characters\ncontract_check.py moved from scripts to the private .dev mount, and update agent now finds a shared mount that was cloned afresh and is newer than the local level\nNo change under atcgs"
+authored_at = "2026-12-02T18:33:01+01:00"
+
+[[commit]]
+entry = 44
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "cgs_HT-BETA"
+sha = "d1749c2de38528c3b5d1cd255881e3b927b948df"
+message = "cgs-1.14.1 update agent: the owner commands transfer ticket, write DevPlanTicket and plan, the rule that nobody writes outside the Operating Space, pixi run agentic with its check, commit messages without quote characters\ncontract_check.py moved from scripts to the private .dev mount, and update agent now finds a shared mount that was cloned afresh and is newer than the local level\nNo change under atcgs"
+authored_at = "2026-12-02T18:33:01+01:00"
+
+[[commit]]
+entry = 44
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "cgs_HT-BETA"
+sha = "82b633e609a473c9f96057fcaca157b424379c17"
+message = "cgs-1.14.1 update agent: the owner commands transfer ticket, write DevPlanTicket and plan, the rule that nobody writes outside the Operating Space, pixi run agentic with its check, commit messages without quote characters\ncontract_check.py moved from scripts to the private .dev mount, and update agent now finds a shared mount that was cloned afresh and is newer than the local level\nNo change under atcgs"
+authored_at = "2026-12-02T18:33:01+01:00"
+
+[[commit]]
+entry = 44
+repository = "cgs"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "688308a8d7861777d4b31ebb2b2ed04c8eca6d79"
+message = "cgs-1.14.1 update agent: the owner commands transfer ticket, write DevPlanTicket and plan, the rule that nobody writes outside the Operating Space, pixi run agentic with its check, commit messages without quote characters\ncontract_check.py moved from scripts to the private .dev mount, and update agent now finds a shared mount that was cloned afresh and is newer than the local level\nNo change under atcgs"
+authored_at = "2026-12-02T18:33:01+01:00"
