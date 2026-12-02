@@ -1,0 +1,23 @@
+[entry]
+seq = 122
+prev = "sha256:ba62ada1b4e75887f3f1cb11ca190f7840131a0e89d6972bdaa808bc35036537"
+recorded_at = "2026-12-02T17:12:02Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "cgitsync-9.0.1 MergeIntoOpenLine: a merge --into refused for a line the tree has not opened now names the one command, cgitsync branch create target, once for the whole tree\nA target the root holds nowhere keeps its typing-mistake wording and offers nothing, and the dry run prints the same note; nothing is created by the merge\nUser guide, CHANGELOG and PDFs updated",
+]
+state_id = "state(b928ce9be5ab5e7546247929713c15dc2a246db1904e2eb6a0f1b698bc1bbac7)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:0a4ea8e4c35f4423349091d4ac34a5e082ca917740606e4752608b8c24ff05b6"
+entry_hash = "sha256:8e8f3e9ac51fd8ceea5a71499a4aca0bda1cd5b2407dc46503c26f676b84c038"
+environment = "env(fc284e1f8e63919a77a21bc5781d510f3444db3b9a4f093199e6ba39bb582a7f)"
+
+[entry.toolchain]
+cgitsync = "9.0.1"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

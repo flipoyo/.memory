@@ -27,3 +27,13 @@ ref = "refs/heads/ComplexGitSync_HT-BETA"
 at = "2026-12-02T16:28:34+00:00"
 remote_commit = "49df54d953667d09a31aae147dde11c351a280d9"
 observed_at = "2026-12-02T16:28:34+00:00"
+
+[[published]]
+entry = 121
+repository = ".claude"
+sha = "8bb4e5d844cba9c1cf0bd981339669e4bfc924aa"
+remote = "github:flipoyo/.claude"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-02T16:45:32+00:00"
+remote_commit = "cdefa07bbea330b8618218b83a788cdd1d1a43d4"
+observed_at = "2026-12-02T16:45:32+00:00"

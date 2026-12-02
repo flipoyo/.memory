@@ -87,3 +87,13 @@ ref = "refs/heads/HT-BETA"
 at = "2026-12-02T16:28:34+00:00"
 remote_commit = "1eddcc33237bf4c7473b4d48ae44754cc9c56383"
 observed_at = "2026-12-02T16:28:34+00:00"
+
+[[published]]
+entry = 121
+repository = ".claude"
+sha = "713a35ced2d773c6ce62531f3965adc849ea0aeb"
+remote = "github:flipoyo/.claude"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-02T16:45:32+00:00"
+remote_commit = "cdefa07bbea330b8618218b83a788cdd1d1a43d4"
+observed_at = "2026-12-02T16:45:32+00:00"

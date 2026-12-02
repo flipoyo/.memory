@@ -1,0 +1,29 @@
+[[commit]]
+entry = 122
+repository = "DocComplexGitSync"
+repo_id = "root:docs"
+scope = "project"
+branch = "ComplexGitSync_HT-BETA"
+sha = "9cf0a6294b7ad05113492e880ba944774a7b1b99"
+message = "cgitsync-9.0.1 MergeIntoOpenLine: a merge --into refused for a line the tree has not opened now names the one command, cgitsync branch create target, once for the whole tree\nA target the root holds nowhere keeps its typing-mistake wording and offers nothing, and the dry run prints the same note; nothing is created by the merge\nUser guide, CHANGELOG and PDFs updated"
+authored_at = "2026-12-02T18:12:02+01:00"
+
+[[commit]]
+entry = 122
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "313a7bb05e23070b49dd26a88b884cd31c8fc572"
+message = "cgitsync-9.0.1 MergeIntoOpenLine: a merge --into refused for a line the tree has not opened now names the one command, cgitsync branch create target, once for the whole tree\nA target the root holds nowhere keeps its typing-mistake wording and offers nothing, and the dry run prints the same note; nothing is created by the merge\nUser guide, CHANGELOG and PDFs updated"
+authored_at = "2026-12-02T18:12:02+01:00"
+
+[[commit]]
+entry = 122
+repository = "ComplexGitSync"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "14e5750b762739980df2eb294d3812c507a60aeb"
+message = "cgitsync-9.0.1 MergeIntoOpenLine: a merge --into refused for a line the tree has not opened now names the one command, cgitsync branch create target, once for the whole tree\nA target the root holds nowhere keeps its typing-mistake wording and offers nothing, and the dry run prints the same note; nothing is created by the merge\nUser guide, CHANGELOG and PDFs updated"
+authored_at = "2026-12-02T18:12:02+01:00"
