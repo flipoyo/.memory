@@ -57,3 +57,33 @@ ref = "refs/heads/ComplexGitSync_HT-BETA"
 at = "2026-12-02T11:25:29+00:00"
 remote_commit = "2a9ffde6754f1855be3af6aaff387990c30b178e"
 observed_at = "2026-12-02T11:25:29+00:00"
+
+[[published]]
+entry = 118
+repository = "DocComplexGitSync"
+sha = "9427a3617348bae14f718ef8d988848a68d2e1e9"
+remote = "github:flipoyo/DocComplexGitSync"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-02T16:28:34+00:00"
+remote_commit = "22099e60ba8ce58ae50765a126bbee04c1e64ec4"
+observed_at = "2026-12-02T16:28:34+00:00"
+
+[[published]]
+entry = 118
+repository = ".localSpec"
+sha = "0eb6b5b1cffa040123cec59d9720c4f49c1f8cb9"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-02T16:28:34+00:00"
+remote_commit = "49df54d953667d09a31aae147dde11c351a280d9"
+observed_at = "2026-12-02T16:28:34+00:00"
+
+[[published]]
+entry = 118
+repository = "ComplexGitSync"
+sha = "1194dca73fd58bb7ff471e3fa09f4c5951d33bd6"
+remote = "github:flipoyo/ComplexGitSync"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-02T16:28:34+00:00"
+remote_commit = "1eddcc33237bf4c7473b4d48ae44754cc9c56383"
+observed_at = "2026-12-02T16:28:34+00:00"

@@ -17,3 +17,13 @@ branch = "ComplexGitSync_HT-BETA"
 sha = "8bb4e5d844cba9c1cf0bd981339669e4bfc924aa"
 message = "cgitsync-8.18.1 update agent: CLAUDE.md states the orders of SpecTree §7, pulling only the shared mounts that moved with git pull --ff-only and re-deriving fill-ins, digest and orders from their diff\nThe implement orders gain AgentConduct §4.3's parallel lanes: one worker per lane launched at once with isolation worktree, root-repository files only, under one orchestrator\nThe digest carries both rules; no version, no code change"
 authored_at = "2026-12-02T01:46:46+01:00"
+
+[[published]]
+entry = 118
+repository = ".localSpec"
+sha = "7ed176615e5b38d05e2a54dcc28fb980ba0f0613"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-02T16:28:34+00:00"
+remote_commit = "49df54d953667d09a31aae147dde11c351a280d9"
+observed_at = "2026-12-02T16:28:34+00:00"

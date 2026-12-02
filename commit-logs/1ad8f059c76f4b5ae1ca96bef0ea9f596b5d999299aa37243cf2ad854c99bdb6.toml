@@ -1,0 +1,39 @@
+[[commit]]
+entry = 120
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "4872c760713198c4b9f6773b0b5ef9703227555f"
+message = "cgitsync-9.0.0 update agent: pixi run agentic --help lists the owner commands from a table in the manifest, and check-spectree fails when that list and the orders in CLAUDE.md differ\nThe script lives in the dev mount so another project starts from the same basis; CLAUDE.md states the orders of transfer ticket, write DevPlanTicket and plan, and the digest and the DevTickets README follow\nCommitMessageQuotes is filed in pile 2: a commit message holds no apostrophe, quote, backtick or dollar sign"
+authored_at = "2026-12-02T17:44:52+01:00"
+
+[[commit]]
+entry = 120
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "779441203ed139f33fedde52c4dd672c6f5cd6f2"
+message = "cgitsync-9.0.0 update agent: pixi run agentic --help lists the owner commands from a table in the manifest, and check-spectree fails when that list and the orders in CLAUDE.md differ\nThe script lives in the dev mount so another project starts from the same basis; CLAUDE.md states the orders of transfer ticket, write DevPlanTicket and plan, and the digest and the DevTickets README follow\nCommitMessageQuotes is filed in pile 2: a commit message holds no apostrophe, quote, backtick or dollar sign"
+authored_at = "2026-12-02T17:44:53+01:00"
+
+[[commit]]
+entry = 120
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "cdefa07bbea330b8618218b83a788cdd1d1a43d4"
+message = "cgitsync-9.0.0 update agent: pixi run agentic --help lists the owner commands from a table in the manifest, and check-spectree fails when that list and the orders in CLAUDE.md differ\nThe script lives in the dev mount so another project starts from the same basis; CLAUDE.md states the orders of transfer ticket, write DevPlanTicket and plan, and the digest and the DevTickets README follow\nCommitMessageQuotes is filed in pile 2: a commit message holds no apostrophe, quote, backtick or dollar sign"
+authored_at = "2026-12-02T17:44:53+01:00"
+
+[[commit]]
+entry = 120
+repository = "ComplexGitSync"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "c4b6e6ea196c94f6fb736f98e33018dcd30fee3c"
+message = "cgitsync-9.0.0 update agent: pixi run agentic --help lists the owner commands from a table in the manifest, and check-spectree fails when that list and the orders in CLAUDE.md differ\nThe script lives in the dev mount so another project starts from the same basis; CLAUDE.md states the orders of transfer ticket, write DevPlanTicket and plan, and the digest and the DevTickets README follow\nCommitMessageQuotes is filed in pile 2: a commit message holds no apostrophe, quote, backtick or dollar sign"
+authored_at = "2026-12-02T17:44:53+01:00"

@@ -37,3 +37,43 @@ branch = "HT-BETA"
 sha = "1eddcc33237bf4c7473b4d48ae44754cc9c56383"
 message = "cgitsync-9.0.0 SharedMainBranch: main is shared and never prefixed, so a shared repository is on main or on project_D, D passing down the tree, and the branch key of an entry is removed and refused by name\nA repository declared with two different default_branch values is refused by name, and an old project branch is reported by status and never renamed; this changes the branch each repository is derived onto, so it is a MAJOR release\nUser guide, specs, digest and CHANGELOG updated, PDFs rebuilt"
 authored_at = "2026-12-02T17:27:53+01:00"
+
+[[published]]
+entry = 118
+repository = "DocComplexGitSync"
+sha = "22099e60ba8ce58ae50765a126bbee04c1e64ec4"
+remote = "github:flipoyo/DocComplexGitSync"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-02T16:28:34+00:00"
+remote_commit = "22099e60ba8ce58ae50765a126bbee04c1e64ec4"
+observed_at = "2026-12-02T16:28:34+00:00"
+
+[[published]]
+entry = 118
+repository = ".localSpec"
+sha = "49df54d953667d09a31aae147dde11c351a280d9"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-02T16:28:34+00:00"
+remote_commit = "49df54d953667d09a31aae147dde11c351a280d9"
+observed_at = "2026-12-02T16:28:34+00:00"
+
+[[published]]
+entry = 118
+repository = ".dev"
+sha = "05bc2d498c9244c904e3084effc6a3b301646919"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-02T16:28:34+00:00"
+remote_commit = "05bc2d498c9244c904e3084effc6a3b301646919"
+observed_at = "2026-12-02T16:28:34+00:00"
+
+[[published]]
+entry = 118
+repository = "ComplexGitSync"
+sha = "1eddcc33237bf4c7473b4d48ae44754cc9c56383"
+remote = "github:flipoyo/ComplexGitSync"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-02T16:28:34+00:00"
+remote_commit = "1eddcc33237bf4c7473b4d48ae44754cc9c56383"
+observed_at = "2026-12-02T16:28:34+00:00"

@@ -1,0 +1,23 @@
+[entry]
+seq = 120
+prev = "sha256:064e8ac4082536951c38a2623f31484b7e67a562a39df8a6d68788d50ea306e9"
+recorded_at = "2026-12-02T16:44:53Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "cgitsync-9.0.0 update agent: pixi run agentic --help lists the owner commands from a table in the manifest, and check-spectree fails when that list and the orders in CLAUDE.md differ\nThe script lives in the dev mount so another project starts from the same basis; CLAUDE.md states the orders of transfer ticket, write DevPlanTicket and plan, and the digest and the DevTickets README follow\nCommitMessageQuotes is filed in pile 2: a commit message holds no apostrophe, quote, backtick or dollar sign",
+]
+state_id = "state(1ad8f059c76f4b5ae1ca96bef0ea9f596b5d999299aa37243cf2ad854c99bdb6)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:800fd59fd3415197f6de45070b7b5692e7088cb1746f0284e2739b1a4bf3293d"
+entry_hash = "sha256:51a3b1e0036053524464b91ee73f60610d4e78aff38f5f7a4276a15bcef08587"
+environment = "env(5163b9d95b17cfd06b293f5c4b6db2f1311664b971c03095df85c876ee239803)"
+
+[entry.toolchain]
+cgitsync = "9.0.0"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
