@@ -1,0 +1,23 @@
+[entry]
+seq = 109
+prev = "sha256:aa0bcb7ea2dac354223379b90bfb1bf4217f6d8afea384689bfcec4d0458811a"
+recorded_at = "2026-12-02T11:24:15Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "cgitsync-8.18.1 HTBS roadmap: PinToolVersion (DEV2) is added before HtbsReady, which now waits for it at gate G5; HTBS pins the tool on a protected release branch and a tag on an entry is refused by name\nTagPin (DEV2, pile 2) carries the fix of tag after the goal; HtbsReady gains the four pin checks and hands HTBS the release branch\nThe short ticket pin-tool-version is closed; the DevTickets README lists both new tickets",
+]
+state_id = "state(b65b5d5d0fb3ab2088dbc16f95ad6465014b72f44ffd21e7eb312de7fd21c316)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:619bdb09c2f46480a5afef8b134621296b63731f0a711e86c633814ff72c3d91"
+entry_hash = "sha256:40c3682e4bafb5c62c06415c62f49da9889cb53aec482c31a07d4d644f088c0c"
+environment = "env(bea612f4dbffc65b18ca6a4432c7f01a18557f81549ed517d4a328fd7af4cc5e)"
+
+[entry.toolchain]
+cgitsync = "8.18.1"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

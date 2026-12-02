@@ -1,0 +1,9 @@
+[[commit]]
+entry = 109
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "2a9ffde6754f1855be3af6aaff387990c30b178e"
+message = "cgitsync-8.18.1 HTBS roadmap: PinToolVersion (DEV2) is added before HtbsReady, which now waits for it at gate G5; HTBS pins the tool on a protected release branch and a tag on an entry is refused by name\nTagPin (DEV2, pile 2) carries the fix of tag after the goal; HtbsReady gains the four pin checks and hands HTBS the release branch\nThe short ticket pin-tool-version is closed; the DevTickets README lists both new tickets"
+authored_at = "2026-12-02T12:24:14+01:00"
