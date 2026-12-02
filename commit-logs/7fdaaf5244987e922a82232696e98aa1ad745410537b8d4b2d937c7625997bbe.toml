@@ -47,3 +47,13 @@ branch = "HT-BETA"
 sha = "1194dca73fd58bb7ff471e3fa09f4c5951d33bd6"
 message = "cgitsync-8.16.2 NestedInstall: a nested .cgs can declare the ComplexGitSync that runs initialise, which is adopted in place with its origin checked and its commit recorded, never deleted; a repository holding it in a folder inside it is refused by name\nnested_config auto now warns when a spec sits in .config/ or a root .cgs was grafted; the environment keys are documented, and the developer specs moved from examples/ to .config/\nTutorials 03 to 06, user guide, AdditionalSpecs, digest and CHANGELOG updated, PDFs rebuilt"
 authored_at = "2026-11-27T17:43:27+01:00"
+
+[[published]]
+entry = 110
+repository = ".dev"
+sha = "0d47e5f7d5f1927552be4e94f906a3201958fa51"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-02T11:25:29+00:00"
+remote_commit = "2a9ffde6754f1855be3af6aaff387990c30b178e"
+observed_at = "2026-12-02T11:25:29+00:00"

@@ -1,0 +1,23 @@
+[entry]
+seq = 111
+prev = "sha256:0c08962607652addd592b1655d88728c8a97e8d02d200df8a4c81d98534f543e"
+recorded_at = "2026-12-02T14:08:11Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "cgitsync-8.18.1 HTBS roadmap simplified: MergeIntoOpenLine moves to pile 2 after the goal and PinToolVersion is 1-3 again, the one ticket ready\nThe merge protocol already works: open the line with branch create, then merge into it; CaWaQS adopts it with its own convention\nMergeIntoOpenLine's user guide step states that protocol and that cgitsync never moves a library's own main",
+]
+state_id = "state(c1b491b32fa496288e13d6bdf19527722664cfc0063d5f332dabe0d0ee51728a)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:4e0b92cfa6c0a480a7845f5449288c97e080e17cab75181f612580ef80506fe6"
+entry_hash = "sha256:123be6664bf93c5f47718f6fe701c2edaa8d60b89645194e982e27a41fc1338d"
+environment = "env(bea612f4dbffc65b18ca6a4432c7f01a18557f81549ed517d4a328fd7af4cc5e)"
+
+[entry.toolchain]
+cgitsync = "8.18.1"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
