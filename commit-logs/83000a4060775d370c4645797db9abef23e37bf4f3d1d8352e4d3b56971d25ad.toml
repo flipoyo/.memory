@@ -7,3 +7,13 @@ branch = "cawaqs_4X"
 sha = "348a81d843d7afedfbac60e743814ab97dd6ddef"
 message = "cawaqs-4.3.5 CgsReleasePin archived, gate G2b reached: MergeRehearsal is ready\nMerge4XIntoMain roadmap updated; request ToolPinWarning filed for ComplexGitSync\nNo version bump, no code change"
 authored_at = "2026-12-02T19:54:34+01:00"
+
+[[published]]
+entry = 50
+repository = ".dev"
+sha = "348a81d843d7afedfbac60e743814ab97dd6ddef"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/cawaqs"
+at = "2026-12-02T19:49:58+00:00"
+remote_commit = ""
+observed_at = "2026-12-02T19:49:58+00:00"

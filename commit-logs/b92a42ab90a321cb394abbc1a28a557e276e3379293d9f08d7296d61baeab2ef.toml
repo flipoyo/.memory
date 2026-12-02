@@ -1,0 +1,19 @@
+[[commit]]
+entry = 51
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "cawaqs"
+sha = "5a3feee2fc463a84670cc756fb30da7d6c2cdc49"
+message = "cawaqs-4.4.0 transfer ticket PairGateOwnerBypass (P1 to P4) to ComplexGitSync HT-BETA, SharedMainLine and ToolPinWarning dropped, all closed here\nShort tickets filed: commit and push after the manual merge, cawaqs-dev-4X.cgs to cawaqs-dev-beta.cgs relying on HT-BETA\nNo version bump, no code change"
+authored_at = "2026-12-02T21:04:39+01:00"
+
+[[commit]]
+entry = 51
+repository = "cawaqs"
+repo_id = "root"
+scope = "project"
+branch = "main"
+sha = "8c295d5eb20e0aa71282472e9e2525ac35ca0420"
+message = "cawaqs-4.4.0 transfer ticket PairGateOwnerBypass (P1 to P4) to ComplexGitSync HT-BETA, SharedMainLine and ToolPinWarning dropped, all closed here\nShort tickets filed: commit and push after the manual merge, cawaqs-dev-4X.cgs to cawaqs-dev-beta.cgs relying on HT-BETA\nNo version bump, no code change"
+authored_at = "2026-12-02T21:04:39+01:00"

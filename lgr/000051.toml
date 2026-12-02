@@ -1,0 +1,23 @@
+[entry]
+seq = 51
+prev = "sha256:dd1406ff5e57d0a4b24fe6eabb395bb8ebd1cb6f06327c800292cf09d2786f32"
+recorded_at = "2026-12-02T20:04:40Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "cawaqs-4.4.0 transfer ticket PairGateOwnerBypass (P1 to P4) to ComplexGitSync HT-BETA, SharedMainLine and ToolPinWarning dropped, all closed here\nShort tickets filed: commit and push after the manual merge, cawaqs-dev-4X.cgs to cawaqs-dev-beta.cgs relying on HT-BETA\nNo version bump, no code change",
+]
+state_id = "state(b92a42ab90a321cb394abbc1a28a557e276e3379293d9f08d7296d61baeab2ef)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:b57799edf0f305b986e2df46f215fdd78d724ee4caf45083598a5b8adb6294b3"
+entry_hash = "sha256:f67e17bc12acc50101ce024102fb2d42dc8b21f6a9d431187f036be4767cbb87"
+environment = "env(2dcc47737b0a9d856e0bbf80a829de5bad4a2a5e70bbd43675f828a837ad81ba)"
+
+[entry.toolchain]
+cgitsync = "9.0.2"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
