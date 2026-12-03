@@ -1,0 +1,9 @@
+[[commit]]
+entry = 146
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "f80c361a72bd8a37bda4b608e31c80d60bc4b6fd"
+message = "cgitsync-9.2.0 HTBS roadmap: TagPin and SharedMainFollowUps move to pile 1 before HtbsReady, gates G10 and G11, by the owner answer tags and not branches\nTagPin gains T6, a gts that records a tagged dependency by tag and commit with no branch, and lanes; CaWaQS on cawaqs_4X with its agentic is the reference for the branch rule\nThe short ticket htbsready-checkout-fallback is closed into TagPin and HtbsReady section 1.4; SharedMainFollowUps gains F3 and lanes"
+authored_at = "2026-12-03T19:47:43+01:00"
