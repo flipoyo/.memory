@@ -1,0 +1,9 @@
+[[commit]]
+entry = 144
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "bfe3bbab1eed22246ac5d36dae74553d4a600ea1"
+message = "cgitsync-9.2.0 HtbsReady run: bootstrap of the real htbs-dev-beta.cgs is READY, checkout fails on the CaWaQS libraries cloned on their fallback\nShort ticket htbsready-checkout-fallback records the failure, the cause found and the checks not run: no release branch for 9.2.0, no ht-synthcase-1 tree, no VPS\nHtbsReady stays open; nothing was pushed"
+authored_at = "2026-12-03T15:49:01+01:00"

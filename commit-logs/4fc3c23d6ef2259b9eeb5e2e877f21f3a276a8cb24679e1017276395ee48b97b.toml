@@ -37,3 +37,43 @@ branch = "HT-BETA"
 sha = "39b8a12973ae23b081e0d7eb4bc2198be5c05ccf"
 message = "cgitsync-9.2.0 HumanOverride: commit --human replaces --owner-override and takes its reason or not, so --human alone records human override of the agentic\nThe old flag is removed with no alias and the pair gate refusal never names the new one; the run log key is human, and a blank reason is refused\nReleased as MINOR by the owner as a second exception, CHANGELOG, Versioning note, user guide, tutorials 1 and 2 and PDFs updated"
 authored_at = "2026-12-03T13:39:12+01:00"
+
+[[published]]
+entry = 143
+repository = "DocComplexGitSync"
+sha = "744ff306f5f70b9cca69f7d00e567af2df34b13e"
+remote = "github:flipoyo/DocComplexGitSync"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-03T12:39:50+00:00"
+remote_commit = "744ff306f5f70b9cca69f7d00e567af2df34b13e"
+observed_at = "2026-12-03T12:39:50+00:00"
+
+[[published]]
+entry = 143
+repository = ".localSpec"
+sha = "e18bb3a557f7131f6764d9442bc9532301046d84"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-03T12:39:50+00:00"
+remote_commit = "e18bb3a557f7131f6764d9442bc9532301046d84"
+observed_at = "2026-12-03T12:39:50+00:00"
+
+[[published]]
+entry = 143
+repository = ".dev"
+sha = "dcc3328fb676f1a62df0fc1b7752f1615f14ba55"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-03T12:39:50+00:00"
+remote_commit = "dcc3328fb676f1a62df0fc1b7752f1615f14ba55"
+observed_at = "2026-12-03T12:39:50+00:00"
+
+[[published]]
+entry = 143
+repository = "ComplexGitSync"
+sha = "39b8a12973ae23b081e0d7eb4bc2198be5c05ccf"
+remote = "github:flipoyo/ComplexGitSync"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-03T12:39:50+00:00"
+remote_commit = "39b8a12973ae23b081e0d7eb4bc2198be5c05ccf"
+observed_at = "2026-12-03T12:39:50+00:00"

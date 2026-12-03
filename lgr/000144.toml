@@ -1,0 +1,23 @@
+[entry]
+seq = 144
+prev = "sha256:e6aeb2958d0e355984666f2dfe6f7e86d1ac2101a068e265cd4173d68cb31974"
+recorded_at = "2026-12-03T14:49:02Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "cgitsync-9.2.0 HtbsReady run: bootstrap of the real htbs-dev-beta.cgs is READY, checkout fails on the CaWaQS libraries cloned on their fallback\nShort ticket htbsready-checkout-fallback records the failure, the cause found and the checks not run: no release branch for 9.2.0, no ht-synthcase-1 tree, no VPS\nHtbsReady stays open; nothing was pushed",
+]
+state_id = "state(4a4b3280946cc69e6a54f2962f917bf84456778f47eeb6cbf166ded056179c89)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:ddc27f46c30ce3c59129d9a690a1bc3a0ca09baedcb0608552ead027cfc2758d"
+entry_hash = "sha256:0bcff587229cf5642fccf49fa27683b26f11d18d3ef1166231497fc7f443a1a6"
+environment = "env(d878b65d62cc3aa19d79a2d21c720a22c233f5db02c42d6d20e1817e74330748)"
+
+[entry.toolchain]
+cgitsync = "9.2.0"
+dvc = "none"
+git = "git version 2.53.0"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
