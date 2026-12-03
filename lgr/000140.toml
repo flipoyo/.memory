@@ -1,0 +1,23 @@
+[entry]
+seq = 140
+prev = "sha256:0f089ffd881b0c82bfeff36ed9055a999543e067047244149c0794e6b09f5b83"
+recorded_at = "2026-12-03T12:09:21Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "cgitsync-9.1.0 write DevPlanTicket HumanOverride: commit --human with an optional reason replaces --owner-override, the old flag removed with no alias\nThe default reason is human override of the agentic, logged like a typed one, and tutorials 1 and 2 present the flag from the start\nPile 1 DEV2 before HtbsReady, which now waits for gate G9; release 9.2.0 MINOR by a second owner exception; the roadmap, HtbsReady and the DevTickets README follow",
+]
+state_id = "state(4331515492c96771628f6fb3696287ed996639d3d079e4360c71b9cefc9d8dcb)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:56e61276beeb2b0c92ee176279e8ecfe057151faf0f63c46a13240b7a9be8be8"
+entry_hash = "sha256:159fc82574490ae48944b86585fff0902258416066e64bbeba44db1fe9da9675"
+environment = "env(934864245998022f3c3c1cc2cd67c309c1f11e2da229176dbc7f7dbc5d53e3a4)"
+
+[entry.toolchain]
+cgitsync = "9.1.0"
+dvc = "none"
+git = "git version 2.53.0"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

@@ -1,0 +1,9 @@
+[[commit]]
+entry = 140
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "378128087b4e67b3dd6a853e71808c256d5d9e94"
+message = "cgitsync-9.1.0 write DevPlanTicket HumanOverride: commit --human with an optional reason replaces --owner-override, the old flag removed with no alias\nThe default reason is human override of the agentic, logged like a typed one, and tutorials 1 and 2 present the flag from the start\nPile 1 DEV2 before HtbsReady, which now waits for gate G9; release 9.2.0 MINOR by a second owner exception; the roadmap, HtbsReady and the DevTickets README follow"
+authored_at = "2026-12-03T13:09:20+01:00"
