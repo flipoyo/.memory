@@ -1,0 +1,23 @@
+[entry]
+seq = 142
+prev = "sha256:13ceede9c9d6b4f4cb7bd67a523231cbaae644420258a4487ebdffbc50f81382"
+recorded_at = "2026-12-03T12:39:12Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "cgitsync-9.2.0 HumanOverride: commit --human replaces --owner-override and takes its reason or not, so --human alone records human override of the agentic\nThe old flag is removed with no alias and the pair gate refusal never names the new one; the run log key is human, and a blank reason is refused\nReleased as MINOR by the owner as a second exception, CHANGELOG, Versioning note, user guide, tutorials 1 and 2 and PDFs updated",
+]
+state_id = "state(4fc3c23d6ef2259b9eeb5e2e877f21f3a276a8cb24679e1017276395ee48b97b)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:3b19a57f8abd940ac3efb2c2688be36b056aa57edc332c6bc55f21fdb707338c"
+entry_hash = "sha256:ac6e9ec8d725f656f987c39b6471ab8ea59e6618adcfdcdf48cf2b5338402561"
+environment = "env(d878b65d62cc3aa19d79a2d21c720a22c233f5db02c42d6d20e1817e74330748)"
+
+[entry.toolchain]
+cgitsync = "9.2.0"
+dvc = "none"
+git = "git version 2.53.0"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
