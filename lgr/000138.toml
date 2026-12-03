@@ -1,0 +1,23 @@
+[entry]
+seq = 138
+prev = "sha256:7279589350da1f798b96fcd2199b8d630b18e853797753c5a820a441b5293486"
+recorded_at = "2026-12-03T11:55:24Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "cgitsync-9.1.0 PairGateOwnerBypass: commit --owner-override skips only the pair gate and keeps its reason in the run log and the ledger, and the gate now says which record failed which role test\nmerge --strategy-option ours or theirs and a note for private repositories merge --into leaves behind; push logs one event per repository, counts only what moved and ends in error when one did not push\nA repository on another branch than its snapshot records is BRANCH-DRIFT in status and the .gts schema 1.2, every write command refuses it, and cgitsync branch adopt takes the live branches back; MINOR by the owner, an exception to MAJOR",
+]
+state_id = "state(06171422f38838c52200a4c3262fb6c79c73019fa4ef96a64793217431f0d11c)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:3de54b23a632f6552c360d5c4c8943a74b1374dd123c3ad93d0dc8f7118c7bad"
+entry_hash = "sha256:a17076d51beaebb57c2627afdd5ea0c20f96859b64ec3fec5cde8af27ce80b9d"
+environment = "env(934864245998022f3c3c1cc2cd67c309c1f11e2da229176dbc7f7dbc5d53e3a4)"
+
+[entry.toolchain]
+cgitsync = "9.1.0"
+dvc = "none"
+git = "git version 2.53.0"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

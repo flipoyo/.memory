@@ -1,0 +1,39 @@
+[[commit]]
+entry = 138
+repository = "DocComplexGitSync"
+repo_id = "root:docs"
+scope = "project"
+branch = "ComplexGitSync_HT-BETA"
+sha = "7b63aa1369463c621e3f5461af68195b8fa9a390"
+message = "cgitsync-9.1.0 PairGateOwnerBypass: commit --owner-override skips only the pair gate and keeps its reason in the run log and the ledger, and the gate now says which record failed which role test\nmerge --strategy-option ours or theirs and a note for private repositories merge --into leaves behind; push logs one event per repository, counts only what moved and ends in error when one did not push\nA repository on another branch than its snapshot records is BRANCH-DRIFT in status and the .gts schema 1.2, every write command refuses it, and cgitsync branch adopt takes the live branches back; MINOR by the owner, an exception to MAJOR"
+authored_at = "2026-12-03T12:55:24+01:00"
+
+[[commit]]
+entry = 138
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "098ebf174b4d51681485b8b0d6cff4c19fb52de2"
+message = "cgitsync-9.1.0 PairGateOwnerBypass: commit --owner-override skips only the pair gate and keeps its reason in the run log and the ledger, and the gate now says which record failed which role test\nmerge --strategy-option ours or theirs and a note for private repositories merge --into leaves behind; push logs one event per repository, counts only what moved and ends in error when one did not push\nA repository on another branch than its snapshot records is BRANCH-DRIFT in status and the .gts schema 1.2, every write command refuses it, and cgitsync branch adopt takes the live branches back; MINOR by the owner, an exception to MAJOR"
+authored_at = "2026-12-03T12:55:24+01:00"
+
+[[commit]]
+entry = 138
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "2763e36db5fae0ea987b935113d5acfaf7964a97"
+message = "cgitsync-9.1.0 PairGateOwnerBypass: commit --owner-override skips only the pair gate and keeps its reason in the run log and the ledger, and the gate now says which record failed which role test\nmerge --strategy-option ours or theirs and a note for private repositories merge --into leaves behind; push logs one event per repository, counts only what moved and ends in error when one did not push\nA repository on another branch than its snapshot records is BRANCH-DRIFT in status and the .gts schema 1.2, every write command refuses it, and cgitsync branch adopt takes the live branches back; MINOR by the owner, an exception to MAJOR"
+authored_at = "2026-12-03T12:55:24+01:00"
+
+[[commit]]
+entry = 138
+repository = "ComplexGitSync"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "feef4f55b2c88384ea9378cf77c8c4ff530b685f"
+message = "cgitsync-9.1.0 PairGateOwnerBypass: commit --owner-override skips only the pair gate and keeps its reason in the run log and the ledger, and the gate now says which record failed which role test\nmerge --strategy-option ours or theirs and a note for private repositories merge --into leaves behind; push logs one event per repository, counts only what moved and ends in error when one did not push\nA repository on another branch than its snapshot records is BRANCH-DRIFT in status and the .gts schema 1.2, every write command refuses it, and cgitsync branch adopt takes the live branches back; MINOR by the owner, an exception to MAJOR"
+authored_at = "2026-12-03T12:55:24+01:00"
