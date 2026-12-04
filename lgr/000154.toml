@@ -1,0 +1,23 @@
+[entry]
+seq = 154
+prev = "sha256:0bfa9e34aadf9dc9f0d5c108fa735123501e8c899e98e59944517a7f59eddc80"
+recorded_at = "2026-12-04T14:45:02Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "cgitsync-9.2.0 write DevPlanTicket: CiOnDemand keeps in CI only what no local run can check, macOS and Windows tests, golden vectors and versioning\nCI runs on demand when cgitsync push --ci pushes a ci tag to the root with git alone, never twice for one commit, every tag kept; versioning reads from the previous ci tag\nA push sending a --human commit without --ci says so; pile 2 on HT-BETA after CommitIntegrity and TagPin; the short ticket ci-scope is closed",
+]
+state_id = "state(6c05f0119a1e6634844337b26a9092530251d7c9bb240d8582cb34f8d402568e)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:a36c7ac8b3d11cdc0a264f0cf5b926a18a63f991a9f8ed0a91727a5a530f0a30"
+entry_hash = "sha256:005eb52400feb5c37c0251ee5b61bf361e17bfbae7b862872d4ff23476ad613c"
+environment = "env(b47b053f0cab86518d1ded77cb5351be07346b3eb883da7d5ce1866d5510b693)"
+
+[entry.toolchain]
+cgitsync = "9.2.0"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
