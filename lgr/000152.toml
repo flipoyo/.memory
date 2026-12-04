@@ -1,0 +1,23 @@
+[entry]
+seq = 152
+prev = "sha256:7f23b3361eddcac0f90e779167694f065f6ec32d1436f282ee11ec01c1e3e85a"
+recorded_at = "2026-12-04T14:21:44Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "cgitsync-9.2.0 write DevPlanTicket: CommitIntegrity plans a refusal in cgitsync commit and release freeze of any nested repository no gitmodules declares, with or without --human\nDeclared mounts get no exception, status only warns, push does not check, MINOR; DEV2 on the HTBS roadmap before TagPin, which waits for it, no gate for HtbsReady\nThe short ticket tree-integrity-ci is closed, and the new short ticket ci-scope asks what CI is for and what must remain when a person commits with --human",
+]
+state_id = "state(94a1d0dae7ffa54e287cd07ae6a200a75b09eb4c5c11df59e06202c2d5d53033)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:e3f933e462509f4df7c3c2a9a55013f9420c4c756dd3866cee2b9aca579cc15f"
+entry_hash = "sha256:0f2f4b2e73c7d1244333cba091dee2ae449b7d7c5c6d6063e1bbbd83f07293c0"
+environment = "env(b47b053f0cab86518d1ded77cb5351be07346b3eb883da7d5ce1866d5510b693)"
+
+[entry.toolchain]
+cgitsync = "9.2.0"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

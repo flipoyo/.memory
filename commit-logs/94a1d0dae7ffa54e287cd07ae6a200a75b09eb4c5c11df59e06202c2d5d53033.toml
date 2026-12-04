@@ -1,0 +1,9 @@
+[[commit]]
+entry = 152
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "effc0e73440f0c5d65709c11ad0fedab12a79df6"
+message = "cgitsync-9.2.0 write DevPlanTicket: CommitIntegrity plans a refusal in cgitsync commit and release freeze of any nested repository no gitmodules declares, with or without --human\nDeclared mounts get no exception, status only warns, push does not check, MINOR; DEV2 on the HTBS roadmap before TagPin, which waits for it, no gate for HtbsReady\nThe short ticket tree-integrity-ci is closed, and the new short ticket ci-scope asks what CI is for and what must remain when a person commits with --human"
+authored_at = "2026-12-04T15:21:43+01:00"
