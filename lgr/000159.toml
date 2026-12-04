@@ -1,0 +1,23 @@
+[entry]
+seq = 159
+prev = "sha256:4936c6786a2bcf5fd69fbcb21cda23023e4bae2e3b573af8677b2b6241ab5885"
+recorded_at = "2026-12-04T15:59:40Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "cgitsync-9.3.0 CommitIntegrity: add, commit and release freeze now refuse, before anything is staged, a repository nested in another that no .gitmodules declares, a gitlink or an untracked worktree, with or without --human, and status warns of each without counting an error\nStrayRepositoryGuard names the repository, the path and the command that settles it, and a repository the .cgs declares is refused like any other; push does not check, commit.py and push.py ceilings raised by the owner\nReleased as MINOR by the owner, CHANGELOG, user guide, AdditionalSpecs, digest and PDFs updated; the six merge strategy tests that fail on HT-BETA before this change still do",
+]
+state_id = "state(1e29f64202eda46d5c596fa397d662eab800f74d8d991e92a61346424a04af83)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:98d7ec114927e0d71e6131ab0ba22a9021145feaafbe7e3c3127aa950f40c820"
+entry_hash = "sha256:1e76453163b1540c91f4c476483120ba69d333480499600c0b63111e678852d5"
+environment = "env(9828a78e2aa8f4770bd846df2d672b425d13bf442545f865f6b0cd9aa03b4454)"
+
+[entry.toolchain]
+cgitsync = "9.3.0"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
