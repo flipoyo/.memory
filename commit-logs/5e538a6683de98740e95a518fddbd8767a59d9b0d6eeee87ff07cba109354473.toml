@@ -1,0 +1,29 @@
+[[commit]]
+entry = 149
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "3f2d50c147b5e3c9e0e67203187525d270f1882d"
+message = "cgitsync-9.2.0 update agent: DevSpec moved by TreeIntegrity, and the local level now orders the lead to remove each merged lane working copy and branch\nThe integrity guard runs before every commit message in every repository touched, and once per clone as a pre-commit hook; digest and developer guide follow\nShort ticket tree-integrity-ci filed for the CI audit of the branch tip and a pixi task"
+authored_at = "2026-12-04T14:54:59+01:00"
+
+[[commit]]
+entry = 149
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "cb6c435d569bc91a9420122f26c6edd9e838a2dc"
+message = "cgitsync-9.2.0 update agent: DevSpec moved by TreeIntegrity, and the local level now orders the lead to remove each merged lane working copy and branch\nThe integrity guard runs before every commit message in every repository touched, and once per clone as a pre-commit hook; digest and developer guide follow\nShort ticket tree-integrity-ci filed for the CI audit of the branch tip and a pixi task"
+authored_at = "2026-12-04T14:54:59+01:00"
+
+[[commit]]
+entry = 149
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "c04312eb418495fc32f616db9f9dbb443bcbb414"
+message = "cgitsync-9.2.0 update agent: DevSpec moved by TreeIntegrity, and the local level now orders the lead to remove each merged lane working copy and branch\nThe integrity guard runs before every commit message in every repository touched, and once per clone as a pre-commit hook; digest and developer guide follow\nShort ticket tree-integrity-ci filed for the CI audit of the branch tip and a pixi task"
+authored_at = "2026-12-04T14:54:59+01:00"

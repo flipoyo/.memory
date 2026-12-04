@@ -1,0 +1,23 @@
+[entry]
+seq = 149
+prev = "sha256:8a7752e86f640f7df8736a705b9e7fd4f51828fc4565291cacb2083100f2d441"
+recorded_at = "2026-12-04T13:55:00Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "cgitsync-9.2.0 update agent: DevSpec moved by TreeIntegrity, and the local level now orders the lead to remove each merged lane working copy and branch\nThe integrity guard runs before every commit message in every repository touched, and once per clone as a pre-commit hook; digest and developer guide follow\nShort ticket tree-integrity-ci filed for the CI audit of the branch tip and a pixi task",
+]
+state_id = "state(5e538a6683de98740e95a518fddbd8767a59d9b0d6eeee87ff07cba109354473)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:9c3b2ef411b52d6a5c59fa7e98b53ee2e396e5117b6a6d584bc5744cc7de5448"
+entry_hash = "sha256:568b257703f3d1ece692f821f250a6b602446fd30c1f555b557d857968c89d08"
+environment = "env(b47b053f0cab86518d1ded77cb5351be07346b3eb883da7d5ce1866d5510b693)"
+
+[entry.toolchain]
+cgitsync = "9.2.0"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
