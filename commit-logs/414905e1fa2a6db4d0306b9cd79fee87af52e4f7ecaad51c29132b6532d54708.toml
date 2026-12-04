@@ -1,0 +1,9 @@
+[[commit]]
+entry = 156
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "f0f5f6de5f11e0c3d3dcc315f108a53afa48f624"
+message = "cgitsync-9.2.0 short ticket merkleroot-pin: pin a dependency by the MerkleRoot of a gts State instead of a tag, for a whole project or repository by repository\nA State names every commit, so no tag has to exist in the dependency and no branch is derived for it; release load by State hash is the starting point\nNot planned yet; TagPin pins by tag in the meantime"
+authored_at = "2026-12-04T15:57:07+01:00"

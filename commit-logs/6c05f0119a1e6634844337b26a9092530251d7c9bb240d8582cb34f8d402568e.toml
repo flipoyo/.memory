@@ -7,3 +7,13 @@ branch = "ComplexGitSync_HT-BETA"
 sha = "dfc96149c066fcf1b27f05a8fe4b28c11b219e96"
 message = "cgitsync-9.2.0 write DevPlanTicket: CiOnDemand keeps in CI only what no local run can check, macOS and Windows tests, golden vectors and versioning\nCI runs on demand when cgitsync push --ci pushes a ci tag to the root with git alone, never twice for one commit, every tag kept; versioning reads from the previous ci tag\nA push sending a --human commit without --ci says so; pile 2 on HT-BETA after CommitIntegrity and TagPin; the short ticket ci-scope is closed"
 authored_at = "2026-12-04T15:45:00+01:00"
+
+[[published]]
+entry = 155
+repository = ".dev"
+sha = "dfc96149c066fcf1b27f05a8fe4b28c11b219e96"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-04T14:45:52+00:00"
+remote_commit = "dfc96149c066fcf1b27f05a8fe4b28c11b219e96"
+observed_at = "2026-12-04T14:45:52+00:00"

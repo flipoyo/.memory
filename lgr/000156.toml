@@ -1,0 +1,23 @@
+[entry]
+seq = 156
+prev = "sha256:0935989fab99e66e9cba9210c6ddfec7bf4cf487b76f9b780845548eebe38552"
+recorded_at = "2026-12-04T14:57:08Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "cgitsync-9.2.0 short ticket merkleroot-pin: pin a dependency by the MerkleRoot of a gts State instead of a tag, for a whole project or repository by repository\nA State names every commit, so no tag has to exist in the dependency and no branch is derived for it; release load by State hash is the starting point\nNot planned yet; TagPin pins by tag in the meantime",
+]
+state_id = "state(414905e1fa2a6db4d0306b9cd79fee87af52e4f7ecaad51c29132b6532d54708)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:0651df44d175125c3f38761f11883dc4bbd758a0a6df62285bfe997fdf4be04f"
+entry_hash = "sha256:0edad47d999c0f04ac1ec2c2452336b88061f957c8a59cc04d9a8f902d15441f"
+environment = "env(b47b053f0cab86518d1ded77cb5351be07346b3eb883da7d5ce1866d5510b693)"
+
+[entry.toolchain]
+cgitsync = "9.2.0"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
