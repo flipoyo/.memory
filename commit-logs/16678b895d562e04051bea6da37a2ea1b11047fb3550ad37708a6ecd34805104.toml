@@ -27,3 +27,33 @@ branch = "HT-BETA"
 sha = "9a0cee884f1dbb728eb81c7488b7adcc43c68619"
 message = "cgitsync-9.5.1 SharedMainFollowUps: the end of initialise, bootstrap, pull and release load now names an old project branch of a shared library that holds a commit main lacks, once per repository, with the git command of status, nothing renamed, merged, deleted or pushed\nThe tutorials and the docs teach the 9.0.0 branch rule and show a pinned dependency; released as PATCH, no stored format changed, cli/_shared.py ceiling raised by one line by the owner\nCHANGELOG, PDFs and plan updated; the six merge strategy tests failing on HT-BETA before still do"
 authored_at = "2026-12-05T16:53:22+01:00"
+
+[[published]]
+entry = 168
+repository = "DocComplexGitSync"
+sha = "a02c1ebb0231360d1e1af8b618a2e2be1be5364c"
+remote = "github:flipoyo/DocComplexGitSync"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-05T15:53:56+00:00"
+remote_commit = "a02c1ebb0231360d1e1af8b618a2e2be1be5364c"
+observed_at = "2026-12-05T15:53:56+00:00"
+
+[[published]]
+entry = 168
+repository = ".dev"
+sha = "74c9de2c5a63a4c920605056cba71f0d6b56ae0a"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-05T15:53:56+00:00"
+remote_commit = "74c9de2c5a63a4c920605056cba71f0d6b56ae0a"
+observed_at = "2026-12-05T15:53:56+00:00"
+
+[[published]]
+entry = 168
+repository = "ComplexGitSync"
+sha = "9a0cee884f1dbb728eb81c7488b7adcc43c68619"
+remote = "github:flipoyo/ComplexGitSync"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-05T15:53:56+00:00"
+remote_commit = "9a0cee884f1dbb728eb81c7488b7adcc43c68619"
+observed_at = "2026-12-05T15:53:56+00:00"

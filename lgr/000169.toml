@@ -1,0 +1,23 @@
+[entry]
+seq = 169
+prev = "sha256:88427546678de5885e436591e00f25f0c473e3f1700d9239a48d9ce09ff374d8"
+recorded_at = "2026-12-05T16:45:17Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "cgitsync-9.5.1 HtbsReady second run: section 1.5 written against a pinned copy of HTBS htbs-dev-beta.cgs, bootstrap READY with 30 repositories and errors=0, 19 pins by tag in a schema 1.4 State, checkout round trip fixed\nFindings F-A to F-E recorded, short ticket htas-stray-gitlink filed for HTAS; the data round trip, the second machine and the release branch pin still wait for the owner\nThe ticket stays open",
+]
+state_id = "state(906380be735cea67c986494cc4648f50e8a0022ec1196179cbbc4c57b5a4f32c)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:e7d11b52530099989321152307e7da7cf22a0668edd58c55722cb287bd5caf02"
+entry_hash = "sha256:27d505d3e9f064b89d515db028c9ef8f4308aeae2ec310e58cb70e97d6cd9bd3"
+environment = "env(2dde81c3d119f519f65f1f88ac494b1d1b0d73150c504d082cad3c594a43ba1e)"
+
+[entry.toolchain]
+cgitsync = "9.5.1"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
