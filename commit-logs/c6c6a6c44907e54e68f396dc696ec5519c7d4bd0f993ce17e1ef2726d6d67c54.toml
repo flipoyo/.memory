@@ -1,0 +1,39 @@
+[[commit]]
+entry = 161
+repository = "DocComplexGitSync"
+repo_id = "root:docs"
+scope = "project"
+branch = "ComplexGitSync_HT-BETA"
+sha = "99656e758cde0845a01cb62770cc6670df134272"
+message = "cgitsync-9.4.0 TagPin: a tag typed on a .cgs entry is now a pin, a fixed detached commit that install, checkout, branch create, merge, push and release load leave alone, inherited by every repository a nested .cgs declares, a library lacking it refused by name before cloning\nThe .gts records a pinned entry by tag and commit only, in schema 1.3 which older builds refuse by name, and a commit held by a pushed remote tag counts as published; released as MINOR by the owner as a third exception, the PinToolVersion refusal lifted, CHANGELOG, Versioning, user guide, AdditionalSpecs and PDFs updated, the six merge strategy tests failing on HT-BETA before still do\nMerkleRelease planned as HT-BETA_1-5_DEV2: a release tag keeps its name project-M.m.p and links it to a release root seeded by the project name over the commit of each repository, checked by release load and by a pin, MerkleCore.md as core spec; merkleroot-pin and merkle-release-tag closed, HtbsReady waits for G12, CiOnDemand for MerkleRelease"
+authored_at = "2026-12-05T13:48:20+01:00"
+
+[[commit]]
+entry = 161
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "96bbcaaf7ab42fd2a924f55cfadf343e207f2dcf"
+message = "cgitsync-9.4.0 TagPin: a tag typed on a .cgs entry is now a pin, a fixed detached commit that install, checkout, branch create, merge, push and release load leave alone, inherited by every repository a nested .cgs declares, a library lacking it refused by name before cloning\nThe .gts records a pinned entry by tag and commit only, in schema 1.3 which older builds refuse by name, and a commit held by a pushed remote tag counts as published; released as MINOR by the owner as a third exception, the PinToolVersion refusal lifted, CHANGELOG, Versioning, user guide, AdditionalSpecs and PDFs updated, the six merge strategy tests failing on HT-BETA before still do\nMerkleRelease planned as HT-BETA_1-5_DEV2: a release tag keeps its name project-M.m.p and links it to a release root seeded by the project name over the commit of each repository, checked by release load and by a pin, MerkleCore.md as core spec; merkleroot-pin and merkle-release-tag closed, HtbsReady waits for G12, CiOnDemand for MerkleRelease"
+authored_at = "2026-12-05T13:48:20+01:00"
+
+[[commit]]
+entry = 161
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "709f8539ddc18cba44d1ee2a74ba771a4c8ed5ae"
+message = "cgitsync-9.4.0 TagPin: a tag typed on a .cgs entry is now a pin, a fixed detached commit that install, checkout, branch create, merge, push and release load leave alone, inherited by every repository a nested .cgs declares, a library lacking it refused by name before cloning\nThe .gts records a pinned entry by tag and commit only, in schema 1.3 which older builds refuse by name, and a commit held by a pushed remote tag counts as published; released as MINOR by the owner as a third exception, the PinToolVersion refusal lifted, CHANGELOG, Versioning, user guide, AdditionalSpecs and PDFs updated, the six merge strategy tests failing on HT-BETA before still do\nMerkleRelease planned as HT-BETA_1-5_DEV2: a release tag keeps its name project-M.m.p and links it to a release root seeded by the project name over the commit of each repository, checked by release load and by a pin, MerkleCore.md as core spec; merkleroot-pin and merkle-release-tag closed, HtbsReady waits for G12, CiOnDemand for MerkleRelease"
+authored_at = "2026-12-05T13:48:20+01:00"
+
+[[commit]]
+entry = 161
+repository = "ComplexGitSync"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "277f283aaa4f3e3a7ecfb78d8f1f47c625fe4daf"
+message = "cgitsync-9.4.0 TagPin: a tag typed on a .cgs entry is now a pin, a fixed detached commit that install, checkout, branch create, merge, push and release load leave alone, inherited by every repository a nested .cgs declares, a library lacking it refused by name before cloning\nThe .gts records a pinned entry by tag and commit only, in schema 1.3 which older builds refuse by name, and a commit held by a pushed remote tag counts as published; released as MINOR by the owner as a third exception, the PinToolVersion refusal lifted, CHANGELOG, Versioning, user guide, AdditionalSpecs and PDFs updated, the six merge strategy tests failing on HT-BETA before still do\nMerkleRelease planned as HT-BETA_1-5_DEV2: a release tag keeps its name project-M.m.p and links it to a release root seeded by the project name over the commit of each repository, checked by release load and by a pin, MerkleCore.md as core spec; merkleroot-pin and merkle-release-tag closed, HtbsReady waits for G12, CiOnDemand for MerkleRelease"
+authored_at = "2026-12-05T13:48:20+01:00"

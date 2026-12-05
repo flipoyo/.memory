@@ -47,3 +47,43 @@ branch = "HT-BETA"
 sha = "458752ef21eba7afa38cc3811152dc53536c37be"
 message = "cgitsync-9.3.0 CommitIntegrity: add, commit and release freeze now refuse, before anything is staged, a repository nested in another that no .gitmodules declares, a gitlink or an untracked worktree, with or without --human, and status warns of each without counting an error\nStrayRepositoryGuard names the repository, the path and the command that settles it, and a repository the .cgs declares is refused like any other; push does not check, commit.py and push.py ceilings raised by the owner\nReleased as MINOR by the owner, CHANGELOG, user guide, AdditionalSpecs, digest and PDFs updated; the six merge strategy tests that fail on HT-BETA before this change still do"
 authored_at = "2026-12-04T16:59:39+01:00"
+
+[[published]]
+entry = 160
+repository = "DocComplexGitSync"
+sha = "d80113b985fd794e37aefcd7d167b5fb6485c4f9"
+remote = "github:flipoyo/DocComplexGitSync"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-04T16:00:50+00:00"
+remote_commit = "d80113b985fd794e37aefcd7d167b5fb6485c4f9"
+observed_at = "2026-12-04T16:00:50+00:00"
+
+[[published]]
+entry = 160
+repository = ".localSpec"
+sha = "4ed1702c636ba5202b403c0168003c1af7550a75"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-04T16:00:50+00:00"
+remote_commit = "4ed1702c636ba5202b403c0168003c1af7550a75"
+observed_at = "2026-12-04T16:00:50+00:00"
+
+[[published]]
+entry = 160
+repository = ".dev"
+sha = "cf6a16a0af7ab3312908ca59b131376b971fe70d"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-04T16:00:50+00:00"
+remote_commit = "cf6a16a0af7ab3312908ca59b131376b971fe70d"
+observed_at = "2026-12-04T16:00:50+00:00"
+
+[[published]]
+entry = 160
+repository = "ComplexGitSync"
+sha = "458752ef21eba7afa38cc3811152dc53536c37be"
+remote = "github:flipoyo/ComplexGitSync"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-04T16:00:50+00:00"
+remote_commit = "458752ef21eba7afa38cc3811152dc53536c37be"
+observed_at = "2026-12-04T16:00:50+00:00"
