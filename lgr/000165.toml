@@ -1,0 +1,23 @@
+[entry]
+seq = 165
+prev = "sha256:d93fa5fe2af57eb47bd448d653fb4a46cefb30254f3d79e962b0e0530ac1b27f"
+recorded_at = "2026-12-05T14:01:24Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "cgitsync-9.5.0 MerkleRelease: a release tag project-M.m.p now carries a release root in its annotated body, a Merkle root seeded by the project name over the commit of every repository it lists, a nested pinned project counting as one component\nrelease load checks it before and after, a pin is verified after its clone and refused by name on a mismatch, a tag with no root installs with an unverified warning, the .gts records pinned_root in schema 1.4 which older builds refuse by name, and release list shows the root\nReleased as MINOR by the owner as a fourth exception, MerkleCore.md added as the core spec, CHANGELOG, Versioning, user guide, AdditionalSpecs and PDFs updated; the six merge strategy tests failing on HT-BETA before still do",
+]
+state_id = "state(f7b41bcae69783e84ce677f179d9febac1bde305428c2c33dbeef818e98998c2)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:8f3622dbebf2068775c954fb94ff611f028a9a5bb015c95352e0c1615549bae7"
+entry_hash = "sha256:afe469a7e95290efb2b07de7a439be91b5a65796245de322629da36170a602be"
+environment = "env(a9d27349b20eabff78b5d9a36743c6cb257b7e961fb8ca532d55578a5bc4b813)"
+
+[entry.toolchain]
+cgitsync = "9.5.0"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
