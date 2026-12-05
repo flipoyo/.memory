@@ -1,0 +1,23 @@
+[entry]
+seq = 163
+prev = "sha256:ba88381df1bd3a42dd7b1f77b57ca77ec849cbb9a28f8fa6ed78fcb83b34bd02"
+recorded_at = "2026-12-05T12:52:21Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "cgitsync-9.4.0 TagPin: a tag typed on a .cgs entry is now a pin, a fixed detached commit that install, checkout, branch create, merge, push and release load leave alone, inherited by every repository a nested .cgs declares, a library lacking it refused by name before cloning\nThe .gts records a pinned entry by tag and commit only, in schema 1.3 which older builds refuse by name, and a commit held by a pushed remote tag counts as published; released as MINOR by the owner as a third exception, the PinToolVersion refusal lifted, CHANGELOG, Versioning, user guide, AdditionalSpecs and PDFs updated, the six merge strategy tests failing on HT-BETA before still do\nMerkleRelease planned as HT-BETA_1-4_DEV2, now the ready ticket before SharedMainFollowUps: a release tag keeps its name project-M.m.p and links it to a release root seeded by the project name over the commit of each repository, checked by release load and by a pin, MerkleCore.md as core spec; merkleroot-pin and merkle-release-tag closed, HtbsReady waits for G12, CiOnDemand for MerkleRelease",
+]
+state_id = "state(19d33e5fadac4a98056ce9c9ef84adc39b1f4012a588c2f74cc879f2f22233af)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:0a8a2e0940d916c281183f5fbb68615701aab9a32ae436b950309a3e0d522018"
+entry_hash = "sha256:85731034b317d727225a643fc379f6b0780a35be5d4470f064a5f8a2f8617c25"
+environment = "env(56d3ef401dbd03ebe3dc0e09103efc0b42b30f90ac55767a24e5b8cc79c4d322)"
+
+[entry.toolchain]
+cgitsync = "9.4.0"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
