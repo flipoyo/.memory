@@ -37,3 +37,43 @@ branch = "HT-BETA"
 sha = "c297786c707ea6cdaf24bd47075f62e687d61bd0"
 message = "cgitsync-9.5.0 MerkleRelease: a release tag project-M.m.p now carries a release root in its annotated body, a Merkle root seeded by the project name over the commit of every repository it lists, a nested pinned project counting as one component\nrelease load checks it before and after, a pin is verified after its clone and refused by name on a mismatch, a tag with no root installs with an unverified warning, the .gts records pinned_root in schema 1.4 which older builds refuse by name, and release list shows the root\nReleased as MINOR by the owner as a fourth exception, MerkleCore.md added as the core spec, CHANGELOG, Versioning, user guide, AdditionalSpecs and PDFs updated; the six merge strategy tests failing on HT-BETA before still do"
 authored_at = "2026-12-05T15:01:23+01:00"
+
+[[published]]
+entry = 166
+repository = "DocComplexGitSync"
+sha = "13190dcfdc1bdda9bb69a7daaebd2ebaa33f5671"
+remote = "github:flipoyo/DocComplexGitSync"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-05T14:02:01+00:00"
+remote_commit = "13190dcfdc1bdda9bb69a7daaebd2ebaa33f5671"
+observed_at = "2026-12-05T14:02:01+00:00"
+
+[[published]]
+entry = 166
+repository = ".localSpec"
+sha = "ff0776e72350ab5f746a986a33ce23b55b3462e2"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-05T14:02:01+00:00"
+remote_commit = "ff0776e72350ab5f746a986a33ce23b55b3462e2"
+observed_at = "2026-12-05T14:02:01+00:00"
+
+[[published]]
+entry = 166
+repository = ".dev"
+sha = "4662c719f9f3707eaa6790f027b5124f7b845e41"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-05T14:02:01+00:00"
+remote_commit = "4662c719f9f3707eaa6790f027b5124f7b845e41"
+observed_at = "2026-12-05T14:02:01+00:00"
+
+[[published]]
+entry = 166
+repository = "ComplexGitSync"
+sha = "c297786c707ea6cdaf24bd47075f62e687d61bd0"
+remote = "github:flipoyo/ComplexGitSync"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-05T14:02:01+00:00"
+remote_commit = "c297786c707ea6cdaf24bd47075f62e687d61bd0"
+observed_at = "2026-12-05T14:02:01+00:00"

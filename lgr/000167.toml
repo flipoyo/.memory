@@ -1,0 +1,23 @@
+[entry]
+seq = 167
+prev = "sha256:ef2cca23bd5e5983b8c626036a8f44b56090c4a2793b49bea0e0272c3afa6e16"
+recorded_at = "2026-12-05T15:53:22Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "cgitsync-9.5.1 SharedMainFollowUps: the end of initialise, bootstrap, pull and release load now names an old project branch of a shared library that holds a commit main lacks, once per repository, with the git command of status, nothing renamed, merged, deleted or pushed\nThe tutorials and the docs teach the 9.0.0 branch rule and show a pinned dependency; released as PATCH, no stored format changed, cli/_shared.py ceiling raised by one line by the owner\nCHANGELOG, PDFs and plan updated; the six merge strategy tests failing on HT-BETA before still do",
+]
+state_id = "state(16678b895d562e04051bea6da37a2ea1b11047fb3550ad37708a6ecd34805104)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:47a47a83d5b6c19c88c240fdf5259e4e8f7310082ecc63a9f7dab15b04d3e308"
+entry_hash = "sha256:10a37d58a29999fca0bc849adff184546cfde5787a9e434ef9b2d406dbb5420e"
+environment = "env(2dde81c3d119f519f65f1f88ac494b1d1b0d73150c504d082cad3c594a43ba1e)"
+
+[entry.toolchain]
+cgitsync = "9.5.1"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

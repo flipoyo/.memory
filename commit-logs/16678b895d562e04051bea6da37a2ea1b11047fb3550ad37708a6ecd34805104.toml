@@ -1,0 +1,29 @@
+[[commit]]
+entry = 167
+repository = "DocComplexGitSync"
+repo_id = "root:docs"
+scope = "project"
+branch = "ComplexGitSync_HT-BETA"
+sha = "a02c1ebb0231360d1e1af8b618a2e2be1be5364c"
+message = "cgitsync-9.5.1 SharedMainFollowUps: the end of initialise, bootstrap, pull and release load now names an old project branch of a shared library that holds a commit main lacks, once per repository, with the git command of status, nothing renamed, merged, deleted or pushed\nThe tutorials and the docs teach the 9.0.0 branch rule and show a pinned dependency; released as PATCH, no stored format changed, cli/_shared.py ceiling raised by one line by the owner\nCHANGELOG, PDFs and plan updated; the six merge strategy tests failing on HT-BETA before still do"
+authored_at = "2026-12-05T16:53:22+01:00"
+
+[[commit]]
+entry = 167
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "74c9de2c5a63a4c920605056cba71f0d6b56ae0a"
+message = "cgitsync-9.5.1 SharedMainFollowUps: the end of initialise, bootstrap, pull and release load now names an old project branch of a shared library that holds a commit main lacks, once per repository, with the git command of status, nothing renamed, merged, deleted or pushed\nThe tutorials and the docs teach the 9.0.0 branch rule and show a pinned dependency; released as PATCH, no stored format changed, cli/_shared.py ceiling raised by one line by the owner\nCHANGELOG, PDFs and plan updated; the six merge strategy tests failing on HT-BETA before still do"
+authored_at = "2026-12-05T16:53:22+01:00"
+
+[[commit]]
+entry = 167
+repository = "ComplexGitSync"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "9a0cee884f1dbb728eb81c7488b7adcc43c68619"
+message = "cgitsync-9.5.1 SharedMainFollowUps: the end of initialise, bootstrap, pull and release load now names an old project branch of a shared library that holds a commit main lacks, once per repository, with the git command of status, nothing renamed, merged, deleted or pushed\nThe tutorials and the docs teach the 9.0.0 branch rule and show a pinned dependency; released as PATCH, no stored format changed, cli/_shared.py ceiling raised by one line by the owner\nCHANGELOG, PDFs and plan updated; the six merge strategy tests failing on HT-BETA before still do"
+authored_at = "2026-12-05T16:53:22+01:00"
