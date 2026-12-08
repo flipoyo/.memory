@@ -1,0 +1,39 @@
+[[commit]]
+entry = 24
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "8e5b255c22635dc102534a8891d011f9f5fe543f"
+message = "adminSys-0.2.0 New Python package adminsys with the asys command line: plan and apply for packages, services, firewall, sshd, accounts, directories and keys, levels ORX DEV USR, GATE TOML\nbin/sys plan and bin/sys apply run asys, as root only from the root-owned /opt/adminSys; new pixi environment py with test and lint tasks\nFirst of two waves: no system roles yet and nothing run on a container; config files are named asys.cgs and asys-dev-beta.cgs in comments"
+authored_at = "2026-12-08T15:03:28+01:00"
+
+[[commit]]
+entry = 24
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "eef605d45623c99a1dfa57cf9c5eb107279af2ba"
+message = "adminSys-0.2.0 New Python package adminsys with the asys command line: plan and apply for packages, services, firewall, sshd, accounts, directories and keys, levels ORX DEV USR, GATE TOML\nbin/sys plan and bin/sys apply run asys, as root only from the root-owned /opt/adminSys; new pixi environment py with test and lint tasks\nFirst of two waves: no system roles yet and nothing run on a container; config files are named asys.cgs and asys-dev-beta.cgs in comments"
+authored_at = "2026-12-08T15:03:28+01:00"
+
+[[commit]]
+entry = 24
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "296251df3889b2659b5b874255aae4d48c1a3f31"
+message = "adminSys-0.2.0 New Python package adminsys with the asys command line: plan and apply for packages, services, firewall, sshd, accounts, directories and keys, levels ORX DEV USR, GATE TOML\nbin/sys plan and bin/sys apply run asys, as root only from the root-owned /opt/adminSys; new pixi environment py with test and lint tasks\nFirst of two waves: no system roles yet and nothing run on a container; config files are named asys.cgs and asys-dev-beta.cgs in comments"
+authored_at = "2026-12-08T15:03:28+01:00"
+
+[[commit]]
+entry = 24
+repository = "adminSys"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "1a829adb43109535a9c692c4b75235cc8e8e8960"
+message = "adminSys-0.2.0 New Python package adminsys with the asys command line: plan and apply for packages, services, firewall, sshd, accounts, directories and keys, levels ORX DEV USR, GATE TOML\nbin/sys plan and bin/sys apply run asys, as root only from the root-owned /opt/adminSys; new pixi environment py with test and lint tasks\nFirst of two waves: no system roles yet and nothing run on a container; config files are named asys.cgs and asys-dev-beta.cgs in comments"
+authored_at = "2026-12-08T15:03:28+01:00"

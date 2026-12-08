@@ -27,3 +27,33 @@ branch = "adminSys_HT-BETA"
 sha = "cbb19ac8f20526286a3ddab109cf02bdd793d03b"
 message = "adminSys-0.1.6 update agent: follow DevSpec to ab4d819 (lanes, update agent orders)\nCLAUDE.md states the update agent orders with git pull --ff-only per mount, ComplexGitSync excluded\nAGENT.md and as-dev: the orchestrator writes one record per lane, releases once per gate"
 authored_at = "2026-12-02T00:54:40+01:00"
+
+[[published]]
+entry = 23
+repository = ".localSpec"
+sha = "0b557010c6b4a849b15377e2665004ca0ea1c92a"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-08T13:19:39+00:00"
+remote_commit = "55ffc9a9aa437f1cee1a5e1990c1ab6883541425"
+observed_at = "2026-12-08T13:19:39+00:00"
+
+[[published]]
+entry = 23
+repository = ".dev"
+sha = "2e768e13d2745e8d7f901114de5bb1148be4f454"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-08T13:19:39+00:00"
+remote_commit = "537a29f513f22e0d0faa7926a7bb11f3266c211b"
+observed_at = "2026-12-08T13:19:39+00:00"
+
+[[published]]
+entry = 23
+repository = ".claude"
+sha = "cbb19ac8f20526286a3ddab109cf02bdd793d03b"
+remote = "github:flipoyo/.claude"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-08T13:19:39+00:00"
+remote_commit = "5687f0534101c07a2b5ac84945a45efb369d74e0"
+observed_at = "2026-12-08T13:19:39+00:00"

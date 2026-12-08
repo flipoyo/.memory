@@ -37,3 +37,33 @@ branch = "HT-BETA"
 sha = "7a1429a9c5cdb4d4ab9d092072557f042a611f1d"
 message = "adminSys-0.1.7 update agent: pixi run agentic --help lists the owner commands, and --check fails when that list and the orders in CLAUDE.md differ\nCLAUDE.md states the orders of transfer ticket, write DevPlanTicket and plan, and an implement run never writes outside its own tree\nThe digest, the manifest and the DevTickets README follow; a commit message holds no apostrophe, quote, backtick or dollar sign"
 authored_at = "2026-12-02T18:26:27+01:00"
+
+[[published]]
+entry = 23
+repository = ".localSpec"
+sha = "4ab8923b38b19b1b71b3b87dbb73a2284a9a80bb"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-08T13:19:39+00:00"
+remote_commit = "55ffc9a9aa437f1cee1a5e1990c1ab6883541425"
+observed_at = "2026-12-08T13:19:39+00:00"
+
+[[published]]
+entry = 23
+repository = ".dev"
+sha = "14dd0b21a6221ae275a7c541636e5bb159d8b571"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-08T13:19:39+00:00"
+remote_commit = "537a29f513f22e0d0faa7926a7bb11f3266c211b"
+observed_at = "2026-12-08T13:19:39+00:00"
+
+[[published]]
+entry = 23
+repository = ".claude"
+sha = "dc327748a50135c01f3d16ef29c76e13a890ecef"
+remote = "github:flipoyo/.claude"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-08T13:19:39+00:00"
+remote_commit = "5687f0534101c07a2b5ac84945a45efb369d74e0"
+observed_at = "2026-12-08T13:19:39+00:00"

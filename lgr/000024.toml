@@ -1,0 +1,23 @@
+[entry]
+seq = 24
+prev = "sha256:6e25674ddda4d0197bd0640eecb19513b3a06a6f612cf2a094a139ede6730e73"
+recorded_at = "2026-12-08T14:03:28Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "adminSys-0.2.0 New Python package adminsys with the asys command line: plan and apply for packages, services, firewall, sshd, accounts, directories and keys, levels ORX DEV USR, GATE TOML\nbin/sys plan and bin/sys apply run asys, as root only from the root-owned /opt/adminSys; new pixi environment py with test and lint tasks\nFirst of two waves: no system roles yet and nothing run on a container; config files are named asys.cgs and asys-dev-beta.cgs in comments",
+]
+state_id = "state(47aed17d25ece255e002263db58857467bda0c89cb291fa815856440655a8db0)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:6a984b050f01baab6246c2841f075645feb20718943bb4659dcb8c4299b83569"
+entry_hash = "sha256:2be6a91de54800529877531841286ea346a45b688fa0de19ccd1dd2677ae5bac"
+environment = "env(0387540101da5a3b8a32f0b8eb75247d6b68dbbd7c5f83b2fbb5134ebd658969)"
+
+[entry.toolchain]
+cgitsync = "8.16.2"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
