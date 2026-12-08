@@ -1,0 +1,23 @@
+[entry]
+seq = 7
+prev = "sha256:7980ab86ce829e8b771fb4d633ea4fbe0883fe6ce6763cbdaf0b7b580c97eb94"
+recorded_at = "2026-12-08T21:41:45Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "cawaqs-4.4.1 ModernGcc: gcc pin lifted, pixi gcc 15 or later, CI image plain gcc, SemVer copies back to 4.4.1\nlibgc 0.15 sparse makefile: spTest.c test driver out of the default target (new target sparse_test), the only source debt found by real builds\nREADME toolchain line corrected, no .c or .h change, no signature change, no version bump beyond the build number",
+]
+state_id = "state(81e7629063b746f34d0059c729440c2d4afe76e1521ec11fc957d13bebeb5f90)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:ffadc3c4c3e8104547400a6fc7fd26279941bbc465c633ff54da7b7b8a64f658"
+entry_hash = "sha256:9b4bb61abc5621646ef38b32ae14e11a73eebe85b1d206f006a2a84bb711a601"
+environment = "env(687e7d530ef5be3e431d64832623ea0592e1985d7f89cda70291e8b2e645c307)"
+
+[entry.toolchain]
+cgitsync = "9.2.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

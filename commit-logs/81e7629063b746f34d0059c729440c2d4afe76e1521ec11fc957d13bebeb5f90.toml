@@ -1,0 +1,39 @@
+[[commit]]
+entry = 7
+repository = "libgc"
+repo_id = "root:src/libgc"
+scope = "project"
+branch = "cawaqs_HT-BETA"
+sha = "266aa0f80327a2a065de2c61ed9062d84c80f640"
+message = "cawaqs-4.4.1 ModernGcc: gcc pin lifted, pixi gcc 15 or later, CI image plain gcc, SemVer copies back to 4.4.1\nlibgc 0.15 sparse makefile: spTest.c test driver out of the default target (new target sparse_test), the only source debt found by real builds\nREADME toolchain line corrected, no .c or .h change, no signature change, no version bump beyond the build number"
+authored_at = "2026-12-08T22:41:45+01:00"
+
+[[commit]]
+entry = 7
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "cawaqs_HT-BETA"
+sha = "4a3af247463ce79cd5c6f565f93f6f0ce5d1b15d"
+message = "cawaqs-4.4.1 ModernGcc: gcc pin lifted, pixi gcc 15 or later, CI image plain gcc, SemVer copies back to 4.4.1\nlibgc 0.15 sparse makefile: spTest.c test driver out of the default target (new target sparse_test), the only source debt found by real builds\nREADME toolchain line corrected, no .c or .h change, no signature change, no version bump beyond the build number"
+authored_at = "2026-12-08T22:41:45+01:00"
+
+[[commit]]
+entry = 7
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "cawaqs_HT-BETA"
+sha = "0722c635b172c2d1a7bfc522125c1fb955140c26"
+message = "cawaqs-4.4.1 ModernGcc: gcc pin lifted, pixi gcc 15 or later, CI image plain gcc, SemVer copies back to 4.4.1\nlibgc 0.15 sparse makefile: spTest.c test driver out of the default target (new target sparse_test), the only source debt found by real builds\nREADME toolchain line corrected, no .c or .h change, no signature change, no version bump beyond the build number"
+authored_at = "2026-12-08T22:41:45+01:00"
+
+[[commit]]
+entry = 7
+repository = "cawaqs"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "e72d4600152b6110deaa17bc1d752b2e77758078"
+message = "cawaqs-4.4.1 ModernGcc: gcc pin lifted, pixi gcc 15 or later, CI image plain gcc, SemVer copies back to 4.4.1\nlibgc 0.15 sparse makefile: spTest.c test driver out of the default target (new target sparse_test), the only source debt found by real builds\nREADME toolchain line corrected, no .c or .h change, no signature change, no version bump beyond the build number"
+authored_at = "2026-12-08T22:41:45+01:00"
