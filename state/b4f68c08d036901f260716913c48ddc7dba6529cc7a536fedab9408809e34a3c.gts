@@ -1,0 +1,597 @@
+[document]
+CGS_VERSION = "9.0.2"
+generated_at = "2026-12-08T14:47:45Z"
+command_origin = "clone"
+integrity_schema = 1
+hash_canonicalisation = 4
+snapshot_hash = "b4f68c08d036901f260716913c48ddc7dba6529cc7a536fedab9408809e34a3c"
+
+[project]
+name = "cawaqs"
+root_absolute_path = "$HOME/.cgs/cawaqs-20261208144546"
+
+[tree_state]
+lifecycle_state = "READY"
+is_ready = true
+registry_complete = true
+
+[tree]
+lines = [
+    "cawaqs (root) [ALIGNED] @bc7072c br=HT-BETA fb=main",
+    "├── DevSpec (leaf) [ALIGNED] @26d2b60 br=main",
+    "├── DocSpec (leaf) [ALIGNED] @02ee0b1 br=main",
+    "├── .ticketing (leaf) [ALIGNED] @e8f7479 br=main",
+    "├── .claude (leaf) [FALLBACK_APPLIED] @d57def4 br=cawaqs_HT-BETA fb=ComplexGitSync_CGS-ALPHA",
+    "├── .dev (leaf) [FALLBACK_APPLIED] @17cb062 br=cawaqs_HT-BETA fb=ComplexGitSync_CGS-ALPHA",
+    "├── .localSpec (leaf) [FALLBACK_APPLIED] @fdf1e82 br=cawaqs_HT-BETA fb=ComplexGitSync_CGS-ALPHA",
+    "├── .memory (leaf) [FALLBACK_APPLIED] @ee601f2 br=ComplexGitSync_cawaqs_HT-BETA fb=main",
+    "├── omniscience (leaf) [FALLBACK_APPLIED] @8b4c85e br=cawaqs_HT-BETA fb=main",
+    "├── ComplexGitSync (leaf) [ALIGNED] @da22647 br=HT-BETA-v9.0.2",
+    "├── libap (leaf) [ALIGNED] @107f968 br=cawaqs_HT-BETA fb=main",
+    "├── libaq (leaf) [ALIGNED] @85b2fc5 br=cawaqs_HT-BETA fb=main",
+    "├── libchronos (leaf) [ALIGNED] @7a31dc8 br=cawaqs_HT-BETA fb=main",
+    "├── libfp (leaf) [ALIGNED] @3419727 br=cawaqs_HT-BETA fb=main",
+    "├── libgc (leaf) [ALIGNED] @f4a213a br=cawaqs_HT-BETA fb=main",
+    "├── libhyd (leaf) [ALIGNED] @6f697bb br=cawaqs_HT-BETA fb=main",
+    "├── libio (leaf) [ALIGNED] @8d6cc44 br=cawaqs_HT-BETA fb=main",
+    "├── libmesh (leaf) [ALIGNED] @addbfee br=cawaqs_HT-BETA fb=main",
+    "├── libnsat (leaf) [ALIGNED] @5223e02 br=cawaqs_HT-BETA fb=main",
+    "├── libpc (leaf) [ALIGNED] @1b7db1d br=cawaqs_HT-BETA fb=main",
+    "├── libprint (leaf) [ALIGNED] @004a98d br=cawaqs_HT-BETA fb=main",
+    "├── librsv (leaf) [ALIGNED] @f7f641d br=cawaqs_HT-BETA fb=main",
+    "├── libseb (leaf) [ALIGNED] @18005ca br=cawaqs_HT-BETA fb=main",
+    "├── libspa (leaf) [ALIGNED] @5202606 br=cawaqs_HT-BETA fb=main",
+    "├── libts (leaf) [ALIGNED] @2c92891 br=cawaqs_HT-BETA fb=main",
+    "├── libttc (leaf) [ALIGNED] @f7e8ff0 br=cawaqs_HT-BETA fb=main",
+    "├── libwet (leaf) [ALIGNED] @ba750f9 br=cawaqs_HT-BETA fb=main",
+    "└── scripts (leaf) [ALIGNED] @bff9a7d br=cawaqs_HT-BETA fb=main",
+]
+
+[[repo_state]]
+name = "cawaqs"
+node_type = "root"
+absolute_path = "$CGSTREE"
+relative_path = "."
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "bc7072c3c6ccecda6d48d85386cab999dc4d16d9"
+worktree_state = "CLEAN"
+project_owner_name = "cawaqs"
+project_name = "cawaqs"
+repo_name = "cawaqs"
+gitprovider = "gitlab"
+access_protocol = "ssh"
+ref = "branch:HT-BETA"
+repo_hash = "8ff93eb3447df450271a3320fda05e420afabffd56d413f3561c087ed09951bd"
+
+[[repo_state]]
+name = "DevSpec"
+node_type = "leaf"
+absolute_path = "$CGSTREE/.agent/.distant/dev-sync"
+relative_path = ".agent/.distant/dev-sync"
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "26d2b60952df35f5844f41ebf39ed6d48259b9e6"
+worktree_state = "CLEAN"
+project_owner_name = "flipoyo"
+project_name = "DevSpec"
+repo_name = "DevSpec"
+gitprovider = "github"
+access_protocol = "ssh"
+ref = "branch:main"
+discovery_state = "DISABLED"
+private = true
+parent_absolute_path = "$CGSTREE"
+repo_hash = "a94a823cfe3c5b98f564ec855858d5d00597c2dd6808df39145cefbf922121e4"
+
+[[repo_state]]
+name = "DocSpec"
+node_type = "leaf"
+absolute_path = "$CGSTREE/.agent/.distant/documentation"
+relative_path = ".agent/.distant/documentation"
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "02ee0b1f8b0edd66501ec4a22af373c677d09f59"
+worktree_state = "CLEAN"
+project_owner_name = "flipoyo"
+project_name = "DocSpec"
+repo_name = "DocSpec"
+gitprovider = "github"
+access_protocol = "ssh"
+ref = "branch:main"
+discovery_state = "DISABLED"
+private = true
+parent_absolute_path = "$CGSTREE"
+repo_hash = "7322c46c25d27fae3861923b1429ee9769ec7e15f77cfa36d4d49cb426ba05ea"
+
+[[repo_state]]
+name = ".ticketing"
+node_type = "leaf"
+absolute_path = "$CGSTREE/.agent/.distant/ticket"
+relative_path = ".agent/.distant/ticket"
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "e8f74790637a014fcfab67b95af6549e7a2b289e"
+worktree_state = "CLEAN"
+project_owner_name = "flipoyo"
+project_name = ".ticketing"
+repo_name = ".ticketing"
+gitprovider = "github"
+access_protocol = "ssh"
+ref = "branch:main"
+private = true
+parent_absolute_path = "$CGSTREE"
+repo_hash = "51b07dfabd067dd53737c92200fe477688bb4fe695952ba5507643c141dc21f6"
+
+[[repo_state]]
+name = ".claude"
+node_type = "leaf"
+absolute_path = "$CGSTREE/.agent/.local/.claude"
+relative_path = ".agent/.local/.claude"
+repo_lifecycle_state = "FALLBACK_READY"
+sync_state = "FALLBACK_APPLIED"
+commit_sha = "d57def4e6eb261a23507cf7c8830db8ed8f880fa"
+fallback_reason = "branch 'cawaqs_HT-BETA' not found on remote; cloned 'ComplexGitSync_CGS-ALPHA' instead"
+worktree_state = "CLEAN"
+project_owner_name = "flipoyo"
+project_name = ".claude"
+repo_name = ".claude"
+gitprovider = "github"
+access_protocol = "ssh"
+current_ref = "branch:ComplexGitSync_CGS-ALPHA"
+target_ref = "branch:cawaqs_HT-BETA"
+resolved_ref = "branch:ComplexGitSync_CGS-ALPHA"
+fallback_branch = "ComplexGitSync_CGS-ALPHA"
+private = true
+writable = true
+fallback_applied = true
+parent_absolute_path = "$CGSTREE"
+repo_hash = "1dbe71178aaa8d4dd3bd0f0d4faa596aaf7fcc475920f9eecae46d47ae87e1a0"
+
+[[repo_state]]
+name = ".dev"
+node_type = "leaf"
+absolute_path = "$CGSTREE/.agent/.local/.dev"
+relative_path = ".agent/.local/.dev"
+repo_lifecycle_state = "FALLBACK_READY"
+sync_state = "FALLBACK_APPLIED"
+commit_sha = "17cb0622144b89c2d2d7aad110f95f1a05a2ffc7"
+fallback_reason = "branch 'cawaqs_HT-BETA' not found on remote; cloned 'ComplexGitSync_CGS-ALPHA' instead"
+worktree_state = "CLEAN"
+project_owner_name = "flipoyo"
+project_name = ".dev"
+repo_name = ".dev"
+gitprovider = "github"
+access_protocol = "ssh"
+current_ref = "branch:ComplexGitSync_CGS-ALPHA"
+target_ref = "branch:cawaqs_HT-BETA"
+resolved_ref = "branch:ComplexGitSync_CGS-ALPHA"
+fallback_branch = "ComplexGitSync_CGS-ALPHA"
+private = true
+writable = true
+fallback_applied = true
+parent_absolute_path = "$CGSTREE"
+repo_hash = "0e908c35dab40d0602cf8ef4ba8dbb4f2628e206f0e6ec00d77297cb0f99d6b0"
+
+[[repo_state]]
+name = ".localSpec"
+node_type = "leaf"
+absolute_path = "$CGSTREE/.agent/.local/.localSpec"
+relative_path = ".agent/.local/.localSpec"
+repo_lifecycle_state = "FALLBACK_READY"
+sync_state = "FALLBACK_APPLIED"
+commit_sha = "fdf1e82abc25abf1111473081bd232030df3da78"
+fallback_reason = "branch 'cawaqs_HT-BETA' not found on remote; cloned 'ComplexGitSync_CGS-ALPHA' instead"
+worktree_state = "CLEAN"
+project_owner_name = "flipoyo"
+project_name = ".localSpec"
+repo_name = ".localSpec"
+gitprovider = "github"
+access_protocol = "ssh"
+current_ref = "branch:ComplexGitSync_CGS-ALPHA"
+target_ref = "branch:cawaqs_HT-BETA"
+resolved_ref = "branch:ComplexGitSync_CGS-ALPHA"
+fallback_branch = "ComplexGitSync_CGS-ALPHA"
+private = true
+writable = true
+fallback_applied = true
+parent_absolute_path = "$CGSTREE"
+repo_hash = "c8382cf7eb50064df1804b197d513d0d24e8f3788a519e746c35d98ff6497989"
+
+[[repo_state]]
+name = ".memory"
+node_type = "leaf"
+absolute_path = "$CGSTREE/.cgitsync/.memory"
+relative_path = ".cgitsync/.memory"
+repo_lifecycle_state = "FALLBACK_READY"
+sync_state = "FALLBACK_APPLIED"
+commit_sha = "ee601f22905339e51f02c87d95eb437b27ea59f3"
+fallback_reason = "branch 'ComplexGitSync_cawaqs_HT-BETA' not found on remote; cloned 'main' instead"
+worktree_state = "CLEAN"
+project_owner_name = "flipoyo"
+project_name = ".memory"
+repo_name = ".memory"
+gitprovider = "github"
+access_protocol = "ssh"
+current_ref = "branch:main"
+target_ref = "branch:ComplexGitSync_cawaqs_HT-BETA"
+resolved_ref = "branch:main"
+discovery_state = "DISABLED"
+private = true
+writable = true
+fallback_applied = true
+parent_absolute_path = "$CGSTREE"
+repo_hash = "091fbc72947d1cd79724ea41a002cc1442a990bc63b3825cad0afb991f6cea61"
+
+[[repo_state]]
+name = "omniscience"
+node_type = "leaf"
+absolute_path = "$CGSTREE/.omniscience"
+relative_path = ".omniscience"
+repo_lifecycle_state = "FALLBACK_READY"
+sync_state = "FALLBACK_APPLIED"
+commit_sha = "8b4c85e08540b0cf1fb41c013de94edbbb5f924e"
+fallback_reason = "branch 'cawaqs_HT-BETA' not found on remote; cloned 'main' instead"
+worktree_state = "CLEAN"
+project_owner_name = "flipoyo"
+project_name = "omniscience"
+repo_name = "omniscience"
+gitprovider = "github"
+access_protocol = "ssh"
+current_ref = "branch:main"
+target_ref = "branch:cawaqs_HT-BETA"
+resolved_ref = "branch:main"
+discovery_state = "DISABLED"
+private = true
+writable = true
+fallback_applied = true
+parent_absolute_path = "$CGSTREE"
+repo_hash = "5ddfe378a6d42717d4c0b250e8f8b8bc136dd8b2d7f6781885222976771a64d2"
+
+[[repo_state]]
+name = "ComplexGitSync"
+node_type = "leaf"
+absolute_path = "$CGSTREE/ComplexGitSync"
+relative_path = "ComplexGitSync"
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "da22647ef47e5bfac5b47cd52a73f1e215dd8d5f"
+worktree_state = "CLEAN"
+project_owner_name = "flipoyo"
+project_name = "ComplexGitSync"
+repo_name = "ComplexGitSync"
+gitprovider = "github"
+access_protocol = "ssh"
+ref = "branch:HT-BETA-v9.0.2"
+discovery_state = "DISABLED"
+fallback_branch = "HT-BETA-v9.0.2"
+private = true
+parent_absolute_path = "$CGSTREE"
+repo_hash = "afaf9bb64caea1e5f61664a341ed3112dfd5ef81f4c7ef643d3a7c70bcb0806c"
+
+[[repo_state]]
+name = "libap"
+node_type = "leaf"
+absolute_path = "$CGSTREE/src/libap"
+relative_path = "src/libap"
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "107f9686c224ceec31a5114a98a9d60ec37112e8"
+worktree_state = "CLEAN"
+project_owner_name = "gmanagement"
+project_name = "libap"
+repo_name = "libap"
+gitprovider = "gitlab"
+access_protocol = "ssh"
+ref = "branch:cawaqs_HT-BETA"
+parent_absolute_path = "$CGSTREE"
+repo_hash = "4fc9014ca663bb60f7c3ed879d984e02dc4b7a303a5a1fa1aafc4f5b0efbe6b1"
+
+[[repo_state]]
+name = "libaq"
+node_type = "leaf"
+absolute_path = "$CGSTREE/src/libaq"
+relative_path = "src/libaq"
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "85b2fc5e07536266d59e07b5150b5dc5ff368c2f"
+worktree_state = "CLEAN"
+project_owner_name = "ghydro"
+project_name = "libaq"
+repo_name = "libaq"
+gitprovider = "gitlab"
+access_protocol = "ssh"
+ref = "branch:cawaqs_HT-BETA"
+parent_absolute_path = "$CGSTREE"
+repo_hash = "013c801d8116d17c4cf8e4d72241fc99d430d1f627f614c3c29dc350e50726ad"
+
+[[repo_state]]
+name = "libchronos"
+node_type = "leaf"
+absolute_path = "$CGSTREE/src/libchronos"
+relative_path = "src/libchronos"
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "7a31dc8f01386212de9aac6f2006d10ed1b1c859"
+worktree_state = "CLEAN"
+project_owner_name = "gutil"
+project_name = "libchronos"
+repo_name = "libchronos"
+gitprovider = "gitlab"
+access_protocol = "ssh"
+ref = "branch:cawaqs_HT-BETA"
+parent_absolute_path = "$CGSTREE"
+repo_hash = "8fca4476d7522079d4b025e74ed2447663ab8080b1730e804b71fad62ab70c15"
+
+[[repo_state]]
+name = "libfp"
+node_type = "leaf"
+absolute_path = "$CGSTREE/src/libfp"
+relative_path = "src/libfp"
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "3419727e563fe450d269e70ed68eec50beb51ae9"
+worktree_state = "CLEAN"
+project_owner_name = "ghydro"
+project_name = "libfp"
+repo_name = "libfp"
+gitprovider = "gitlab"
+access_protocol = "ssh"
+ref = "branch:cawaqs_HT-BETA"
+parent_absolute_path = "$CGSTREE"
+repo_hash = "f5e7e55b9b27f9b1c8a850235f816d4791f79041031b59914bb3d42154f7d5c0"
+
+[[repo_state]]
+name = "libgc"
+node_type = "leaf"
+absolute_path = "$CGSTREE/src/libgc"
+relative_path = "src/libgc"
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "f4a213ae7fcc964a422f0091c99e29bb2a4a36dc"
+worktree_state = "CLEAN"
+project_owner_name = "gutil"
+project_name = "libgc"
+repo_name = "libgc"
+gitprovider = "gitlab"
+access_protocol = "ssh"
+ref = "branch:cawaqs_HT-BETA"
+parent_absolute_path = "$CGSTREE"
+repo_hash = "d3e4e958f118017c76ef5ed3ae54866489f2497210281b5d1e0ea0bdc43832e8"
+
+[[repo_state]]
+name = "libhyd"
+node_type = "leaf"
+absolute_path = "$CGSTREE/src/libhyd"
+relative_path = "src/libhyd"
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "6f697bb603594c9d84d34e6fe9692b04d069b11a"
+worktree_state = "CLEAN"
+project_owner_name = "ghydro"
+project_name = "libhyd"
+repo_name = "libhyd"
+gitprovider = "gitlab"
+access_protocol = "ssh"
+ref = "branch:cawaqs_HT-BETA"
+parent_absolute_path = "$CGSTREE"
+repo_hash = "bb1cfd15c3e4344df62fb0f8c5797b7cd7432b4ce5adba2f7035d401ec64cb63"
+
+[[repo_state]]
+name = "libio"
+node_type = "leaf"
+absolute_path = "$CGSTREE/src/libio"
+relative_path = "src/libio"
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "8d6cc449bf61c1d6b57b89993fd2413b526612a8"
+worktree_state = "CLEAN"
+project_owner_name = "gutil"
+project_name = "libio"
+repo_name = "libio"
+gitprovider = "gitlab"
+access_protocol = "ssh"
+ref = "branch:cawaqs_HT-BETA"
+parent_absolute_path = "$CGSTREE"
+repo_hash = "0c1d8662c6298f97696532f09930a6566178f92c10f16c5ba0e1cbbc20a41035"
+
+[[repo_state]]
+name = "libmesh"
+node_type = "leaf"
+absolute_path = "$CGSTREE/src/libmesh"
+relative_path = "src/libmesh"
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "addbfee666ce6e52ff63ddcdc9d9b2bb842d2433"
+worktree_state = "CLEAN"
+project_owner_name = "gmesh"
+project_name = "libmesh"
+repo_name = "libmesh"
+gitprovider = "gitlab"
+access_protocol = "ssh"
+ref = "branch:cawaqs_HT-BETA"
+parent_absolute_path = "$CGSTREE"
+repo_hash = "788c8687b57d6da97e39cb528f9187fb3aea8780de7f4b50d2ac9c08600bfd16"
+
+[[repo_state]]
+name = "libnsat"
+node_type = "leaf"
+absolute_path = "$CGSTREE/src/libnsat"
+relative_path = "src/libnsat"
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "5223e02cee854ea808031364b4daa1fd62f8d516"
+worktree_state = "CLEAN"
+project_owner_name = "ghydro"
+project_name = "libnsat"
+repo_name = "libnsat"
+gitprovider = "gitlab"
+access_protocol = "ssh"
+ref = "branch:cawaqs_HT-BETA"
+parent_absolute_path = "$CGSTREE"
+repo_hash = "1944029b51f29a9f08ba7edff6f0fb07054e34165f7ae47dcc814fecae5fad44"
+
+[[repo_state]]
+name = "libpc"
+node_type = "leaf"
+absolute_path = "$CGSTREE/src/libpc"
+relative_path = "src/libpc"
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "1b7db1d8b726fb3d99588794f31227eb20a5c695"
+worktree_state = "CLEAN"
+project_owner_name = "gutil"
+project_name = "libpc"
+repo_name = "libpc"
+gitprovider = "gitlab"
+access_protocol = "ssh"
+ref = "branch:cawaqs_HT-BETA"
+parent_absolute_path = "$CGSTREE"
+repo_hash = "8f2fe0d0d64401f6bb73f89e4fe39c38e94bfd7c11612d049f6ed000bd96e240"
+
+[[repo_state]]
+name = "libprint"
+node_type = "leaf"
+absolute_path = "$CGSTREE/src/libprint"
+relative_path = "src/libprint"
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "004a98dbca8ccb122de735add23e8a235dd46eff"
+worktree_state = "CLEAN"
+project_owner_name = "gutil"
+project_name = "libprint"
+repo_name = "libprint"
+gitprovider = "gitlab"
+access_protocol = "ssh"
+ref = "branch:cawaqs_HT-BETA"
+parent_absolute_path = "$CGSTREE"
+repo_hash = "ed37051cbb65907881941ded9a6ced53136dd220557059449feebe879217336c"
+
+[[repo_state]]
+name = "librsv"
+node_type = "leaf"
+absolute_path = "$CGSTREE/src/librsv"
+relative_path = "src/librsv"
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "f7f641d47a8219c78a53109fbe834f22d0e691b5"
+worktree_state = "CLEAN"
+project_owner_name = "gmesh"
+project_name = "librsv"
+repo_name = "librsv"
+gitprovider = "gitlab"
+access_protocol = "ssh"
+ref = "branch:cawaqs_HT-BETA"
+parent_absolute_path = "$CGSTREE"
+repo_hash = "5e4ad1c2f3211000afd766b2c4cdcad09861287519998baf73cfda46c9cdee03"
+
+[[repo_state]]
+name = "libseb"
+node_type = "leaf"
+absolute_path = "$CGSTREE/src/libseb"
+relative_path = "src/libseb"
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "18005caf8ba3721c7ae839867bf109c589e16ae4"
+worktree_state = "CLEAN"
+project_owner_name = "gtransp"
+project_name = "libseb"
+repo_name = "libseb"
+gitprovider = "gitlab"
+access_protocol = "ssh"
+ref = "branch:cawaqs_HT-BETA"
+parent_absolute_path = "$CGSTREE"
+repo_hash = "793446e92e86f9823dc3317215162f28de11c47de50a8f272b4a102e67bda4a7"
+
+[[repo_state]]
+name = "libspa"
+node_type = "leaf"
+absolute_path = "$CGSTREE/src/libspa"
+relative_path = "src/libspa"
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "5202606fe6dcb61992f402043dc2af36f8b6731b"
+worktree_state = "CLEAN"
+project_owner_name = "gutil"
+project_name = "libspa"
+repo_name = "libspa"
+gitprovider = "gitlab"
+access_protocol = "ssh"
+ref = "branch:cawaqs_HT-BETA"
+parent_absolute_path = "$CGSTREE"
+repo_hash = "91ff5184b3cb870c127b3f9094fc6774ea21ab81e9461282abeba8879630f5d2"
+
+[[repo_state]]
+name = "libts"
+node_type = "leaf"
+absolute_path = "$CGSTREE/src/libts"
+relative_path = "src/libts"
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "2c9289146cbd08d1dde05b9944887949fb54ab7a"
+worktree_state = "CLEAN"
+project_owner_name = "gutil"
+project_name = "libts"
+repo_name = "libts"
+gitprovider = "gitlab"
+access_protocol = "ssh"
+ref = "branch:cawaqs_HT-BETA"
+parent_absolute_path = "$CGSTREE"
+repo_hash = "05faac4e711dced6c335a7d349e99b772473a449809f2f272f6300846d93c615"
+
+[[repo_state]]
+name = "libttc"
+node_type = "leaf"
+absolute_path = "$CGSTREE/src/libttc"
+relative_path = "src/libttc"
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "f7e8ff0c4b2797a775b5fefea1a15a091e875c7e"
+worktree_state = "CLEAN"
+project_owner_name = "gtransp"
+project_name = "libttc"
+repo_name = "libttc"
+gitprovider = "gitlab"
+access_protocol = "ssh"
+ref = "branch:cawaqs_HT-BETA"
+parent_absolute_path = "$CGSTREE"
+repo_hash = "19edc9ef84b14ad1e53573e47e04702f4de3345eb07cd36eb46f8430b59c5d34"
+
+[[repo_state]]
+name = "libwet"
+node_type = "leaf"
+absolute_path = "$CGSTREE/src/libwet"
+relative_path = "src/libwet"
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "ba750f93d57ebcbd90e08eb963367ec0d743969a"
+worktree_state = "CLEAN"
+project_owner_name = "ghydro"
+project_name = "libwet"
+repo_name = "libwet"
+gitprovider = "gitlab"
+access_protocol = "ssh"
+ref = "branch:cawaqs_HT-BETA"
+parent_absolute_path = "$CGSTREE"
+repo_hash = "cefa1188847e7842de0180805847f4a25a318271388bdfd0c5c35d057626d12f"
+
+[[repo_state]]
+name = "scripts"
+node_type = "leaf"
+absolute_path = "$CGSTREE/src/scripts"
+relative_path = "src/scripts"
+repo_lifecycle_state = "READY"
+sync_state = "ALIGNED"
+commit_sha = "bff9a7dd0c1561440d88c8e3bf93fe67dbc7a74e"
+worktree_state = "CLEAN"
+project_owner_name = "gutil"
+project_name = "scripts"
+repo_name = "scripts"
+gitprovider = "gitlab"
+access_protocol = "ssh"
+ref = "branch:cawaqs_HT-BETA"
+parent_absolute_path = "$CGSTREE"
+repo_hash = "ef77e68be297b16846b8c7cb2aff8a4934e398907b6ef6cf4b741ec7d61af892"
+
+[tree_integrity]
+merkle_root = "584ec2c33bb571a61befc7a6940d44d0b9bb71b5423f03a9362153f0ed1bce8a"

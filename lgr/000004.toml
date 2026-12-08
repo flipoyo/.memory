@@ -1,0 +1,23 @@
+[entry]
+seq = 4
+prev = "sha256:5cf3430fd13c8bbddfa8961030704b21f82da01dabd61d10684a6e82f4f62b40"
+recorded_at = "2026-12-08T20:51:01Z"
+command = "branch-adopt"
+argv = [
+    "branch",
+    "adopt",
+    "--apply",
+]
+state_id = "state(c0083c15dd2a4665fd0543b4c9abbb9efff1685accd7bbb36b334cdb031f642e)"
+state_dir = "state"
+outcome = "ok"
+commit_log = ""
+entry_hash = "sha256:0a3d108592df5057dd2414f8f100022ff241e4715abb4ed542e38f4c11198d42"
+environment = "env(815188ebca9defd11e3dd294e6cdcb038abbeba474e9d60fd5a8d801af964950)"
+
+[entry.toolchain]
+cgitsync = "9.2.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

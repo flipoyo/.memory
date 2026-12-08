@@ -1,0 +1,23 @@
+[entry]
+seq = 5
+prev = "sha256:0a3d108592df5057dd2414f8f100022ff241e4715abb4ed542e38f4c11198d42"
+recorded_at = "2026-12-08T20:51:25Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "cawaqs-4.4.0 write DevPlanTicket ModernGcc: CaWaQS and its libraries compile with any gcc from 13 up with no std flag, then the gcc 13 pin is lifted from pixi.toml and the CI\nLanes L0 to L6: measure with gcc 15, libgc libmesh libaq libttc libhyd one by one in build order, then the cawaqs root; DevTickets README gains the HT-BETA line\nNo version bump, no code change",
+]
+state_id = "state(a4f3a88c1c831470a93454cd950114c4f1ab99eb2c2ba89eb780c5604f7717ac)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:916c7cf43b902d9c5b4773fb21eec0b614abe361381be26fc95fb0065dbe1a01"
+entry_hash = "sha256:e0195d275c70313eac881dd3311c423395284210f9bc149543e91e44684b2b8e"
+environment = "env(815188ebca9defd11e3dd294e6cdcb038abbeba474e9d60fd5a8d801af964950)"
+
+[entry.toolchain]
+cgitsync = "9.2.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
