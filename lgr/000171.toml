@@ -1,0 +1,23 @@
+[entry]
+seq = 171
+prev = "sha256:41a2de745bdf0d2343ddbd05514501cc4a507935e5f0bed735cefaa5946ca2c8"
+recorded_at = "2026-12-08T14:41:56Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "cgitsync-9.5.1 HtbsReady closed as dropped and superseded: archived with its deep copy, its three read-only runs kept in sections 1.5 and 1.6\nFinalHTBSReady 1-7 written with only what remains: HTBS typing the tag, the release branch and pin checks, the owner-run remote checks and HT-BETA-1 restore, DEV1 records, HTAS tickets\nHTBS roadmap table, graph and gate G11 updated, no src change, no bump",
+]
+state_id = "state(1a390d0288449a68bccb90126cf6cdb05cd404b79fabe4560c2b838f62accdc9)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:42bb311bb92c8f9e2667499c2d724b67f37430707772994b200cdc567e22eea8"
+entry_hash = "sha256:1eb8454d3d2c6c1db16f139cef1f3268380048c25fa1413bedcabd12b5bc6790"
+environment = "env(413dfc4b8ad1193543a562f92689c5feaef6b006453eb395c1f8758d248e654a)"
+
+[entry.toolchain]
+cgitsync = "9.5.1"
+dvc = "none"
+git = "git version 2.53.0"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

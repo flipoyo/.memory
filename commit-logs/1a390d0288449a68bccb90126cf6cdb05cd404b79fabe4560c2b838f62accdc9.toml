@@ -1,0 +1,9 @@
+[[commit]]
+entry = 171
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "2fd8eef6681cbcb8ead31fc59bd139bf6f41f2de"
+message = "cgitsync-9.5.1 HtbsReady closed as dropped and superseded: archived with its deep copy, its three read-only runs kept in sections 1.5 and 1.6\nFinalHTBSReady 1-7 written with only what remains: HTBS typing the tag, the release branch and pin checks, the owner-run remote checks and HT-BETA-1 restore, DEV1 records, HTAS tickets\nHTBS roadmap table, graph and gate G11 updated, no src change, no bump"
+authored_at = "2026-12-08T15:41:56+01:00"
