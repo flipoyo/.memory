@@ -1,0 +1,29 @@
+[[commit]]
+entry = 22
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "55ffc9a9aa437f1cee1a5e1990c1ab6883541425"
+message = "adminSys-0.1.7 update agent: follow AgentConduct 4.5, no worker working copy in a commit\nCLAUDE.md, as-dev, AGENT.md and the digest run tree_integrity before every commit message and install its pre-commit hook per clone\nThe lead removes each merged lane worktree and branch before the orchestrator quotes the merged whole"
+authored_at = "2026-12-08T14:19:09+01:00"
+
+[[commit]]
+entry = 22
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "537a29f513f22e0d0faa7926a7bb11f3266c211b"
+message = "adminSys-0.1.7 update agent: follow AgentConduct 4.5, no worker working copy in a commit\nCLAUDE.md, as-dev, AGENT.md and the digest run tree_integrity before every commit message and install its pre-commit hook per clone\nThe lead removes each merged lane worktree and branch before the orchestrator quotes the merged whole"
+authored_at = "2026-12-08T14:19:09+01:00"
+
+[[commit]]
+entry = 22
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "5687f0534101c07a2b5ac84945a45efb369d74e0"
+message = "adminSys-0.1.7 update agent: follow AgentConduct 4.5, no worker working copy in a commit\nCLAUDE.md, as-dev, AGENT.md and the digest run tree_integrity before every commit message and install its pre-commit hook per clone\nThe lead removes each merged lane worktree and branch before the orchestrator quotes the merged whole"
+authored_at = "2026-12-08T14:19:09+01:00"

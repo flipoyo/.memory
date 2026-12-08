@@ -1,0 +1,83 @@
+format_version = 1
+environment_root = "root"
+tools = [
+    { name = "cgitsync", raw = "8.16.2", version = "8.16.2" },
+    { name = "dvc", raw = "none", version = "none" },
+    { name = "gh", raw = "gh version 2.46.0 (2025-12-13 Ubuntu 2.46.0-4)", version = "2.46.0" },
+    { name = "git", raw = "git version 2.56.1", version = "2.56.1" },
+    { name = "git-lfs", raw = "none", version = "none" },
+    { name = "pixi", raw = "pixi 0.66.0", version = "0.66.0" },
+    { name = "python", raw = "3.13.18", version = "3.13.18" },
+    { name = "ssh", raw = "OpenSSH_10.6p2, OpenSSL 3.6.5 29 Sep 2026", version = "10.6" },
+]
+credentials = [
+    { provider = "github", tool = "gh", available = true, authenticated = true },
+]
+
+[machine]
+architecture = "x86_64"
+pixi_platform = "linux-64"
+os_name = "ubuntu"
+os_version = "26.04"
+libc_name = "glibc"
+libc_version = "2.43"
+kernel_release = "7.0.0-44-generic"
+
+[[manifests]]
+repository = "root:.genkey"
+path = ".genkey/pixi.lock"
+digest = "sha256:52990289d0ccb767fc74973c281e22aa71db90003bd9238a89a40e03ec56ff26"
+platforms = [
+    "linux-64",
+    "osx-arm64",
+    "win-64",
+]
+
+[[manifests]]
+repository = "root:.genkey"
+path = ".genkey/pixi.toml"
+digest = "sha256:b35ceedd5f2bb18ea5cffb5c6922801aa6f6e7790e2def990128fb4b0a9c4e9e"
+platforms = []
+
+[[manifests]]
+repository = "root:.genkey"
+path = ".genkey/pyproject.toml"
+digest = "sha256:61a7aacb16e5aa3c2dcf272c121eacf7071be41354053b6947d277d781417631"
+platforms = []
+
+[[manifests]]
+repository = "root:ComplexGitSync"
+path = "ComplexGitSync/pixi.lock"
+digest = "sha256:915ff6460fe5b2431de8e6773abd5b5c39e60505371fc231ba870b48fadab0b9"
+platforms = [
+    "linux-64",
+    "osx-arm64",
+    "win-64",
+]
+
+[[manifests]]
+repository = "root:ComplexGitSync"
+path = "ComplexGitSync/pixi.toml"
+digest = "sha256:1ef2db9e1d9642e05101438fc6fa31d6a10abcb217619c0bf0146bcb4ddb808e"
+platforms = []
+
+[[manifests]]
+repository = "root:ComplexGitSync"
+path = "ComplexGitSync/pyproject.toml"
+digest = "sha256:6937a17560d9fe391f1c2f8cfd50b6b869b744777a4c927427b4ecb34ae9a1c3"
+platforms = []
+
+[[manifests]]
+repository = "root"
+path = "pixi.lock"
+digest = "sha256:5495c6b24bd1413546a6104f1182e065d5b191048d7ed047e45b4f4fa037e830"
+platforms = [
+    "linux-64",
+    "osx-arm64",
+]
+
+[[manifests]]
+repository = "root"
+path = "pixi.toml"
+digest = "sha256:ab6ea0eab30717318acdd8ed86b62a8104003ceb43521349fafc33dab9d2b28e"
+platforms = []

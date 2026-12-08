@@ -1,0 +1,22 @@
+[entry]
+seq = 21
+prev = "sha256:daddf8d8c523d022ef8d966cfff6505e3c7e2c99fd96397ec787db99b9e21a66"
+recorded_at = "2026-12-08T13:08:03Z"
+command = "clone"
+argv = [
+    "bootstrap",
+    ".config/asys-dev-beta.cgs",
+]
+state_id = "state(fa5b9ee417296c8f926f36f9ab7ab74966b86670001559f13ef353a08436f547)"
+state_dir = "state"
+outcome = "ok"
+commit_log = ""
+entry_hash = "sha256:5ea7abf14fe010c63d1faa4009381ff08102a0176261577a789044da08dfcfdb"
+environment = "env(2fabfbb71408e5866d67575f228e9919073847f25022aeeb0b92134e77e13b72)"
+
+[entry.toolchain]
+cgitsync = "8.16.2"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

@@ -1,0 +1,23 @@
+[entry]
+seq = 22
+prev = "sha256:5ea7abf14fe010c63d1faa4009381ff08102a0176261577a789044da08dfcfdb"
+recorded_at = "2026-12-08T13:19:10Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "adminSys-0.1.7 update agent: follow AgentConduct 4.5, no worker working copy in a commit\nCLAUDE.md, as-dev, AGENT.md and the digest run tree_integrity before every commit message and install its pre-commit hook per clone\nThe lead removes each merged lane worktree and branch before the orchestrator quotes the merged whole",
+]
+state_id = "state(9f02b01f7b7d7bb1bc8e68b76f61cc2c187cbb233a3fbdb34fcb454269255a5c)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:67f0e74866bc320594c0512594152d815173ef0054a12ade260083f8bee38e2d"
+entry_hash = "sha256:ef5132ffebfb238e8aea51e0e94b08af810d84e4010d0064f3deffba66957cde"
+environment = "env(51257016a79a495ca19d2c89b9db605f3671601273fb56a3ad5821f6c7b6db0a)"
+
+[entry.toolchain]
+cgitsync = "8.16.2"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
