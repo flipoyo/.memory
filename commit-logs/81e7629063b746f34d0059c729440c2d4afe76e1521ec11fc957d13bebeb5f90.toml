@@ -37,3 +37,43 @@ branch = "HT-BETA"
 sha = "e72d4600152b6110deaa17bc1d752b2e77758078"
 message = "cawaqs-4.4.1 ModernGcc: gcc pin lifted, pixi gcc 15 or later, CI image plain gcc, SemVer copies back to 4.4.1\nlibgc 0.15 sparse makefile: spTest.c test driver out of the default target (new target sparse_test), the only source debt found by real builds\nREADME toolchain line corrected, no .c or .h change, no signature change, no version bump beyond the build number"
 authored_at = "2026-12-08T22:41:45+01:00"
+
+[[published]]
+entry = 8
+repository = "libgc"
+sha = "266aa0f80327a2a065de2c61ed9062d84c80f640"
+remote = "gitlab:gutil/libgc"
+ref = "refs/heads/cawaqs_HT-BETA"
+at = "2026-12-08T21:46:21+00:00"
+remote_commit = "266aa0f80327a2a065de2c61ed9062d84c80f640"
+observed_at = "2026-12-08T21:46:21+00:00"
+
+[[published]]
+entry = 8
+repository = ".localSpec"
+sha = "4a3af247463ce79cd5c6f565f93f6f0ce5d1b15d"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/cawaqs_HT-BETA"
+at = "2026-12-08T21:46:21+00:00"
+remote_commit = "4a3af247463ce79cd5c6f565f93f6f0ce5d1b15d"
+observed_at = "2026-12-08T21:46:21+00:00"
+
+[[published]]
+entry = 8
+repository = ".dev"
+sha = "0722c635b172c2d1a7bfc522125c1fb955140c26"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/cawaqs_HT-BETA"
+at = "2026-12-08T21:46:21+00:00"
+remote_commit = "0722c635b172c2d1a7bfc522125c1fb955140c26"
+observed_at = "2026-12-08T21:46:21+00:00"
+
+[[published]]
+entry = 8
+repository = "cawaqs"
+sha = "e72d4600152b6110deaa17bc1d752b2e77758078"
+remote = "gitlab:cawaqs/cawaqs"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-08T21:46:21+00:00"
+remote_commit = "e72d4600152b6110deaa17bc1d752b2e77758078"
+observed_at = "2026-12-08T21:46:21+00:00"
