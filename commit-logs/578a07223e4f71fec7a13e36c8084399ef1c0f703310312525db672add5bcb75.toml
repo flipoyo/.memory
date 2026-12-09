@@ -1,0 +1,9 @@
+[[commit]]
+entry = 180
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "d0accda17cac7e08060042bc18bcdfaca2250a75"
+message = "cgitsync-9.6.0 HtbsRoadmap closed by the owner: the tool is tagged ComplexGitSync-9.6.0 and HTBS starts its own pixi plan from it\nFinalHTBSReady and the HTBS roadmap are archived with their deep copies; what was not run moved to the short ticket htbs-owner-runs-left\nDevTickets README lists no open roadmap; pile 2 stays open and on no roadmap"
+authored_at = "2026-12-09T21:51:18+01:00"

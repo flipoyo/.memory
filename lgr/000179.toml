@@ -1,0 +1,31 @@
+[entry]
+seq = 179
+prev = "sha256:bc0e761d84bdad1e48d0e1b118ee20c0c684f2c8046eb7888be3ada243fa3933"
+recorded_at = "2026-12-09T20:40:01Z"
+command = "freeze_release"
+argv = [
+    "release",
+    "freeze",
+    "cgitsync-9.6.0 HT-BETA v0.0.1",
+]
+state_id = "state(4f1754a2d905f93ce56f0b8b8f072ef053d725c9d110cd5cb2d39393b708a7e0)"
+state_dir = "state"
+outcome = "ok"
+commit_log = ""
+entry_hash = "sha256:0c2daf8410bfff21eb244cea08a563ab438a51a53dc10537ff101589ed36df85"
+environment = "env(76086b0e14c8241da2a483986f4e1b2ddff608cb778a7f581eb0291cd9295e71)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
+
+[entry.release]
+"artefact:agent_contract" = "Anthropic Consumer Terms of Service, effective 2025-10-08 (consumer-subscription access path)"
+"artefact:src" = "0004.69"
+git_tag = "ComplexGitSync-9.6.0"
+project = "ComplexGitSync"
+"project:version" = "9.6.0"
+semver = "9.6.0"

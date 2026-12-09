@@ -1,0 +1,23 @@
+[entry]
+seq = 180
+prev = "sha256:0c2daf8410bfff21eb244cea08a563ab438a51a53dc10537ff101589ed36df85"
+recorded_at = "2026-12-09T20:51:19Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "cgitsync-9.6.0 HtbsRoadmap closed by the owner: the tool is tagged ComplexGitSync-9.6.0 and HTBS starts its own pixi plan from it\nFinalHTBSReady and the HTBS roadmap are archived with their deep copies; what was not run moved to the short ticket htbs-owner-runs-left\nDevTickets README lists no open roadmap; pile 2 stays open and on no roadmap",
+]
+state_id = "state(578a07223e4f71fec7a13e36c8084399ef1c0f703310312525db672add5bcb75)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:bd4604f3a00d2175fcf5d78bd6c6b4fe565fbd148b4c48f72c1786287b2bfda4"
+entry_hash = "sha256:94d0d9c90d164670def3651166224ab01c5e59e82d75975a7020d7367a15fc4f"
+environment = "env(76086b0e14c8241da2a483986f4e1b2ddff608cb778a7f581eb0291cd9295e71)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
