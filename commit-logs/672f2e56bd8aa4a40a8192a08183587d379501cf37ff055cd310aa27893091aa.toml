@@ -1,0 +1,19 @@
+[[commit]]
+entry = 4
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "HydrologicalTwinBetaSeries_HT-BETA"
+sha = "97f6e1ac9c3cce912f3e2457acbd99e3c6444be1"
+message = "HydrologicalTwinBetaSeries-0.1.1 A bump is not a release: no tag unless the owner asks, written in Versioning.md and the digest\nClose audit finding 7 as the owner decision: nothing pins HTBS yet, so 0.1.0 and 0.1.1 stay untagged\nFix the wording of closed audit finding 6"
+authored_at = "2026-12-09T16:11:30+01:00"
+
+[[commit]]
+entry = 4
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "HydrologicalTwinBetaSeries_HT-BETA"
+sha = "4d0d877a374202ae8d2c1d0ce78bca1458519204"
+message = "HydrologicalTwinBetaSeries-0.1.1 A bump is not a release: no tag unless the owner asks, written in Versioning.md and the digest\nClose audit finding 7 as the owner decision: nothing pins HTBS yet, so 0.1.0 and 0.1.1 stay untagged\nFix the wording of closed audit finding 6"
+authored_at = "2026-12-09T16:11:30+01:00"

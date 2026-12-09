@@ -37,3 +37,33 @@ branch = "HT-BETA"
 sha = "4198eb80c3ddf092f9ab5ff5c79e3a419af6cf9d"
 message = "HydrologicalTwinBetaSeries-0.1.1 Release the install fixes: cgitsync 9.6.0 pinned, cawaqs on HT-BETA with its libraries on cawaqs_HT-BETA, the agentic mounts seeded from HTBS own branch\nCommit the .cgitsync/.memory line the bootstrap adds to .gitignore; close audit findings 1, 2 and 6 and update htbs-dev.md\nDrop the dependency tickets for ComplexGitSync, HTAS and cawaqs by the owner decision; the HTBS short ticket stays open"
 authored_at = "2026-12-09T16:08:20+01:00"
+
+[[published]]
+entry = 3
+repository = ".localSpec"
+sha = "53ee4c694aab561d473fbea2b3d9d5f944087f1f"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/HydrologicalTwinBetaSeries_HT-BETA"
+at = "2026-12-09T15:08:57+00:00"
+remote_commit = "53ee4c694aab561d473fbea2b3d9d5f944087f1f"
+observed_at = "2026-12-09T15:08:57+00:00"
+
+[[published]]
+entry = 3
+repository = ".dev"
+sha = "e7be07b7cffe9c93beb19a4ab20d0fa623aefa39"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/HydrologicalTwinBetaSeries_HT-BETA"
+at = "2026-12-09T15:08:57+00:00"
+remote_commit = "e7be07b7cffe9c93beb19a4ab20d0fa623aefa39"
+observed_at = "2026-12-09T15:08:57+00:00"
+
+[[published]]
+entry = 3
+repository = "HydrologicalTwinBetaSeries"
+sha = "4198eb80c3ddf092f9ab5ff5c79e3a419af6cf9d"
+remote = "github:flipoyo/HydrologicalTwinBetaSeries"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-09T15:08:57+00:00"
+remote_commit = "4198eb80c3ddf092f9ab5ff5c79e3a419af6cf9d"
+observed_at = "2026-12-09T15:08:57+00:00"

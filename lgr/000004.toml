@@ -1,0 +1,23 @@
+[entry]
+seq = 4
+prev = "sha256:22d065213cfa41a9d3f0f78f776f6cd645b89f89749f3fa8b8619b071aa0fefa"
+recorded_at = "2026-12-09T15:11:31Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "HydrologicalTwinBetaSeries-0.1.1 A bump is not a release: no tag unless the owner asks, written in Versioning.md and the digest\nClose audit finding 7 as the owner decision: nothing pins HTBS yet, so 0.1.0 and 0.1.1 stay untagged\nFix the wording of closed audit finding 6",
+]
+state_id = "state(672f2e56bd8aa4a40a8192a08183587d379501cf37ff055cd310aa27893091aa)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:3b51d9d1ff1a1a1b4ea2966bee9a32e3f5326d79a3e54c8b6030ef02890b1ba5"
+entry_hash = "sha256:69cafd427d2fc60290fff647e125f162b817f014a9e04343a5e3f70436ff4916"
+environment = "env(8958a5b14400045e9e0f2d0cd038dea8e578ce6359c15b2e5a318df1724f8678)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
