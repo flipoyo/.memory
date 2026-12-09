@@ -1,0 +1,19 @@
+[[commit]]
+entry = 16
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "HydrologicalTwinBetaSeries_HT-BETA"
+sha = "17f8a932cb05883748e5ade2026cc14cce937fe6"
+message = "HydrologicalTwinBetaSeries-0.3.0 CLAUDE.md and AGENT.md are now linked at the root of the project, so a coding agent loads the project rules from the start of a session"
+authored_at = "2026-12-10T00:11:05+01:00"
+
+[[commit]]
+entry = 16
+repository = "HydrologicalTwinBetaSeries"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "e96f71de815f97b1b6f4a85d7fd80ccc588eb0fb"
+message = "HydrologicalTwinBetaSeries-0.3.0 CLAUDE.md and AGENT.md are now linked at the root of the project, so a coding agent loads the project rules from the start of a session"
+authored_at = "2026-12-10T00:11:05+01:00"

@@ -7,3 +7,13 @@ branch = "HT-BETA"
 sha = "406e8a18949bbd22645a2c1c3f62b2ff24bdd060"
 message = "HydrologicalTwinBetaSeries-0.3.0 HTAS and the ComplexGitSync tool now install from pixi at pinned versions, and the tree no longer holds their repositories\nCaWaQS is pinned to its release cawaqs-4.4.3 in both Operating Spaces, and the README and the dependency tests follow"
 authored_at = "2026-12-10T00:00:28+01:00"
+
+[[published]]
+entry = 15
+repository = "HydrologicalTwinBetaSeries"
+sha = "406e8a18949bbd22645a2c1c3f62b2ff24bdd060"
+remote = "github:flipoyo/HydrologicalTwinBetaSeries"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-09T23:00:42+00:00"
+remote_commit = "406e8a18949bbd22645a2c1c3f62b2ff24bdd060"
+observed_at = "2026-12-09T23:00:42+00:00"

@@ -1,0 +1,23 @@
+[entry]
+seq = 16
+prev = "sha256:050c01289f05e051eb554cd7efff2a39cdce23f9d3849394f9f744c9940f3f7d"
+recorded_at = "2026-12-09T23:11:06Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "HydrologicalTwinBetaSeries-0.3.0 CLAUDE.md and AGENT.md are now linked at the root of the project, so a coding agent loads the project rules from the start of a session",
+]
+state_id = "state(4da285b45fae41a0977718b2b0c5076686f77c5a3000c20fd5c4f4064cb06550)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:6cc7237c1b2cdedfe9fe33b7b906d84ebce4f516ac921dbc74867e13cfa4c3d1"
+entry_hash = "sha256:2076f4be22773609aeb5be8ebddf1a91e9b6b0525c11fddc021f10ff12f933b8"
+environment = "env(2f8cfc0348a17d054c955655d853003a7a24d1a47ef8aeaed77b5acb3937e35d)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
