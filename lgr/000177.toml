@@ -1,0 +1,23 @@
+[entry]
+seq = 177
+prev = "sha256:709da081d7a93e16c6403e9bf584c799f1685a0503b30b6c012ed9daff4bce19"
+recorded_at = "2026-12-09T20:39:24Z"
+command = "pull"
+argv = [
+    "release",
+    "freeze",
+    "cgitsync-9.6.0 HT-BETA v0.0.1",
+]
+state_id = "state(00191aa6b9d4745f96824a8aa9b11d7f0dbc6154deb6a7e388ff06e406ac20d2)"
+state_dir = "state"
+outcome = "ok"
+commit_log = ""
+entry_hash = "sha256:7f7bfae5437b8fd86d67fffc365c61bd1c1a1d7e724cc569895a69080c1cc028"
+environment = "env(76086b0e14c8241da2a483986f4e1b2ddff608cb778a7f581eb0291cd9295e71)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
