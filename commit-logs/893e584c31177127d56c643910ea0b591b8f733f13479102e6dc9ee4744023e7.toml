@@ -1,0 +1,9 @@
+[[commit]]
+entry = 8
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "HydrologicalTwinBetaSeries_HT-BETA"
+sha = "21bfd02d06ee944e412beefa7517605b65ef57dc"
+message = "HydrologicalTwinBetaSeries-0.2.0 Write the DevPlanTicket HtbsPixiRebalance: ComplexGitSync and HTAS leave the GitTree for pixi, pinned by rev, cawaqs stays a mount pinned by tag cawaqs-4.4.2\nThe memory ledger of each dependency links its rev to a recorded state and a SemVer; one lane in four waves, the cawaqs wave waits for its tag; six decisions for the owner before implement\nClose the short ticket htbs-version-skew-and-pixi-rebalance: its recovery shipped in 0.1.1, its rebalance is now this plan"
+authored_at = "2026-12-09T19:03:53+01:00"
