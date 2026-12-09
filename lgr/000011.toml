@@ -1,0 +1,22 @@
+[entry]
+seq = 11
+prev = "sha256:1a5c93d81a8c821675ae5a5a90feb5e965fd4547594ad13b3911dc82338a56db"
+recorded_at = "2026-12-09T18:55:18Z"
+command = "commit"
+argv = [
+    "commit",
+    "cawaqs-4.4.2 pixi run whichcawaqs: tells which CaWaQS this root is (SemVer, root, binary built or not), script whichcawaqs.sh read from pixi.toml, replaces the cawaqs task whose cawaqs.sh the cawaqs* gitignore pattern removed\nNothing is run by it; patch bump 4.4.1 to 4.4.2 in every copy (pixi.toml, param_caw.h, Makefile, CITATION.cff, README)\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
+]
+state_id = "state(d33841243abd5ea97cd6d4619b9d6447f62460652ac2d39ac8e90acbb9f137ec)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:8b2eb4218fffd6175a45ea3efeabcfe3bfb0f78205bad82cd42ac6d1099f12db"
+entry_hash = "sha256:e96481931adf9863767cce6add27ad4fa199f9795c27a61b0124f15398c21bc7"
+environment = "env(bcdade6e662a2c25a09a10189d81f6f82cd000d5432acfecb28c25d4c6a8ae47)"
+
+[entry.toolchain]
+cgitsync = "9.2.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
