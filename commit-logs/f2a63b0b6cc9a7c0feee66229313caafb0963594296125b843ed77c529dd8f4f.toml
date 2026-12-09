@@ -37,3 +37,43 @@ branch = "HT-BETA"
 sha = "28a271e437486e7e7487dcf0761f7badaf399933"
 message = "cgitsync-9.6.0 ParentScaleBranch: a nested Parent the tree only reads is named at its own scale, so its libraries stay on the Parent line and no checkout moves or writes them\nThe gts records each followed entry by commit and scale_project in schema 1.5, not hashed; the install and status name each followed line and hint at the tag that freezes it\nReleased as a minor version by the owner fifth exception, no command added, ceilings of six modules raised with the owner approval"
 authored_at = "2026-12-09T15:43:08+01:00"
+
+[[published]]
+entry = 174
+repository = "DocComplexGitSync"
+sha = "8000a0be40751d7f22a52d8e9adb395ee474bb6a"
+remote = "github:flipoyo/DocComplexGitSync"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-09T14:43:45+00:00"
+remote_commit = "8000a0be40751d7f22a52d8e9adb395ee474bb6a"
+observed_at = "2026-12-09T14:43:45+00:00"
+
+[[published]]
+entry = 174
+repository = ".localSpec"
+sha = "55f68bfcbf3fc6190e9da3d23fc6b5cb119aa91d"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-09T14:43:45+00:00"
+remote_commit = "55f68bfcbf3fc6190e9da3d23fc6b5cb119aa91d"
+observed_at = "2026-12-09T14:43:45+00:00"
+
+[[published]]
+entry = 174
+repository = ".dev"
+sha = "b71435b217c596438cbee314ab6ffd649e746446"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-09T14:43:45+00:00"
+remote_commit = "b71435b217c596438cbee314ab6ffd649e746446"
+observed_at = "2026-12-09T14:43:45+00:00"
+
+[[published]]
+entry = 174
+repository = "ComplexGitSync"
+sha = "28a271e437486e7e7487dcf0761f7badaf399933"
+remote = "github:flipoyo/ComplexGitSync"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-09T14:43:45+00:00"
+remote_commit = "28a271e437486e7e7487dcf0761f7badaf399933"
+observed_at = "2026-12-09T14:43:45+00:00"

@@ -1,0 +1,23 @@
+[entry]
+seq = 175
+prev = "sha256:451f65500186ffc85c7a401acb6e5dac5c3ad38a6e626ad6c2447f5b728a960b"
+recorded_at = "2026-12-09T20:32:37Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "cgitsync-9.6.0 FinalHTBSReady: item 3 proven on a scratch copy of the HTBS spec typing the tag cawaqs-4.4.2, release branch HT-BETA-v9.6.0 chosen\nThe ticket and the roadmap name the new tag and branch; F-C becomes the short ticket state-install-partial, F-D is deferred\nThe ticket stays open for HTBS own spec, the release branch, the remote checks, DEV1 records and the HTAS bookkeeping",
+]
+state_id = "state(35932b014c5bbf9855f45237e52439291ea1caaf5ddbac42967701bb44967de8)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:e19041edb94c667f35eba3556f7f0e3488dc4fb1223ef5faf2c0f5a83f736f63"
+entry_hash = "sha256:fe1aa850af78ac9e78a346c62a506104a8f185886b9ccb206725bda8ea540802"
+environment = "env(76086b0e14c8241da2a483986f4e1b2ddff608cb778a7f581eb0291cd9295e71)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

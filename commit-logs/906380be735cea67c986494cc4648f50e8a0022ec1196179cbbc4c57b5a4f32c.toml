@@ -7,3 +7,13 @@ branch = "ComplexGitSync_HT-BETA"
 sha = "ce270ee8d01caab3e4476430e0c5d7c5ebc6ee94"
 message = "cgitsync-9.5.1 HtbsReady second run: section 1.5 written against a pinned copy of HTBS htbs-dev-beta.cgs, bootstrap READY with 30 repositories and errors=0, 19 pins by tag in a schema 1.4 State, checkout round trip fixed\nFindings F-A to F-E recorded, short ticket htas-stray-gitlink filed for HTAS; the data round trip, the second machine and the release branch pin still wait for the owner\nThe ticket stays open"
 authored_at = "2026-12-05T17:45:17+01:00"
+
+[[published]]
+entry = 174
+repository = ".dev"
+sha = "ce270ee8d01caab3e4476430e0c5d7c5ebc6ee94"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/ComplexGitSync_HT-BETA"
+at = "2026-12-09T14:43:45+00:00"
+remote_commit = "b71435b217c596438cbee314ab6ffd649e746446"
+observed_at = "2026-12-09T14:43:45+00:00"
