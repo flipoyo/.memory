@@ -1,0 +1,39 @@
+[[commit]]
+entry = 173
+repository = "DocComplexGitSync"
+repo_id = "root:docs"
+scope = "project"
+branch = "ComplexGitSync_HT-BETA"
+sha = "8000a0be40751d7f22a52d8e9adb395ee474bb6a"
+message = "cgitsync-9.6.0 ParentScaleBranch: a nested Parent the tree only reads is named at its own scale, so its libraries stay on the Parent line and no checkout moves or writes them\nThe gts records each followed entry by commit and scale_project in schema 1.5, not hashed; the install and status name each followed line and hint at the tag that freezes it\nReleased as a minor version by the owner fifth exception, no command added, ceilings of six modules raised with the owner approval"
+authored_at = "2026-12-09T15:43:08+01:00"
+
+[[commit]]
+entry = 173
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "55f68bfcbf3fc6190e9da3d23fc6b5cb119aa91d"
+message = "cgitsync-9.6.0 ParentScaleBranch: a nested Parent the tree only reads is named at its own scale, so its libraries stay on the Parent line and no checkout moves or writes them\nThe gts records each followed entry by commit and scale_project in schema 1.5, not hashed; the install and status name each followed line and hint at the tag that freezes it\nReleased as a minor version by the owner fifth exception, no command added, ceilings of six modules raised with the owner approval"
+authored_at = "2026-12-09T15:43:08+01:00"
+
+[[commit]]
+entry = 173
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "b71435b217c596438cbee314ab6ffd649e746446"
+message = "cgitsync-9.6.0 ParentScaleBranch: a nested Parent the tree only reads is named at its own scale, so its libraries stay on the Parent line and no checkout moves or writes them\nThe gts records each followed entry by commit and scale_project in schema 1.5, not hashed; the install and status name each followed line and hint at the tag that freezes it\nReleased as a minor version by the owner fifth exception, no command added, ceilings of six modules raised with the owner approval"
+authored_at = "2026-12-09T15:43:08+01:00"
+
+[[commit]]
+entry = 173
+repository = "ComplexGitSync"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "28a271e437486e7e7487dcf0761f7badaf399933"
+message = "cgitsync-9.6.0 ParentScaleBranch: a nested Parent the tree only reads is named at its own scale, so its libraries stay on the Parent line and no checkout moves or writes them\nThe gts records each followed entry by commit and scale_project in schema 1.5, not hashed; the install and status name each followed line and hint at the tag that freezes it\nReleased as a minor version by the owner fifth exception, no command added, ceilings of six modules raised with the owner approval"
+authored_at = "2026-12-09T15:43:08+01:00"

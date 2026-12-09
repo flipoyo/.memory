@@ -1,0 +1,23 @@
+[entry]
+seq = 173
+prev = "sha256:617afa9e280ddc124161d642e22a67eec654424064fcb64f574e351c7b0d9d07"
+recorded_at = "2026-12-09T14:43:08Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "cgitsync-9.6.0 ParentScaleBranch: a nested Parent the tree only reads is named at its own scale, so its libraries stay on the Parent line and no checkout moves or writes them\nThe gts records each followed entry by commit and scale_project in schema 1.5, not hashed; the install and status name each followed line and hint at the tag that freezes it\nReleased as a minor version by the owner fifth exception, no command added, ceilings of six modules raised with the owner approval",
+]
+state_id = "state(f2a63b0b6cc9a7c0feee66229313caafb0963594296125b843ed77c529dd8f4f)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:c2aed3bcd706473b86dbbd17b10a96f4c1492b4935d367b10bad0e59ddad2980"
+entry_hash = "sha256:97df302137da0e28fef2836e7196db58a8d657bc3b50de9682bfa46e5afe81ca"
+environment = "env(76086b0e14c8241da2a483986f4e1b2ddff608cb778a7f581eb0291cd9295e71)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
