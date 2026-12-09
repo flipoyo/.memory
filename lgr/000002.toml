@@ -1,0 +1,23 @@
+[entry]
+seq = 2
+prev = "sha256:49cd51f1b0380ea1cbbc3811f6de1ab96fea8d5c6f505fbb9b8c1ee5a3d01d38"
+recorded_at = "2026-12-09T15:08:20Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "HydrologicalTwinBetaSeries-0.1.1 Release the install fixes: cgitsync 9.6.0 pinned, cawaqs on HT-BETA with its libraries on cawaqs_HT-BETA, the agentic mounts seeded from HTBS own branch\nCommit the .cgitsync/.memory line the bootstrap adds to .gitignore; close audit findings 1, 2 and 6 and update htbs-dev.md\nDrop the dependency tickets for ComplexGitSync, HTAS and cawaqs by the owner decision; the HTBS short ticket stays open",
+]
+state_id = "state(bc2cd68a67496d7ad759a88835dfd6700b48329cd641b52d5141f4f81c1b0767)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:3765b856fa0f6f33bf41077adbec576081837e60a5bfe26587112e7a53de202d"
+entry_hash = "sha256:2ebbaa94adba8b013c83700efcbb86b297630b9c26cfa218582348fcdbfcd478"
+environment = "env(8958a5b14400045e9e0f2d0cd038dea8e578ce6359c15b2e5a318df1724f8678)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

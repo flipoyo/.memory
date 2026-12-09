@@ -1,0 +1,39 @@
+[[commit]]
+entry = 2
+repository = ".memory"
+repo_id = "root:.cgitsync/.memory"
+scope = "private"
+branch = "ComplexGitSync_HydrologicalTwinBetaSeries_HT-BETA"
+sha = "bea79a024b06b3ee81ab885f396ee30990f6881f"
+message = "HydrologicalTwinBetaSeries-0.1.1 Release the install fixes: cgitsync 9.6.0 pinned, cawaqs on HT-BETA with its libraries on cawaqs_HT-BETA, the agentic mounts seeded from HTBS own branch\nCommit the .cgitsync/.memory line the bootstrap adds to .gitignore; close audit findings 1, 2 and 6 and update htbs-dev.md\nDrop the dependency tickets for ComplexGitSync, HTAS and cawaqs by the owner decision; the HTBS short ticket stays open"
+authored_at = "2026-12-09T16:08:20+01:00"
+
+[[commit]]
+entry = 2
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "HydrologicalTwinBetaSeries_HT-BETA"
+sha = "53ee4c694aab561d473fbea2b3d9d5f944087f1f"
+message = "HydrologicalTwinBetaSeries-0.1.1 Release the install fixes: cgitsync 9.6.0 pinned, cawaqs on HT-BETA with its libraries on cawaqs_HT-BETA, the agentic mounts seeded from HTBS own branch\nCommit the .cgitsync/.memory line the bootstrap adds to .gitignore; close audit findings 1, 2 and 6 and update htbs-dev.md\nDrop the dependency tickets for ComplexGitSync, HTAS and cawaqs by the owner decision; the HTBS short ticket stays open"
+authored_at = "2026-12-09T16:08:20+01:00"
+
+[[commit]]
+entry = 2
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "HydrologicalTwinBetaSeries_HT-BETA"
+sha = "e7be07b7cffe9c93beb19a4ab20d0fa623aefa39"
+message = "HydrologicalTwinBetaSeries-0.1.1 Release the install fixes: cgitsync 9.6.0 pinned, cawaqs on HT-BETA with its libraries on cawaqs_HT-BETA, the agentic mounts seeded from HTBS own branch\nCommit the .cgitsync/.memory line the bootstrap adds to .gitignore; close audit findings 1, 2 and 6 and update htbs-dev.md\nDrop the dependency tickets for ComplexGitSync, HTAS and cawaqs by the owner decision; the HTBS short ticket stays open"
+authored_at = "2026-12-09T16:08:20+01:00"
+
+[[commit]]
+entry = 2
+repository = "HydrologicalTwinBetaSeries"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "4198eb80c3ddf092f9ab5ff5c79e3a419af6cf9d"
+message = "HydrologicalTwinBetaSeries-0.1.1 Release the install fixes: cgitsync 9.6.0 pinned, cawaqs on HT-BETA with its libraries on cawaqs_HT-BETA, the agentic mounts seeded from HTBS own branch\nCommit the .cgitsync/.memory line the bootstrap adds to .gitignore; close audit findings 1, 2 and 6 and update htbs-dev.md\nDrop the dependency tickets for ComplexGitSync, HTAS and cawaqs by the owner decision; the HTBS short ticket stays open"
+authored_at = "2026-12-09T16:08:20+01:00"

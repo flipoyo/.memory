@@ -1,0 +1,23 @@
+[entry]
+seq = 1
+prev = "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+recorded_at = "2026-12-09T14:58:50Z"
+command = "clone"
+argv = [
+    "bootstrap",
+    ".config/htbs-dev-beta.cgs",
+    "HydrologicalTwinBetaSeries",
+]
+state_id = "state(5fdbce679f2723c2e8f0210f6c58b46a731eb2d9c18693d8fc6a8335d04ae647)"
+state_dir = "state"
+outcome = "ok"
+commit_log = ""
+entry_hash = "sha256:49cd51f1b0380ea1cbbc3811f6de1ab96fea8d5c6f505fbb9b8c1ee5a3d01d38"
+environment = "env(08b43cc1327ad7856ea9d6f3a82843159990d7c2aa40e3f1f43e020671a3ab36)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
