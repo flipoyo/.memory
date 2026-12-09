@@ -1,0 +1,22 @@
+[entry]
+seq = 71
+prev = "sha256:fc74d873689bc465ee623978ebecee5feb877c56bbe29fa370d3934273145e1f"
+recorded_at = "2026-12-09T22:41:17Z"
+command = "clone"
+argv = [
+    "bootstrap",
+    ".config/htas-dev-beta.cgs",
+]
+state_id = "state(c43b6e98045b17c8c98979353dc7e83b11c556df5e9c91d7964fe4cd9f845668)"
+state_dir = "state"
+outcome = "ok"
+commit_log = ""
+entry_hash = "sha256:a44d6e1f24105b5f67cacf8f50c7867aef2a9c9c2050ea54fd6a2f38491cf830"
+environment = "env(94bb760628d7ce47347ef6a662a0bf6cfb6340488075364d8eba511298fdd5d5)"
+
+[entry.toolchain]
+cgitsync = "8.14.2"
+dvc = "none"
+git = "git version 2.53.0"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

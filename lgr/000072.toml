@@ -1,0 +1,23 @@
+[entry]
+seq = 72
+prev = "sha256:a44d6e1f24105b5f67cacf8f50c7867aef2a9c9c2050ea54fd6a2f38491cf830"
+recorded_at = "2026-12-09T22:50:38Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "htas-1.2.5 Bump the version to 1.2.5 in pixi.toml, pyproject.toml, the README title and the user guide\nRefresh pixi.lock for the new version and rebuild the user guide",
+]
+state_id = "state(d60d8d3a2d8ed193f6f628f5eb4dcb2f5a913388bc88390ac6b22837200b22a5)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:492d09aca9fa750ea89bfb8f7946b86fbdebcbe116a678ef7c19911a8ebf2cf3"
+entry_hash = "sha256:1cf3caf5371c90525de9e4f00ae20c5061de691ebb993f8035575893be117a51"
+environment = "env(1e275c7a22fb806489213b3d10c70e1c24b6246370cfac286bab20cd02ee37ed)"
+
+[entry.toolchain]
+cgitsync = "8.14.2"
+dvc = "none"
+git = "git version 2.53.0"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

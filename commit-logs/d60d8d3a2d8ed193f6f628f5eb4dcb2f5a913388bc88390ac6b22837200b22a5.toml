@@ -1,0 +1,19 @@
+[[commit]]
+entry = 72
+repository = "hydrological_twin"
+repo_id = "root:docs/hydrological_twin"
+scope = "project"
+branch = "HydrologicalTwinAlphaSeries_HT-BETA"
+sha = "88c2b70651e73a40d85efa6587e108c720b1a288"
+message = "htas-1.2.5 Bump the version to 1.2.5 in pixi.toml, pyproject.toml, the README title and the user guide\nRefresh pixi.lock for the new version and rebuild the user guide"
+authored_at = "2026-12-09T23:50:35+01:00"
+
+[[commit]]
+entry = 72
+repository = "HydrologicalTwinAlphaSeries"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "705888aa39560afe12b741810938e7ea83887284"
+message = "htas-1.2.5 Bump the version to 1.2.5 in pixi.toml, pyproject.toml, the README title and the user guide\nRefresh pixi.lock for the new version and rebuild the user guide"
+authored_at = "2026-12-09T23:50:35+01:00"
