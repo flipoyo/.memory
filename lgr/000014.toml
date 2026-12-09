@@ -1,0 +1,22 @@
+[entry]
+seq = 14
+prev = "sha256:fcc54fe5fbe6fda03af4b6d91bedd30e484c2391ff3268e9f56b3efc2d4d2347"
+recorded_at = "2026-12-09T23:00:29Z"
+command = "commit"
+argv = [
+    "commit",
+    "HydrologicalTwinBetaSeries-0.3.0 HTAS and the ComplexGitSync tool now install from pixi at pinned versions, and the tree no longer holds their repositories\nCaWaQS is pinned to its release cawaqs-4.4.3 in both Operating Spaces, and the README and the dependency tests follow",
+]
+state_id = "state(09fd515f10334199c172e7c5b06a927759d67c4cb0366d3336583917a88b1a1b)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:ce84ef24843eb3fc97572db6580da80383a47f88c14d2225aff473089c3fbc56"
+entry_hash = "sha256:d76067915c8d1ee5e25cc7353cf7e10fcb5a00681e0e49bbc9fd4013a274db1e"
+environment = "env(2f8cfc0348a17d054c955655d853003a7a24d1a47ef8aeaed77b5acb3937e35d)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
