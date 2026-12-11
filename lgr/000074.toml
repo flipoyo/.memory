@@ -1,0 +1,22 @@
+[entry]
+seq = 74
+prev = "sha256:ee472c6a696b7179b666b8b53df38c6e90e5ba6e55f5667c696d2d91749955c8"
+recorded_at = "2026-12-11T13:00:51Z"
+command = "commit"
+argv = [
+    "commit",
+    "HydrologicalTwinAlphaSeries-1.2.5 Add tutorial 1, Your first twin: detect, configure, build and describe a twin on the cwv-gis-testcase, on today API\nIndex it in tutorials/README.md, link it from the README Use cases row and add Using the fixture in the tutorials to tests/README.md\nTutorials are compiled only for now, the tests run their blocks when CWAQS_FIXTURE_ROOT is set; no change under src/, so no version bump",
+]
+state_id = "state(52acd2ea3db5819b0f3b84ba2ecc01ed26011c928ed7f50c9e7f027610846b1c)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:15028c0878c7b1a41fea5194bd7790e02a4e0a64030d9ca30e404330901bcddf"
+entry_hash = "sha256:40644a6eb101653c29e70264dcb3a66c31b292c1c4b1b7f7402e0c59fd1d7b34"
+environment = "env(1e275c7a22fb806489213b3d10c70e1c24b6246370cfac286bab20cd02ee37ed)"
+
+[entry.toolchain]
+cgitsync = "8.14.2"
+dvc = "none"
+git = "git version 2.53.0"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

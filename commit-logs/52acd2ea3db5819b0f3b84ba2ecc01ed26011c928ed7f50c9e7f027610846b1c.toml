@@ -1,0 +1,9 @@
+[[commit]]
+entry = 74
+repository = "HydrologicalTwinAlphaSeries"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "60a33d9b29371c7af3b183f8bb11a411731fb10e"
+message = "HydrologicalTwinAlphaSeries-1.2.5 Add tutorial 1, Your first twin: detect, configure, build and describe a twin on the cwv-gis-testcase, on today API\nIndex it in tutorials/README.md, link it from the README Use cases row and add Using the fixture in the tutorials to tests/README.md\nTutorials are compiled only for now, the tests run their blocks when CWAQS_FIXTURE_ROOT is set; no change under src/, so no version bump"
+authored_at = "2026-12-11T14:00:50+01:00"
