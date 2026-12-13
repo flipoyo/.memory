@@ -1,0 +1,23 @@
+[entry]
+seq = 26
+prev = "sha256:fe7dcb425a233097038a9b4eda095a249c83c23fef1103cfaac7b3f3b813e798"
+recorded_at = "2026-12-13T13:15:38Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "adminSys-0.3.0 Plan MachineLevels at 1-1: machine levels ORX DEVX USRX, groups per twin, roles read from atCGS, ORX only from a GATE declaration signed by the Owner\nWave A (rename, per-twin groups, no /dat) needs nothing from atCGS; waves B and C wait for atCGS 2.1.0; nine decisions for the owner\nAsPackageFinal re-ranked 1-2 to start after MachineLevels Gate A; short ticket machine-levels closed",
+]
+state_id = "state(a5dabe7d86ae4bcc9bd7542ad97ee9e240be1765a6ee530d0a27114d65614229)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:a0a874bd346caf2d9088f871726d2cf87e8de4bcc58c69136b122ebbd84af778"
+entry_hash = "sha256:6a38ac27e52f566b43101e521567c6db0ba63eef0fd38c52dce21ff3f2f95909"
+environment = "env(46b26ad1f3721d839955fcf70e3a52f2f9decd5740fa4fcb9d8b12ec0a9f9206)"
+
+[entry.toolchain]
+cgitsync = "8.16.2"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
