@@ -7,3 +7,13 @@ branch = "adminSys_HT-BETA"
 sha = "c87ba7f3a2cc28ceddd185f0aa06d509df869d43"
 message = "adminSys-0.3.0 Plan MachineLevels at 1-1: machine levels ORX DEVX USRX, groups per twin, roles read from atCGS, ORX only from a GATE declaration signed by the Owner\nWave A (rename, per-twin groups, no /dat) needs nothing from atCGS; waves B and C wait for atCGS 2.1.0; nine decisions for the owner\nAsPackageFinal re-ranked 1-2 to start after MachineLevels Gate A; short ticket machine-levels closed"
 authored_at = "2026-12-13T14:15:37+01:00"
+
+[[published]]
+entry = 27
+repository = ".dev"
+sha = "c87ba7f3a2cc28ceddd185f0aa06d509df869d43"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-13T13:16:03+00:00"
+remote_commit = "c87ba7f3a2cc28ceddd185f0aa06d509df869d43"
+observed_at = "2026-12-13T13:16:03+00:00"

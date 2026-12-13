@@ -1,0 +1,9 @@
+[[commit]]
+entry = 28
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "a1ae10b7cdc166185eb8470a76b3c6288dd2be00"
+message = "adminSys-0.3.0 Roadmap TowardsHTBS: first HTBS release on a GATE administered by adminSys, roles ORX and DEV1 to DEV4 held by the owner\nNew plans FirstGate (DEV1) and TowardsHtbsCheck (ORX); MachineLevels and AsPackageFinal take role DEV1, MachineLevels waits for gate G1 and D4 covers the twin operator level\nEight numbered dependency tickets for atCGS, ComplexGitSync and HTBS wait for transfer ticket; the roadmap is registered in the DevTickets README"
+authored_at = "2026-12-13T14:43:50+01:00"

@@ -37,3 +37,13 @@ branch = "HT-BETA"
 sha = "1a829adb43109535a9c692c4b75235cc8e8e8960"
 message = "adminSys-0.2.0 New Python package adminsys with the asys command line: plan and apply for packages, services, firewall, sshd, accounts, directories and keys, levels ORX DEV USR, GATE TOML\nbin/sys plan and bin/sys apply run asys, as root only from the root-owned /opt/adminSys; new pixi environment py with test and lint tasks\nFirst of two waves: no system roles yet and nothing run on a container; config files are named asys.cgs and asys-dev-beta.cgs in comments"
 authored_at = "2026-12-08T15:03:28+01:00"
+
+[[published]]
+entry = 27
+repository = ".dev"
+sha = "eef605d45623c99a1dfa57cf9c5eb107279af2ba"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-13T13:16:03+00:00"
+remote_commit = "c87ba7f3a2cc28ceddd185f0aa06d509df869d43"
+observed_at = "2026-12-13T13:16:03+00:00"

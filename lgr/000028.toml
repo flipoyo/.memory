@@ -1,0 +1,23 @@
+[entry]
+seq = 28
+prev = "sha256:a8d16cd60bdedc07daac5107c7c08ca684b712ea7c1cf51eb60f0d4055201df1"
+recorded_at = "2026-12-13T13:43:50Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "adminSys-0.3.0 Roadmap TowardsHTBS: first HTBS release on a GATE administered by adminSys, roles ORX and DEV1 to DEV4 held by the owner\nNew plans FirstGate (DEV1) and TowardsHtbsCheck (ORX); MachineLevels and AsPackageFinal take role DEV1, MachineLevels waits for gate G1 and D4 covers the twin operator level\nEight numbered dependency tickets for atCGS, ComplexGitSync and HTBS wait for transfer ticket; the roadmap is registered in the DevTickets README",
+]
+state_id = "state(19de17303fb6df0a1cc0ba3b0ff39b30253820ebad816cbfd706bb15dcd672cc)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:81e3dc81bacd926f3e5f64e854fff24be7772e474251b2952d9693ff5b8e6c03"
+entry_hash = "sha256:6a77f065052bf0082f9adb1e7c7fce7a893c3a14f3392380dfedaabccab60eb8"
+environment = "env(46b26ad1f3721d839955fcf70e3a52f2f9decd5740fa4fcb9d8b12ec0a9f9206)"
+
+[entry.toolchain]
+cgitsync = "8.16.2"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
