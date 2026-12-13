@@ -1,0 +1,23 @@
+[entry]
+seq = 50
+prev = "sha256:3678442ed52a24473fc9ce2df38800aa273d7741a0c43c3e191919d9349595e2"
+recorded_at = "2026-12-13T13:51:45Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "cgs-2.0.0 DevSpecConformity: Gate Python API mirrored by an argparse command line that follows the grammar, class-first modules, logging, unit and integration tests\nBreaking: old spellings refused with a pointer, see the CHANGELOG migration table; registers, UniversalKeys and cgs files of 1.x read unchanged",
+]
+state_id = "state(7e0ff2183db138e65ae22b40e65ff80a7a7e45801bf644ffb5453c317d27f0b8)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:31c8fa2746c9add79b8224dbf7cd5f1c33077027384359813e78afd500e99c53"
+entry_hash = "sha256:0811a5965eb798890bf4f4c5b5e587b1ca621aa975eed47c3fc44b211f515872"
+environment = "env(4859f93d99f590d7b13f2edea4b6bbef174517ce5d262c2031bab671275b73be)"
+
+[entry.toolchain]
+cgitsync = "9.0.2"
+dvc = "none"
+git = "git version 2.53.0"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

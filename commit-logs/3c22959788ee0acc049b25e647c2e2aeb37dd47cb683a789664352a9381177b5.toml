@@ -17,3 +17,23 @@ branch = "HT-BETA"
 sha = "e064857212af9b61e9089fa2a8b27f269110bda4"
 message = "cgs-1.14.1 write DevPlanTicket RolesClarification: the Owner, repository roles and machine levels ORX DEVX USRX, roles table in contracts, roles show for adminSys, in three lanes after DevSpecConformity\nShort ticket roles-clarification closed into it, dependency tickets for adminSys and sshKeyGen"
 authored_at = "2026-12-13T13:55:42+01:00"
+
+[[published]]
+entry = 49
+repository = ".dev"
+sha = "24eabd11c9fde15b9dc8c2e41b820fac97bdc314"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/cgs_HT-BETA"
+at = "2026-12-13T12:56:12+00:00"
+remote_commit = "24eabd11c9fde15b9dc8c2e41b820fac97bdc314"
+observed_at = "2026-12-13T12:56:12+00:00"
+
+[[published]]
+entry = 49
+repository = "cgs"
+sha = "e064857212af9b61e9089fa2a8b27f269110bda4"
+remote = "github:flipoyo/atCGS"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-13T12:56:12+00:00"
+remote_commit = "e064857212af9b61e9089fa2a8b27f269110bda4"
+observed_at = "2026-12-13T12:56:12+00:00"

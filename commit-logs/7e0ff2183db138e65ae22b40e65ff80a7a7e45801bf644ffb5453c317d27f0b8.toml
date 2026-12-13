@@ -1,0 +1,39 @@
+[[commit]]
+entry = 50
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "cgs_HT-BETA"
+sha = "5315394ba4064387eccee7a72cdf38910a40c58b"
+message = "cgs-2.0.0 DevSpecConformity: Gate Python API mirrored by an argparse command line that follows the grammar, class-first modules, logging, unit and integration tests\nBreaking: old spellings refused with a pointer, see the CHANGELOG migration table; registers, UniversalKeys and cgs files of 1.x read unchanged"
+authored_at = "2026-12-13T14:51:45+01:00"
+
+[[commit]]
+entry = 50
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "cgs_HT-BETA"
+sha = "763130e377142d318f54e88779e6170a76485433"
+message = "cgs-2.0.0 DevSpecConformity: Gate Python API mirrored by an argparse command line that follows the grammar, class-first modules, logging, unit and integration tests\nBreaking: old spellings refused with a pointer, see the CHANGELOG migration table; registers, UniversalKeys and cgs files of 1.x read unchanged"
+authored_at = "2026-12-13T14:51:45+01:00"
+
+[[commit]]
+entry = 50
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "cgs_HT-BETA"
+sha = "776fdf3e0a86c3cbd0081392c4380dc770e7fb46"
+message = "cgs-2.0.0 DevSpecConformity: Gate Python API mirrored by an argparse command line that follows the grammar, class-first modules, logging, unit and integration tests\nBreaking: old spellings refused with a pointer, see the CHANGELOG migration table; registers, UniversalKeys and cgs files of 1.x read unchanged"
+authored_at = "2026-12-13T14:51:45+01:00"
+
+[[commit]]
+entry = 50
+repository = "cgs"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "201752c787c22aa044284fe148bf5d537b4b8f5b"
+message = "cgs-2.0.0 DevSpecConformity: Gate Python API mirrored by an argparse command line that follows the grammar, class-first modules, logging, unit and integration tests\nBreaking: old spellings refused with a pointer, see the CHANGELOG migration table; registers, UniversalKeys and cgs files of 1.x read unchanged"
+authored_at = "2026-12-13T14:51:45+01:00"
