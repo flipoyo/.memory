@@ -1,0 +1,9 @@
+[[commit]]
+entry = 22
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "438b7ec51545d6a90350ced59f836d17aeb7849a"
+message = "sshKeyGen-1.0.0 HostLevelKeys plan: one ssh key per server and level ORX DEVX USRX, its own alias, one key one name in the UniversalKey\nImplemented before GitIdentities, whose tutorial becomes TUTOS/06; short ticket host-level-keys closed"
+authored_at = "2026-12-13T14:16:59+01:00"
