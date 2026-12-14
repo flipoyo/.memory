@@ -1,0 +1,9 @@
+[[commit]]
+entry = 52
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "cgs_HT-BETA"
+sha = "378b65005388470cd02e788bef77ca3134ab0dd1"
+message = "cgs-2.0.0 update DevPlanTicket RolesClarification: lane L3 also rewrites the infrastructure note in the plan vocabulary, section 9.1\nShort ticket road-to-htbs-vocabulary closed into it"
+authored_at = "2026-12-14T11:22:07+01:00"

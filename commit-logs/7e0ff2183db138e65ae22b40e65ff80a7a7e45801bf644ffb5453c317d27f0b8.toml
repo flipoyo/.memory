@@ -37,3 +37,43 @@ branch = "HT-BETA"
 sha = "201752c787c22aa044284fe148bf5d537b4b8f5b"
 message = "cgs-2.0.0 DevSpecConformity: Gate Python API mirrored by an argparse command line that follows the grammar, class-first modules, logging, unit and integration tests\nBreaking: old spellings refused with a pointer, see the CHANGELOG migration table; registers, UniversalKeys and cgs files of 1.x read unchanged"
 authored_at = "2026-12-13T14:51:45+01:00"
+
+[[published]]
+entry = 51
+repository = ".localSpec"
+sha = "5315394ba4064387eccee7a72cdf38910a40c58b"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/cgs_HT-BETA"
+at = "2026-12-13T13:52:32+00:00"
+remote_commit = "5315394ba4064387eccee7a72cdf38910a40c58b"
+observed_at = "2026-12-13T13:52:32+00:00"
+
+[[published]]
+entry = 51
+repository = ".dev"
+sha = "763130e377142d318f54e88779e6170a76485433"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/cgs_HT-BETA"
+at = "2026-12-13T13:52:32+00:00"
+remote_commit = "763130e377142d318f54e88779e6170a76485433"
+observed_at = "2026-12-13T13:52:32+00:00"
+
+[[published]]
+entry = 51
+repository = ".claude"
+sha = "776fdf3e0a86c3cbd0081392c4380dc770e7fb46"
+remote = "github:flipoyo/.claude"
+ref = "refs/heads/cgs_HT-BETA"
+at = "2026-12-13T13:52:32+00:00"
+remote_commit = "776fdf3e0a86c3cbd0081392c4380dc770e7fb46"
+observed_at = "2026-12-13T13:52:32+00:00"
+
+[[published]]
+entry = 51
+repository = "cgs"
+sha = "201752c787c22aa044284fe148bf5d537b4b8f5b"
+remote = "github:flipoyo/atCGS"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-13T13:52:32+00:00"
+remote_commit = "201752c787c22aa044284fe148bf5d537b4b8f5b"
+observed_at = "2026-12-13T13:52:32+00:00"
