@@ -1,0 +1,22 @@
+[entry]
+seq = 39
+prev = "sha256:ee43560df534ea0f38a595f2b33631501113e3aa65aed9d3314dd5d91a4b8413"
+recorded_at = "2026-12-14T23:01:20Z"
+command = "commit"
+argv = [
+    "commit",
+    "adminSys-0.5.0 secrets-first-unlock closed: adminSys-secrets holds HTB1 and MOLO1 encrypted, unlocked at secrets/, and both hosts reached by key\nHostTakeover is ready; open point 12 notes that HTB1 and MOLO1 variables carry the address only, not the login or port",
+]
+state_id = "state(cf6e795eddc79635810c411a9377eb84a65f863677fe1444def3668a8d7197bf)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:7b1922e1a1f1b0ad953872549d6e1823d037fd6038aba3d1338cb0e94dd03b95"
+entry_hash = "sha256:bcd3768bb5b3947c733826ed1257015fd88255063727e6565d6432afdae9b867"
+environment = "env(2c964a4bcf187761c81424a6a9c5eab7980ab977821b15157f4c30afebc2290a)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

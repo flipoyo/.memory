@@ -1,0 +1,9 @@
+[[commit]]
+entry = 39
+repository = "adminSys"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "6ab87a11c169165a9fae78aa4c90ebec2f7fee66"
+message = "adminSys-0.5.0 secrets-first-unlock closed: adminSys-secrets holds HTB1 and MOLO1 encrypted, unlocked at secrets/, and both hosts reached by key\nHostTakeover is ready; open point 12 notes that HTB1 and MOLO1 variables carry the address only, not the login or port"
+authored_at = "2026-12-15T00:01:16+01:00"
