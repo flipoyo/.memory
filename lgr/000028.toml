@@ -1,0 +1,23 @@
+[entry]
+seq = 28
+prev = "sha256:03f7ed85a9fb5b6707995207b35aea549d109ad09ed5bc19024fcce7ee5c0415"
+recorded_at = "2026-12-14T14:53:02Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "sshKeyGen-1.1.0 GitCryptKeys: genkey crypt-init, crypt-add, crypt-unlock and crypt-lock keep each git-crypt key in a sealed crypt store, never in a file\ncreate --server takes address, port and login from the inventory with --hosts-file or --address and --port\ncrypt-lock exits 1 when it skips a tree; new rule S10, interfaces frozen, TUTOS 05, atCGS dependency ticket",
+]
+state_id = "state(f67cd6d9699b59ca06c2a9b50ee319de386fef7725f53fbd5822af9f2109b741)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:5a2683b47230d489947e4fd07bc3c76574c2dddbfedb4489831fce0a0f6abe32"
+entry_hash = "sha256:183c2de7e35f594452bba14378e8ff7b6f1b81a31c5a1f61e4628ca2c213bdbb"
+environment = "env(f551a40b9e7ca99626d1bdacf6e3297ddd77338ee4613917ba8886920c231283)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.55.0"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

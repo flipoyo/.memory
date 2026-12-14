@@ -1,0 +1,39 @@
+[[commit]]
+entry = 28
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "062b6bb5ff12f07e168c6b9519acdadc1920ea72"
+message = "sshKeyGen-1.1.0 GitCryptKeys: genkey crypt-init, crypt-add, crypt-unlock and crypt-lock keep each git-crypt key in a sealed crypt store, never in a file\ncreate --server takes address, port and login from the inventory with --hosts-file or --address and --port\ncrypt-lock exits 1 when it skips a tree; new rule S10, interfaces frozen, TUTOS 05, atCGS dependency ticket"
+authored_at = "2026-12-14T15:53:01+01:00"
+
+[[commit]]
+entry = 28
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "c4aef0ac1b39fc3a23698d8219c1ab27075f4fe8"
+message = "sshKeyGen-1.1.0 GitCryptKeys: genkey crypt-init, crypt-add, crypt-unlock and crypt-lock keep each git-crypt key in a sealed crypt store, never in a file\ncreate --server takes address, port and login from the inventory with --hosts-file or --address and --port\ncrypt-lock exits 1 when it skips a tree; new rule S10, interfaces frozen, TUTOS 05, atCGS dependency ticket"
+authored_at = "2026-12-14T15:53:01+01:00"
+
+[[commit]]
+entry = 28
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "91ac4dcfb76a6863dce9911683d2ae05ef0d4cc1"
+message = "sshKeyGen-1.1.0 GitCryptKeys: genkey crypt-init, crypt-add, crypt-unlock and crypt-lock keep each git-crypt key in a sealed crypt store, never in a file\ncreate --server takes address, port and login from the inventory with --hosts-file or --address and --port\ncrypt-lock exits 1 when it skips a tree; new rule S10, interfaces frozen, TUTOS 05, atCGS dependency ticket"
+authored_at = "2026-12-14T15:53:01+01:00"
+
+[[commit]]
+entry = 28
+repository = "sshKeyGen"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "6d834bbd7bfdb3f851b9cc8abb377935227dd35c"
+message = "sshKeyGen-1.1.0 GitCryptKeys: genkey crypt-init, crypt-add, crypt-unlock and crypt-lock keep each git-crypt key in a sealed crypt store, never in a file\ncreate --server takes address, port and login from the inventory with --hosts-file or --address and --port\ncrypt-lock exits 1 when it skips a tree; new rule S10, interfaces frozen, TUTOS 05, atCGS dependency ticket"
+authored_at = "2026-12-14T15:53:01+01:00"

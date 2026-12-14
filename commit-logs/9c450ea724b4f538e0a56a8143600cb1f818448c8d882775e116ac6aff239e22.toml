@@ -27,3 +27,13 @@ ref = "refs/heads/sshKeyGen_HT-BETA"
 at = "2026-12-14T14:23:21+00:00"
 remote_commit = "9e66bf7bdf3cbb841b3872566188aa2916202a98"
 observed_at = "2026-12-14T14:23:21+00:00"
+
+[[published]]
+entry = 27
+repository = ".localSpec"
+sha = "a500bc5db61a750f545e1a6063b9819984ca6ad3"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-14T14:30:52+00:00"
+remote_commit = "df6f5373e6906e7bb564b7ac23d55447fb3ef2d6"
+observed_at = "2026-12-14T14:30:52+00:00"

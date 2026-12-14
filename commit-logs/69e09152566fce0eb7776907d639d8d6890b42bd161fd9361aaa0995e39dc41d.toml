@@ -37,3 +37,43 @@ branch = "HT-BETA"
 sha = "0d1f6a3f23d6a929dcd2f6d6a3ff0513c807df1a"
 message = "sshKeyGen-1.0.0 update agent: commit messages hold no quote character, the integrity guard runs as hook, in CI and in the orchestrator checks, and pixi run agentic lists the owner commands\ntransfer ticket, write DevPlanTicket and plan now have orders; dependency tickets move to the dependencies folder"
 authored_at = "2026-12-14T15:28:55+01:00"
+
+[[published]]
+entry = 27
+repository = ".localSpec"
+sha = "df6f5373e6906e7bb564b7ac23d55447fb3ef2d6"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-14T14:30:52+00:00"
+remote_commit = "df6f5373e6906e7bb564b7ac23d55447fb3ef2d6"
+observed_at = "2026-12-14T14:30:52+00:00"
+
+[[published]]
+entry = 27
+repository = ".dev"
+sha = "32ae84729ccb9900626ca537496a872f7cf0a375"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-14T14:30:52+00:00"
+remote_commit = "32ae84729ccb9900626ca537496a872f7cf0a375"
+observed_at = "2026-12-14T14:30:52+00:00"
+
+[[published]]
+entry = 27
+repository = ".claude"
+sha = "59952d17a574a1b8c53e0b11706df26899332304"
+remote = "github:flipoyo/.claude"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-14T14:30:52+00:00"
+remote_commit = "59952d17a574a1b8c53e0b11706df26899332304"
+observed_at = "2026-12-14T14:30:52+00:00"
+
+[[published]]
+entry = 27
+repository = "sshKeyGen"
+sha = "0d1f6a3f23d6a929dcd2f6d6a3ff0513c807df1a"
+remote = "github:flipoyo/sshKeyGen"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-14T14:30:52+00:00"
+remote_commit = "0d1f6a3f23d6a929dcd2f6d6a3ff0513c807df1a"
+observed_at = "2026-12-14T14:30:52+00:00"
