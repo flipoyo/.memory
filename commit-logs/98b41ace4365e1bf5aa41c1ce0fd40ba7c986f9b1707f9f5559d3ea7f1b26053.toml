@@ -27,3 +27,33 @@ branch = "HT-BETA"
 sha = "30707151e867abfb8fc57b742e0f52dd9633e0ef"
 message = "adminSys-0.4.0 Machine levels ORX DEVX USRX given per twin, with per-twin groups devx-ACCOUNT and usrx-ACCOUNT, persons declared by hand and locked accounts\nThree data places: /var/twin sensitive, /data/twin development with no USRX access, /home/LOGIN/twin/ACCOUNT for the answer; /dat gone, [gate] level refused\nTested on fakes only: HostTakeover proves it on HTB1 and MOLO1; hosts applied with 0.3.0 keep their old groups and directories"
 authored_at = "2026-12-14T15:18:32+01:00"
+
+[[published]]
+entry = 34
+repository = ".localSpec"
+sha = "847d6eee63e1346c20cd78ce24b9cc9d3e6af521"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-14T14:18:56+00:00"
+remote_commit = "847d6eee63e1346c20cd78ce24b9cc9d3e6af521"
+observed_at = "2026-12-14T14:18:56+00:00"
+
+[[published]]
+entry = 34
+repository = ".dev"
+sha = "19caf4a8eda3f51c760570b985bb88264ba5003e"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-14T14:18:56+00:00"
+remote_commit = "19caf4a8eda3f51c760570b985bb88264ba5003e"
+observed_at = "2026-12-14T14:18:56+00:00"
+
+[[published]]
+entry = 34
+repository = "adminSys"
+sha = "30707151e867abfb8fc57b742e0f52dd9633e0ef"
+remote = "github:flipoyo/adminSys"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-14T14:18:56+00:00"
+remote_commit = "30707151e867abfb8fc57b742e0f52dd9633e0ef"
+observed_at = "2026-12-14T14:18:56+00:00"

@@ -1,0 +1,39 @@
+[[commit]]
+entry = 35
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "5bb41be7d2adb7d185b259be49b2bb29bbe2930c"
+message = "adminSys-0.5.0 Host inventory: asys hosts list and env read secrets/hosts.toml from the git-crypt repository adminSys-secrets mounted at secrets/, with hosts.env mode 0600 for HTB1 and MOLO1 names\nTested on fakes only: the repository is created by the owner with git-crypt init and the template in docs, and the forge URL is derived not confirmed\nThe secrets/** rule and crypt-init go in the next release; secrets/README.md leaves this repository"
+authored_at = "2026-12-14T15:49:14+01:00"
+
+[[commit]]
+entry = 35
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "e0d5487d82a7411945fdbb298e87e131cc2699c4"
+message = "adminSys-0.5.0 Host inventory: asys hosts list and env read secrets/hosts.toml from the git-crypt repository adminSys-secrets mounted at secrets/, with hosts.env mode 0600 for HTB1 and MOLO1 names\nTested on fakes only: the repository is created by the owner with git-crypt init and the template in docs, and the forge URL is derived not confirmed\nThe secrets/** rule and crypt-init go in the next release; secrets/README.md leaves this repository"
+authored_at = "2026-12-14T15:49:14+01:00"
+
+[[commit]]
+entry = 35
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "a68a1e2af9c9e845cfa4ba2bf44da7cfe2007160"
+message = "adminSys-0.5.0 Host inventory: asys hosts list and env read secrets/hosts.toml from the git-crypt repository adminSys-secrets mounted at secrets/, with hosts.env mode 0600 for HTB1 and MOLO1 names\nTested on fakes only: the repository is created by the owner with git-crypt init and the template in docs, and the forge URL is derived not confirmed\nThe secrets/** rule and crypt-init go in the next release; secrets/README.md leaves this repository"
+authored_at = "2026-12-14T15:49:14+01:00"
+
+[[commit]]
+entry = 35
+repository = "adminSys"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "deb55a3976793cf6e369fe15fa678e7aa7192f03"
+message = "adminSys-0.5.0 Host inventory: asys hosts list and env read secrets/hosts.toml from the git-crypt repository adminSys-secrets mounted at secrets/, with hosts.env mode 0600 for HTB1 and MOLO1 names\nTested on fakes only: the repository is created by the owner with git-crypt init and the template in docs, and the forge URL is derived not confirmed\nThe secrets/** rule and crypt-init go in the next release; secrets/README.md leaves this repository"
+authored_at = "2026-12-14T15:49:14+01:00"

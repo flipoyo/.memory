@@ -67,3 +67,13 @@ ref = "refs/heads/adminSys_HT-BETA"
 at = "2026-12-08T13:19:39+00:00"
 remote_commit = "5687f0534101c07a2b5ac84945a45efb369d74e0"
 observed_at = "2026-12-08T13:19:39+00:00"
+
+[[published]]
+entry = 34
+repository = "adminSys"
+sha = "7a1429a9c5cdb4d4ab9d092072557f042a611f1d"
+remote = "github:flipoyo/adminSys"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-14T14:18:56+00:00"
+remote_commit = "30707151e867abfb8fc57b742e0f52dd9633e0ef"
+observed_at = "2026-12-14T14:18:56+00:00"

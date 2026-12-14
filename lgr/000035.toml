@@ -1,0 +1,23 @@
+[entry]
+seq = 35
+prev = "sha256:f268832122c2ce6e8aa79a01df900feb914dcfcbe65bf8148587623f90be2560"
+recorded_at = "2026-12-14T14:49:14Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "adminSys-0.5.0 Host inventory: asys hosts list and env read secrets/hosts.toml from the git-crypt repository adminSys-secrets mounted at secrets/, with hosts.env mode 0600 for HTB1 and MOLO1 names\nTested on fakes only: the repository is created by the owner with git-crypt init and the template in docs, and the forge URL is derived not confirmed\nThe secrets/** rule and crypt-init go in the next release; secrets/README.md leaves this repository",
+]
+state_id = "state(f7fdbfb6aec655f948b539e44f6e8fcffbe47d5bb9a639ace041c9536e95ed26)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:ac1d909d9b4c720119fc9426297d2995d7c9aea092851a091c8f2e08d1c9eb62"
+entry_hash = "sha256:3819915efa8ab09664cc00f7a1ce399478da56c6f947cd5d9176cfddbd5500ed"
+environment = "env(f9d03e35671da550e84f634bf8319745cea6cebc3bf8efcf359109c4cafafae9)"
+
+[entry.toolchain]
+cgitsync = "8.16.2"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

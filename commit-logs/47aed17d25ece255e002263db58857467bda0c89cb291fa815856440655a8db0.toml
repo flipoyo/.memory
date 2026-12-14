@@ -47,3 +47,23 @@ ref = "refs/heads/adminSys_HT-BETA"
 at = "2026-12-13T13:16:03+00:00"
 remote_commit = "c87ba7f3a2cc28ceddd185f0aa06d509df869d43"
 observed_at = "2026-12-13T13:16:03+00:00"
+
+[[published]]
+entry = 34
+repository = ".localSpec"
+sha = "8e5b255c22635dc102534a8891d011f9f5fe543f"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-14T14:18:56+00:00"
+remote_commit = "847d6eee63e1346c20cd78ce24b9cc9d3e6af521"
+observed_at = "2026-12-14T14:18:56+00:00"
+
+[[published]]
+entry = 34
+repository = "adminSys"
+sha = "1a829adb43109535a9c692c4b75235cc8e8e8960"
+remote = "github:flipoyo/adminSys"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-14T14:18:56+00:00"
+remote_commit = "30707151e867abfb8fc57b742e0f52dd9633e0ef"
+observed_at = "2026-12-14T14:18:56+00:00"

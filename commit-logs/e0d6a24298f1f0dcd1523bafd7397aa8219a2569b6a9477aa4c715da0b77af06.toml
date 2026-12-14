@@ -17,3 +17,23 @@ branch = "HT-BETA"
 sha = "b03f614788fe4b4f46e39ce5fd3d067fbb7879b2"
 message = "adminSys-0.3.0 Roadmap TowardsHTBS in three steps: 0 proof of concept of a distributed twin on HTB1, 1 HostAdmin in parallel, 2 HTBS gated by atCGS in 2027\nNew plans HostLevels, HostInventory with a git-crypt secrets repository mounted at secrets, HostTakeover, PocCheck, HostAdminCheck, GateLevels; TowardsHtbsCheck re-ranked 2-2; MachineLevels and FirstGate split and archived, AsPackageFinal dropped\nOne dependency ticket per project and step: cawaqsviz, sshKeyGen git-crypt keys and HTBS proof of concept in step 0; HTBS, atCGS, ComplexGitSync and sshKeyGen GPG mode in step 2; road-to-htbs-vocabulary closed into atCGS RolesClarification"
 authored_at = "2026-12-14T14:22:32+01:00"
+
+[[published]]
+entry = 34
+repository = ".dev"
+sha = "ab97a3bc5b7b4d65b1bfc0c4276f4f82b3c9cdcc"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-14T14:18:56+00:00"
+remote_commit = "19caf4a8eda3f51c760570b985bb88264ba5003e"
+observed_at = "2026-12-14T14:18:56+00:00"
+
+[[published]]
+entry = 34
+repository = "adminSys"
+sha = "b03f614788fe4b4f46e39ce5fd3d067fbb7879b2"
+remote = "github:flipoyo/adminSys"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-14T14:18:56+00:00"
+remote_commit = "30707151e867abfb8fc57b742e0f52dd9633e0ef"
+observed_at = "2026-12-14T14:18:56+00:00"
