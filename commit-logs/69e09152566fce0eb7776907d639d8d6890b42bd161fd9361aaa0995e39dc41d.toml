@@ -1,0 +1,39 @@
+[[commit]]
+entry = 26
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "df6f5373e6906e7bb564b7ac23d55447fb3ef2d6"
+message = "sshKeyGen-1.0.0 update agent: commit messages hold no quote character, the integrity guard runs as hook, in CI and in the orchestrator checks, and pixi run agentic lists the owner commands\ntransfer ticket, write DevPlanTicket and plan now have orders; dependency tickets move to the dependencies folder"
+authored_at = "2026-12-14T15:28:55+01:00"
+
+[[commit]]
+entry = 26
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "32ae84729ccb9900626ca537496a872f7cf0a375"
+message = "sshKeyGen-1.0.0 update agent: commit messages hold no quote character, the integrity guard runs as hook, in CI and in the orchestrator checks, and pixi run agentic lists the owner commands\ntransfer ticket, write DevPlanTicket and plan now have orders; dependency tickets move to the dependencies folder"
+authored_at = "2026-12-14T15:28:55+01:00"
+
+[[commit]]
+entry = 26
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "59952d17a574a1b8c53e0b11706df26899332304"
+message = "sshKeyGen-1.0.0 update agent: commit messages hold no quote character, the integrity guard runs as hook, in CI and in the orchestrator checks, and pixi run agentic lists the owner commands\ntransfer ticket, write DevPlanTicket and plan now have orders; dependency tickets move to the dependencies folder"
+authored_at = "2026-12-14T15:28:55+01:00"
+
+[[commit]]
+entry = 26
+repository = "sshKeyGen"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "0d1f6a3f23d6a929dcd2f6d6a3ff0513c807df1a"
+message = "sshKeyGen-1.0.0 update agent: commit messages hold no quote character, the integrity guard runs as hook, in CI and in the orchestrator checks, and pixi run agentic lists the owner commands\ntransfer ticket, write DevPlanTicket and plan now have orders; dependency tickets move to the dependencies folder"
+authored_at = "2026-12-14T15:28:55+01:00"

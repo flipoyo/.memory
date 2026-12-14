@@ -17,3 +17,13 @@ branch = "sshKeyGen_HT-BETA"
 sha = "6a58bf55e54cf6d7d85673393d59d9da4817eeb7"
 message = "sshKeyGen-1.0.0 tickets are anonymous: no address, account or name in a ticket, the values are asked of the owner at execution"
 authored_at = "2026-12-02T00:39:43+01:00"
+
+[[published]]
+entry = 25
+repository = ".dev"
+sha = "6a58bf55e54cf6d7d85673393d59d9da4817eeb7"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-14T14:23:21+00:00"
+remote_commit = "9e66bf7bdf3cbb841b3872566188aa2916202a98"
+observed_at = "2026-12-14T14:23:21+00:00"

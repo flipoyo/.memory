@@ -7,3 +7,13 @@ branch = "sshKeyGen_HT-BETA"
 sha = "9e66bf7bdf3cbb841b3872566188aa2916202a98"
 message = "sshKeyGen-1.0.0 GitCryptKeys plan: genkey keeps the git-crypt keys in a sealed file beside the UniversalKey, unlocks and locks repositories, and reads a host address from adminSys inventory\nRanked first; HostLevelKeys and GitIdentities follow, their tutorials renumbered 06 and 07; short ticket git-crypt-keys closed"
 authored_at = "2026-12-14T15:22:56+01:00"
+
+[[published]]
+entry = 25
+repository = ".dev"
+sha = "9e66bf7bdf3cbb841b3872566188aa2916202a98"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-14T14:23:21+00:00"
+remote_commit = "9e66bf7bdf3cbb841b3872566188aa2916202a98"
+observed_at = "2026-12-14T14:23:21+00:00"
