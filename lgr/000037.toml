@@ -1,0 +1,23 @@
+[entry]
+seq = 37
+prev = "sha256:f649a9a5c2ab692ea24b128c822d606d4efbb51569a977363e6aacf33d817a33"
+recorded_at = "2026-12-14T14:52:18Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "adminSys-0.5.0 Roadmap TowardsHTBS: short ticket secrets-first-unlock placed in step 1 between HostInventory and HostTakeover\nThe owner created adminSys-secrets; the addresses and host files of HTB1 and MOLO1 are still to be written before the first unlock",
+]
+state_id = "state(67bb0b295efcde59079604cdd6a2682fdce425b9eee94c4ad2e070a999757210)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:3b683fcf23e607d4eabe3f9d25f83ecfb997d53d35060046e5ee26acba7b588d"
+entry_hash = "sha256:6f4429cd6a01fec82f78be5584f9a625ff092a03b761a565a1606ffec4e34d24"
+environment = "env(f9d03e35671da550e84f634bf8319745cea6cebc3bf8efcf359109c4cafafae9)"
+
+[entry.toolchain]
+cgitsync = "8.16.2"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

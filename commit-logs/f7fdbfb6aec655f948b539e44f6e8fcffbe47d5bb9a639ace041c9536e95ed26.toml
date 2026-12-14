@@ -37,3 +37,43 @@ branch = "HT-BETA"
 sha = "deb55a3976793cf6e369fe15fa678e7aa7192f03"
 message = "adminSys-0.5.0 Host inventory: asys hosts list and env read secrets/hosts.toml from the git-crypt repository adminSys-secrets mounted at secrets/, with hosts.env mode 0600 for HTB1 and MOLO1 names\nTested on fakes only: the repository is created by the owner with git-crypt init and the template in docs, and the forge URL is derived not confirmed\nThe secrets/** rule and crypt-init go in the next release; secrets/README.md leaves this repository"
 authored_at = "2026-12-14T15:49:14+01:00"
+
+[[published]]
+entry = 36
+repository = ".localSpec"
+sha = "5bb41be7d2adb7d185b259be49b2bb29bbe2930c"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-14T14:49:46+00:00"
+remote_commit = "5bb41be7d2adb7d185b259be49b2bb29bbe2930c"
+observed_at = "2026-12-14T14:49:46+00:00"
+
+[[published]]
+entry = 36
+repository = ".dev"
+sha = "e0d5487d82a7411945fdbb298e87e131cc2699c4"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-14T14:49:46+00:00"
+remote_commit = "e0d5487d82a7411945fdbb298e87e131cc2699c4"
+observed_at = "2026-12-14T14:49:46+00:00"
+
+[[published]]
+entry = 36
+repository = ".claude"
+sha = "a68a1e2af9c9e845cfa4ba2bf44da7cfe2007160"
+remote = "github:flipoyo/.claude"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-14T14:49:46+00:00"
+remote_commit = "a68a1e2af9c9e845cfa4ba2bf44da7cfe2007160"
+observed_at = "2026-12-14T14:49:46+00:00"
+
+[[published]]
+entry = 36
+repository = "adminSys"
+sha = "deb55a3976793cf6e369fe15fa678e7aa7192f03"
+remote = "github:flipoyo/adminSys"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-14T14:49:46+00:00"
+remote_commit = "deb55a3976793cf6e369fe15fa678e7aa7192f03"
+observed_at = "2026-12-14T14:49:46+00:00"
