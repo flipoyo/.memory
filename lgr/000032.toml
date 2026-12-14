@@ -1,0 +1,21 @@
+[entry]
+seq = 32
+prev = "sha256:79dab2f136804e2e7a301f8f7670ae633ddaeac3c68926cf6082a137aa7e3c86"
+recorded_at = "2026-12-14T13:48:45Z"
+command = "pull"
+argv = [
+    "pull",
+]
+state_id = "state(775df0bdb1f8cb41eff5c739abf31b45961464ac66310f443b1f21f54a61231f)"
+state_dir = "state"
+outcome = "ok"
+commit_log = ""
+entry_hash = "sha256:4b28c03a7a9f44e353b909e5e4f4f2e1a8cf292f68fdb18a3c86e1f67f929a8c"
+environment = "env(d034c1ad376ec5c4f76f3a34dbcfadfd9894c2cc6794a450f092adf7e19744af)"
+
+[entry.toolchain]
+cgitsync = "8.16.2"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

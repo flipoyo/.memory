@@ -1,0 +1,23 @@
+[entry]
+seq = 33
+prev = "sha256:4b28c03a7a9f44e353b909e5e4f4f2e1a8cf292f68fdb18a3c86e1f67f929a8c"
+recorded_at = "2026-12-14T14:18:32Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "adminSys-0.4.0 Machine levels ORX DEVX USRX given per twin, with per-twin groups devx-ACCOUNT and usrx-ACCOUNT, persons declared by hand and locked accounts\nThree data places: /var/twin sensitive, /data/twin development with no USRX access, /home/LOGIN/twin/ACCOUNT for the answer; /dat gone, [gate] level refused\nTested on fakes only: HostTakeover proves it on HTB1 and MOLO1; hosts applied with 0.3.0 keep their old groups and directories",
+]
+state_id = "state(98b41ace4365e1bf5aa41c1ce0fd40ba7c986f9b1707f9f5559d3ea7f1b26053)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:9bb59e893cecbe255d96d8c5277dc9b943685bfdaba83f8264d8ae50af7bf179"
+entry_hash = "sha256:7eb39cd53f391c03c1ffc8badd64708d15513b18498072a601a33cd2d54cb27b"
+environment = "env(8c09ce97f0521bf435269baa2ae741832f7fa86ebb5560f29e3abbcaf82d35f1)"
+
+[entry.toolchain]
+cgitsync = "8.16.2"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
