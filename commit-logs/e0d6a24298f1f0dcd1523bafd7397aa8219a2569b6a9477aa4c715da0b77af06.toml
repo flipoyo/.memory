@@ -1,0 +1,19 @@
+[[commit]]
+entry = 30
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "ab97a3bc5b7b4d65b1bfc0c4276f4f82b3c9cdcc"
+message = "adminSys-0.3.0 Roadmap TowardsHTBS in three steps: 0 proof of concept of a distributed twin on HTB1, 1 HostAdmin in parallel, 2 HTBS gated by atCGS in 2027\nNew plans HostLevels, HostInventory with a git-crypt secrets repository mounted at secrets, HostTakeover, PocCheck, HostAdminCheck, GateLevels; TowardsHtbsCheck re-ranked 2-2; MachineLevels and FirstGate split and archived, AsPackageFinal dropped\nOne dependency ticket per project and step: cawaqsviz, sshKeyGen git-crypt keys and HTBS proof of concept in step 0; HTBS, atCGS, ComplexGitSync and sshKeyGen GPG mode in step 2; road-to-htbs-vocabulary closed into atCGS RolesClarification"
+authored_at = "2026-12-14T14:22:32+01:00"
+
+[[commit]]
+entry = 30
+repository = "adminSys"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "b03f614788fe4b4f46e39ce5fd3d067fbb7879b2"
+message = "adminSys-0.3.0 Roadmap TowardsHTBS in three steps: 0 proof of concept of a distributed twin on HTB1, 1 HostAdmin in parallel, 2 HTBS gated by atCGS in 2027\nNew plans HostLevels, HostInventory with a git-crypt secrets repository mounted at secrets, HostTakeover, PocCheck, HostAdminCheck, GateLevels; TowardsHtbsCheck re-ranked 2-2; MachineLevels and FirstGate split and archived, AsPackageFinal dropped\nOne dependency ticket per project and step: cawaqsviz, sshKeyGen git-crypt keys and HTBS proof of concept in step 0; HTBS, atCGS, ComplexGitSync and sshKeyGen GPG mode in step 2; road-to-htbs-vocabulary closed into atCGS RolesClarification"
+authored_at = "2026-12-14T14:22:32+01:00"

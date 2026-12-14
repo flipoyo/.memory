@@ -1,0 +1,23 @@
+[entry]
+seq = 30
+prev = "sha256:9d1f803784838c50fe6236788e53c5b1c463b9184d026d34f5dae71aded1924c"
+recorded_at = "2026-12-14T13:22:32Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "adminSys-0.3.0 Roadmap TowardsHTBS in three steps: 0 proof of concept of a distributed twin on HTB1, 1 HostAdmin in parallel, 2 HTBS gated by atCGS in 2027\nNew plans HostLevels, HostInventory with a git-crypt secrets repository mounted at secrets, HostTakeover, PocCheck, HostAdminCheck, GateLevels; TowardsHtbsCheck re-ranked 2-2; MachineLevels and FirstGate split and archived, AsPackageFinal dropped\nOne dependency ticket per project and step: cawaqsviz, sshKeyGen git-crypt keys and HTBS proof of concept in step 0; HTBS, atCGS, ComplexGitSync and sshKeyGen GPG mode in step 2; road-to-htbs-vocabulary closed into atCGS RolesClarification",
+]
+state_id = "state(e0d6a24298f1f0dcd1523bafd7397aa8219a2569b6a9477aa4c715da0b77af06)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:ec8fdec40709d8f7ca580296b04e56625ae27c759d68e7cddeb1acca50f84170"
+entry_hash = "sha256:250024550f2772a553ffb839f6bf17d3553242b163e0daec7ebf1991375bffc1"
+environment = "env(126695b3fd4c1c958dcf6bdbabf6713d11b89671cc9a3d8c01f4e359fca0b699)"
+
+[entry.toolchain]
+cgitsync = "8.16.2"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
