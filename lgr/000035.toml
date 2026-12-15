@@ -1,0 +1,23 @@
+[entry]
+seq = 35
+prev = "sha256:96f159804bd505f80e9b4a67bb0d7afd2157384bfda31e8f77416910e1b34ad8"
+recorded_at = "2026-12-15T11:04:16Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "sshKeyGen-1.2.0 UkeyErgonomics: genkey where, use and list --public, the new-store guard and the switch offer; five short tutorial cards and docs/concepts.md replace the old tutorials\nNo command is removed and no sealed file, derivation string or key name changes; README is a short front page",
+]
+state_id = "state(0812b510c13bbae99b876e97ac335326c1ec1312ab6504d97beb38e1fcf78a09)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:c3533a6009960ca50feddbe55fe21bc7462c5ba57169d612d2e3586135dcf645"
+entry_hash = "sha256:8f7a7dea828b530db7f5234f2a9d15d61679955f3ef7400589ed905306c21d93"
+environment = "env(300e6213b7371d185786dda703242a11bab729dca942c1390e2bc1e86717040c)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.55.0"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

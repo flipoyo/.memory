@@ -1,0 +1,29 @@
+[[commit]]
+entry = 35
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "f1daa2cda8e13a8c31d1ad45687c7a8d98cd1711"
+message = "sshKeyGen-1.2.0 UkeyErgonomics: genkey where, use and list --public, the new-store guard and the switch offer; five short tutorial cards and docs/concepts.md replace the old tutorials\nNo command is removed and no sealed file, derivation string or key name changes; README is a short front page"
+authored_at = "2026-12-15T12:04:15+01:00"
+
+[[commit]]
+entry = 35
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "ac39ead5b65fc80e2405bbadbcd69fa47777c9f3"
+message = "sshKeyGen-1.2.0 UkeyErgonomics: genkey where, use and list --public, the new-store guard and the switch offer; five short tutorial cards and docs/concepts.md replace the old tutorials\nNo command is removed and no sealed file, derivation string or key name changes; README is a short front page"
+authored_at = "2026-12-15T12:04:15+01:00"
+
+[[commit]]
+entry = 35
+repository = "sshKeyGen"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "89611aa15a2e17af298eac17a6c62ba16070302f"
+message = "sshKeyGen-1.2.0 UkeyErgonomics: genkey where, use and list --public, the new-store guard and the switch offer; five short tutorial cards and docs/concepts.md replace the old tutorials\nNo command is removed and no sealed file, derivation string or key name changes; README is a short front page"
+authored_at = "2026-12-15T12:04:15+01:00"
