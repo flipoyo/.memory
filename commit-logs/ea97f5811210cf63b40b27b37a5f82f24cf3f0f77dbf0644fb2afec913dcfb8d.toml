@@ -1,0 +1,9 @@
+[[commit]]
+entry = 31
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "5ea3dd368a9948e9add98dcbcb326e8b1ac37cbd"
+message = "sshKeyGen-1.1.0 UkeyErgonomics, formerly LifecycleTutorials: the field report of the owner session, genkey use points a Host block to a key with a backup and a test\ncreate, export and make-universal offer the switch; export checks before asking secrets; list public; a new-store guard; D8 to D12; the session replayed at G2"
+authored_at = "2026-12-15T11:00:23+01:00"
