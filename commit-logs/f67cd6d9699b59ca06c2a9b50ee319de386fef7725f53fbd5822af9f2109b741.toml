@@ -37,3 +37,43 @@ branch = "HT-BETA"
 sha = "6d834bbd7bfdb3f851b9cc8abb377935227dd35c"
 message = "sshKeyGen-1.1.0 GitCryptKeys: genkey crypt-init, crypt-add, crypt-unlock and crypt-lock keep each git-crypt key in a sealed crypt store, never in a file\ncreate --server takes address, port and login from the inventory with --hosts-file or --address and --port\ncrypt-lock exits 1 when it skips a tree; new rule S10, interfaces frozen, TUTOS 05, atCGS dependency ticket"
 authored_at = "2026-12-14T15:53:01+01:00"
+
+[[published]]
+entry = 29
+repository = ".localSpec"
+sha = "062b6bb5ff12f07e168c6b9519acdadc1920ea72"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-14T14:53:26+00:00"
+remote_commit = "062b6bb5ff12f07e168c6b9519acdadc1920ea72"
+observed_at = "2026-12-14T14:53:26+00:00"
+
+[[published]]
+entry = 29
+repository = ".dev"
+sha = "c4aef0ac1b39fc3a23698d8219c1ab27075f4fe8"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-14T14:53:26+00:00"
+remote_commit = "c4aef0ac1b39fc3a23698d8219c1ab27075f4fe8"
+observed_at = "2026-12-14T14:53:26+00:00"
+
+[[published]]
+entry = 29
+repository = ".claude"
+sha = "91ac4dcfb76a6863dce9911683d2ae05ef0d4cc1"
+remote = "github:flipoyo/.claude"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-14T14:53:26+00:00"
+remote_commit = "91ac4dcfb76a6863dce9911683d2ae05ef0d4cc1"
+observed_at = "2026-12-14T14:53:26+00:00"
+
+[[published]]
+entry = 29
+repository = "sshKeyGen"
+sha = "6d834bbd7bfdb3f851b9cc8abb377935227dd35c"
+remote = "github:flipoyo/sshKeyGen"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-14T14:53:26+00:00"
+remote_commit = "6d834bbd7bfdb3f851b9cc8abb377935227dd35c"
+observed_at = "2026-12-14T14:53:26+00:00"

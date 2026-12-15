@@ -1,19 +1,18 @@
 [entry]
 seq = 30
-prev = "sha256:93977a3f6e0c81d133363aff62a7e3814648b776990039ee59e1245add69cfaf"
-recorded_at = "2026-12-15T09:34:45Z"
-command = "commit"
+prev = "sha256:9e39c3f24a6558c06e46982841c93a1abdaa984f6c540663aa1bc88d150c102d"
+recorded_at = "2026-12-14T16:54:48Z"
+command = "clone"
 argv = [
-    "commit",
-    "--private",
-    "sshKeyGen-1.1.0 LifecycleTutorials plan: five short tutorial cards by lifecycle with a map for dummies, genkey where and a richer list, fast appropriation targets\nRanked 1-2; HostLevelKeys and GitIdentities become 1-3 and 1-4, their tutorials written as cards; WalletConnector in stand-by; short ticket tutos-pedagogy closed",
+    "bootstrap",
+    ".config/keygen-dev-beta.cgs",
 ]
-state_id = "state(bff047d844da0e37a63311f21989edeebfa0bdb5765fb06ff694244527168098)"
+state_id = "state(1190f04e9c3292e00b5f1cedaa4ed0a4bf28de2299aa4ef96a6d723f0b0a43bb)"
 state_dir = "state"
 outcome = "ok"
-commit_log = "sha256:6528c2792e352de15b1f4721d99f27280b359921bcfa64fc32cd9218a34c4113"
-entry_hash = "sha256:c5922671c9bb6ec87bf8f92fe349d7626be2da0142fb4e65650ddd5e0f32e17f"
-environment = "env(fe557236a2435d61d9fa46d4eb3a24c851ccfc68a77af07f7e1b5f639ae5b080)"
+commit_log = ""
+entry_hash = "sha256:76da11ddb6deb9abcfbeff786e012903109a4adf3249555539705baeb33297c9"
+environment = "env(06533e421bc6eb36f8c4b030841facec9a3c78e1ff99468f6a7d15202792ff64)"
 
 [entry.toolchain]
 cgitsync = "9.6.0"

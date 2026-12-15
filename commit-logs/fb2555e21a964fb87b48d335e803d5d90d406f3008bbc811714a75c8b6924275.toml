@@ -1,0 +1,19 @@
+[[commit]]
+entry = 30
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "e596f2e1c9660d51288e06c93df6f1cb1ebb937c"
+message = "sshKeyGen-1.1.0 GitCryptKeys: genkey crypt-init, crypt-add, crypt-unlock and crypt-lock keep each git-crypt key in a sealed crypt store, never in a file\ncreate --server takes address, port and login from the inventory with --hosts-file or --address and --port\ncrypt-lock exits 1 when it skips a tree; new rule S10, TUTOS 05, OWNER/adminSys in the examples, ticket archived after the owner check"
+authored_at = "2026-12-15T00:22:17+01:00"
+
+[[commit]]
+entry = 30
+repository = "sshKeyGen"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "055e24c9c45512e15dfb306509c0fed1e772eaa2"
+message = "sshKeyGen-1.1.0 GitCryptKeys: genkey crypt-init, crypt-add, crypt-unlock and crypt-lock keep each git-crypt key in a sealed crypt store, never in a file\ncreate --server takes address, port and login from the inventory with --hosts-file or --address and --port\ncrypt-lock exits 1 when it skips a tree; new rule S10, TUTOS 05, OWNER/adminSys in the examples, ticket archived after the owner check"
+authored_at = "2026-12-15T00:22:17+01:00"
