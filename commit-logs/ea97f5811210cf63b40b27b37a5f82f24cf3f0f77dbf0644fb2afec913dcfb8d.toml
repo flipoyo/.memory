@@ -7,3 +7,13 @@ branch = "sshKeyGen_HT-BETA"
 sha = "5ea3dd368a9948e9add98dcbcb326e8b1ac37cbd"
 message = "sshKeyGen-1.1.0 UkeyErgonomics, formerly LifecycleTutorials: the field report of the owner session, genkey use points a Host block to a key with a backup and a test\ncreate, export and make-universal offer the switch; export checks before asking secrets; list public; a new-store guard; D8 to D12; the session replayed at G2"
 authored_at = "2026-12-15T11:00:23+01:00"
+
+[[published]]
+entry = 36
+repository = ".dev"
+sha = "5ea3dd368a9948e9add98dcbcb326e8b1ac37cbd"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-15T11:04:35+00:00"
+remote_commit = "ac39ead5b65fc80e2405bbadbcd69fa47777c9f3"
+observed_at = "2026-12-15T11:04:35+00:00"

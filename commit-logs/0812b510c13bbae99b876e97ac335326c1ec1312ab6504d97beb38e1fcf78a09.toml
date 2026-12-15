@@ -27,3 +27,33 @@ branch = "HT-BETA"
 sha = "89611aa15a2e17af298eac17a6c62ba16070302f"
 message = "sshKeyGen-1.2.0 UkeyErgonomics: genkey where, use and list --public, the new-store guard and the switch offer; five short tutorial cards and docs/concepts.md replace the old tutorials\nNo command is removed and no sealed file, derivation string or key name changes; README is a short front page"
 authored_at = "2026-12-15T12:04:15+01:00"
+
+[[published]]
+entry = 36
+repository = ".localSpec"
+sha = "f1daa2cda8e13a8c31d1ad45687c7a8d98cd1711"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-15T11:04:35+00:00"
+remote_commit = "f1daa2cda8e13a8c31d1ad45687c7a8d98cd1711"
+observed_at = "2026-12-15T11:04:35+00:00"
+
+[[published]]
+entry = 36
+repository = ".dev"
+sha = "ac39ead5b65fc80e2405bbadbcd69fa47777c9f3"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-15T11:04:35+00:00"
+remote_commit = "ac39ead5b65fc80e2405bbadbcd69fa47777c9f3"
+observed_at = "2026-12-15T11:04:35+00:00"
+
+[[published]]
+entry = 36
+repository = "sshKeyGen"
+sha = "89611aa15a2e17af298eac17a6c62ba16070302f"
+remote = "github:flipoyo/sshKeyGen"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-15T11:04:35+00:00"
+remote_commit = "89611aa15a2e17af298eac17a6c62ba16070302f"
+observed_at = "2026-12-15T11:04:35+00:00"
