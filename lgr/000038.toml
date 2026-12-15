@@ -1,22 +1,22 @@
 [entry]
 seq = 38
 prev = "sha256:6f4429cd6a01fec82f78be5584f9a625ff092a03b761a565a1606ffec4e34d24"
-recorded_at = "2026-12-14T22:28:45Z"
+recorded_at = "2026-12-14T17:11:03Z"
 command = "clone"
 argv = [
     "bootstrap",
     ".config/asys-dev-beta.cgs",
 ]
-state_id = "state(8c900f37e4a280c70e8d73802ee9cf7524089ef18b29045478be0c45c92b3932)"
+state_id = "state(78ff761bb97558df2afa2ecdcef80e4739aaee484de6a4e6a4b14d1b5e5fd73b)"
 state_dir = "state"
 outcome = "ok"
 commit_log = ""
-entry_hash = "sha256:ee43560df534ea0f38a595f2b33631501113e3aa65aed9d3314dd5d91a4b8413"
-environment = "env(96dc24e87de3dde55f55c69120e6ae344ab5cc0951c8c7ab62d0af26b5c0648a)"
+entry_hash = "sha256:dbd1f5f8f7d4834e04025a17c7ec2b2b27b717820e683d16f70044b7582f016b"
+environment = "env(0f52d88fd1be6a2a6dc2161ce62634ff465e3fd4e6679606fb35f552b745470a)"
 
 [entry.toolchain]
 cgitsync = "9.6.0"
 dvc = "none"
 git = "git version 2.56.1"
 git-lfs = "none"
-pixi = "pixi 0.66.0"
+pixi = "pixi 0.65.0"
