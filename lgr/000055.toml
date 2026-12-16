@@ -1,0 +1,23 @@
+[entry]
+seq = 55
+prev = "sha256:cfa1988fab0df7fd7cefcefc7270f406b8365209d663b864c8741a9a9c27aa2f"
+recorded_at = "2026-12-16T15:31:24Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "adminSys-0.6.2 Molo1Takeover M1 started: containers opt-in in asys because apptainer has no Debian 13 candidate, README section on getting a host ready\nFirst root plan on MOLO1 read: eight findings recorded for Htb1Takeover, install row 2 rewritten, short tickets pixi-pin and group-members-same-run\nRan on MOLO1 Debian 13 for the survey and one plan by the owner, no apply yet, the ticket stays open",
+]
+state_id = "state(cbc7bd96a8cb6942e042d919b25bee115eda4e7eeec4bafa26943f56a9028ee0)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:ec803df358758fb497e7db302d1766b9ac4e1897de5ba4a018a45296e2a1709a"
+entry_hash = "sha256:f953734360a56f227191cf26166f9e88c9c5799d07bad33bdfbfebceebe25083"
+environment = "env(1968b32e8bebde40d4c02a29ba77a5567bc1eca1e60e78f0e0c52b011e385cba)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

@@ -7,3 +7,13 @@ branch = "adminSys_HT-BETA"
 sha = "540d8acb85306922759956846b0fcea56736a510"
 message = "adminSys-0.6.1 genkey task keeps the caller directory so a relative secrets path works, pixi run genkey crypt-add secrets reaches the password prompt\nTickets and roadmap TowardsHTBS: genkey-secret-handling rank 1-4, identity-profiles in step 2, host-memory-clean-up transferred to sshKeyGen first\nWorkstation only, no host touched, Molo1Takeover stays open and the MOLO1 run is still to do"
 authored_at = "2026-12-16T15:40:03+01:00"
+
+[[published]]
+entry = 54
+repository = ".dev"
+sha = "540d8acb85306922759956846b0fcea56736a510"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-16T14:40:31+00:00"
+remote_commit = "540d8acb85306922759956846b0fcea56736a510"
+observed_at = "2026-12-16T14:40:31+00:00"
