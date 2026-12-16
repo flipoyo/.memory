@@ -1,0 +1,29 @@
+[[commit]]
+entry = 46
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "9123e8de80d93681d5d69d8c6a737a91a5bd3a71"
+message = "sshKeyGen-1.3.0 LocalMemoryCleanUp: genkey local-memory-clean-up cleans the clipboard and its managers, the trash, stray key files, the store bak copies, the agent and the shell history; a real clean asks the master password\nHardened after two red-team rounds: paths resolved, links never followed, a repository whose git config runs a program is not locked, key paths only under dry-run; card 06, docs/clean-up.md, rule S11\nTicket archived at the owner request; what remains is the new plan LocalMemoryCleanUpCheck, ranked 1-1"
+authored_at = "2026-12-16T18:16:55+01:00"
+
+[[commit]]
+entry = 46
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "83c3aa7cc78dec099068cc84c47113ae33d33dca"
+message = "sshKeyGen-1.3.0 LocalMemoryCleanUp: genkey local-memory-clean-up cleans the clipboard and its managers, the trash, stray key files, the store bak copies, the agent and the shell history; a real clean asks the master password\nHardened after two red-team rounds: paths resolved, links never followed, a repository whose git config runs a program is not locked, key paths only under dry-run; card 06, docs/clean-up.md, rule S11\nTicket archived at the owner request; what remains is the new plan LocalMemoryCleanUpCheck, ranked 1-1"
+authored_at = "2026-12-16T18:16:56+01:00"
+
+[[commit]]
+entry = 46
+repository = "sshKeyGen"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "1928b39d7078a80c291959ee183982e7bdbb2e4b"
+message = "sshKeyGen-1.3.0 LocalMemoryCleanUp: genkey local-memory-clean-up cleans the clipboard and its managers, the trash, stray key files, the store bak copies, the agent and the shell history; a real clean asks the master password\nHardened after two red-team rounds: paths resolved, links never followed, a repository whose git config runs a program is not locked, key paths only under dry-run; card 06, docs/clean-up.md, rule S11\nTicket archived at the owner request; what remains is the new plan LocalMemoryCleanUpCheck, ranked 1-1"
+authored_at = "2026-12-16T18:16:56+01:00"

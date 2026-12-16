@@ -1,0 +1,23 @@
+[entry]
+seq = 46
+prev = "sha256:c6ed98e8f4c25119a5d28c9d40f89a610fd9cffa946af832ee9d4e8a695c53cb"
+recorded_at = "2026-12-16T17:16:56Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "sshKeyGen-1.3.0 LocalMemoryCleanUp: genkey local-memory-clean-up cleans the clipboard and its managers, the trash, stray key files, the store bak copies, the agent and the shell history; a real clean asks the master password\nHardened after two red-team rounds: paths resolved, links never followed, a repository whose git config runs a program is not locked, key paths only under dry-run; card 06, docs/clean-up.md, rule S11\nTicket archived at the owner request; what remains is the new plan LocalMemoryCleanUpCheck, ranked 1-1",
+]
+state_id = "state(5d90d457f9ce17a6f67beae2062ce4c790a8cb50d15bded68e47f0062924b295)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:6fc19a717a8f6f3774e09cb969f5978ce7367fd82fdd896fa1ac0411b9c8fef3"
+entry_hash = "sha256:a6983c0b720aff93026cecf10efa5cd8212b57642441d9c612ab1b7cccfc9656"
+environment = "env(8f8a9fe424e9bedabc2a2c93d357d584eeb7bd72097f500fb185ff6f987acea6)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.55.0"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

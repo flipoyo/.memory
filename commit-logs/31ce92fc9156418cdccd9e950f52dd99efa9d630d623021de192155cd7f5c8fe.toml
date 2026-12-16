@@ -27,3 +27,33 @@ branch = "HT-BETA"
 sha = "b9661351cb39e0296d546c06ea82cde77b1d7236"
 message = "sshKeyGen-1.3.0 LocalMemoryCleanUp: genkey local-memory-clean-up cleans the clipboard and its managers, the trash, stray key files, the store bak copies, the agent and the shell history, with explore, dry-run, full and one confirmation\nA real clean asks the master password with email and opens the UniversalKey here to check it, never in an argument; explore and dry-run ask nothing; it installs nothing; a key file shows its path only under dry-run and is overwritten once, then deleted; tracked files, the ssh folder, the store and the wallet are kept\nCard 06, docs/clean-up.md, new rule S11, the CLAUDE.md files now say S1 to S11; ticket implemented at G1, pending G2"
 authored_at = "2026-12-16T17:20:28+01:00"
+
+[[published]]
+entry = 45
+repository = ".localSpec"
+sha = "6ae05a07911e282e70c74e3dc4b48daaa617ff90"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-16T16:21:05+00:00"
+remote_commit = "6ae05a07911e282e70c74e3dc4b48daaa617ff90"
+observed_at = "2026-12-16T16:21:05+00:00"
+
+[[published]]
+entry = 45
+repository = ".dev"
+sha = "fc97f3a61eb7c7c237af5908e8500ceee7fc6cd4"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-16T16:21:05+00:00"
+remote_commit = "fc97f3a61eb7c7c237af5908e8500ceee7fc6cd4"
+observed_at = "2026-12-16T16:21:05+00:00"
+
+[[published]]
+entry = 45
+repository = "sshKeyGen"
+sha = "b9661351cb39e0296d546c06ea82cde77b1d7236"
+remote = "github:flipoyo/sshKeyGen"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-16T16:21:05+00:00"
+remote_commit = "b9661351cb39e0296d546c06ea82cde77b1d7236"
+observed_at = "2026-12-16T16:21:05+00:00"
