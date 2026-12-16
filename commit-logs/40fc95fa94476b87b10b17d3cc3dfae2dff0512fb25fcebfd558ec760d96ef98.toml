@@ -1,0 +1,39 @@
+[[commit]]
+entry = 59
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "79f606434a6edd517b5fe168337b37e437f8d043"
+message = "adminSys-0.6.4 Molo1Takeover closed and archived: G4 reached, synthcase-readiness leaves it as a roadmap task to allocate, H0 moves to Htb1Takeover\nFour spec lines no longer cite AsPackageFinal, roadmap TowardsHTBS and short tickets updated, fail2ban-nftables and the test logins shell stay open findings\nRan on MOLO1 as in 0.6.3, nothing new run, specs and tickets only"
+authored_at = "2026-12-16T18:00:50+01:00"
+
+[[commit]]
+entry = 59
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "d3e74f970d67af31acc605394a1234bf2133f8b3"
+message = "adminSys-0.6.4 Molo1Takeover closed and archived: G4 reached, synthcase-readiness leaves it as a roadmap task to allocate, H0 moves to Htb1Takeover\nFour spec lines no longer cite AsPackageFinal, roadmap TowardsHTBS and short tickets updated, fail2ban-nftables and the test logins shell stay open findings\nRan on MOLO1 as in 0.6.3, nothing new run, specs and tickets only"
+authored_at = "2026-12-16T18:00:50+01:00"
+
+[[commit]]
+entry = 59
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "604b18142be43d672513bd4a6b338fef9c8d1138"
+message = "adminSys-0.6.4 Molo1Takeover closed and archived: G4 reached, synthcase-readiness leaves it as a roadmap task to allocate, H0 moves to Htb1Takeover\nFour spec lines no longer cite AsPackageFinal, roadmap TowardsHTBS and short tickets updated, fail2ban-nftables and the test logins shell stay open findings\nRan on MOLO1 as in 0.6.3, nothing new run, specs and tickets only"
+authored_at = "2026-12-16T18:00:50+01:00"
+
+[[commit]]
+entry = 59
+repository = "adminSys"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "91c21eb3481bed78d3ced9f6c6ae810ddab17f0d"
+message = "adminSys-0.6.4 Molo1Takeover closed and archived: G4 reached, synthcase-readiness leaves it as a roadmap task to allocate, H0 moves to Htb1Takeover\nFour spec lines no longer cite AsPackageFinal, roadmap TowardsHTBS and short tickets updated, fail2ban-nftables and the test logins shell stay open findings\nRan on MOLO1 as in 0.6.3, nothing new run, specs and tickets only"
+authored_at = "2026-12-16T18:00:50+01:00"

@@ -27,3 +27,33 @@ branch = "HT-BETA"
 sha = "fd3b3cf9f54160c54963f1f5db238f80b507a47d"
 message = "adminSys-0.6.3 Gate A of Molo1Takeover: MOLO1 Debian 13 administered by asys, two applies, the second 0 to add and 0 to change, test logins checked at each level\nEvidence in docs/06 section 5, README status and audit row 2 updated, findings 9 to 12 and short ticket fail2ban-nftables recorded for Htb1Takeover\nRan on MOLO1 by the owner, wave B remains and the ticket stays open"
 authored_at = "2026-12-16T17:09:42+01:00"
+
+[[published]]
+entry = 58
+repository = ".localSpec"
+sha = "99e206b158cf0a77475100c6bcb06ec148074e00"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-16T16:10:16+00:00"
+remote_commit = "99e206b158cf0a77475100c6bcb06ec148074e00"
+observed_at = "2026-12-16T16:10:16+00:00"
+
+[[published]]
+entry = 58
+repository = ".dev"
+sha = "0fd5888d87d6de0464706970a1e26627d6d0a297"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-16T16:10:16+00:00"
+remote_commit = "0fd5888d87d6de0464706970a1e26627d6d0a297"
+observed_at = "2026-12-16T16:10:16+00:00"
+
+[[published]]
+entry = 58
+repository = "adminSys"
+sha = "fd3b3cf9f54160c54963f1f5db238f80b507a47d"
+remote = "github:flipoyo/adminSys"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-16T16:10:16+00:00"
+remote_commit = "fd3b3cf9f54160c54963f1f5db238f80b507a47d"
+observed_at = "2026-12-16T16:10:16+00:00"
