@@ -1,0 +1,23 @@
+[entry]
+seq = 49
+prev = "sha256:42ce2b5fe6ae1a08283996657ff23216a1cbf04e6694b8097639f329d07466cc"
+recorded_at = "2026-12-16T13:01:34Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "adminSys-0.6.0 genkey alignment: twin-host role makes .cgs/.ukey, secrets unlocked with pixi run genkey, Directory mode empty leaves mode as found\nData plan docs/06 and docs/02 section 11, spec frozen for D1-D8, short tickets for backup and private twins\nMolo1Takeover first steps only, fakes only: the MOLO1 run, conformity and HTB1 plan are still to do",
+]
+state_id = "state(73de07f39767965ae9d56c77d660608dd87abd124be71cd8b0973c5366034cea)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:98f9227f16e8d45afd4ea7c58605c95abede9032b7f4470149408cfeb61a51a3"
+entry_hash = "sha256:7d1d9a76efc7886f0c7893b53b153c292253b2d22f553be79a91ba61a7e5f791"
+environment = "env(0cfda05df39ea7070a74b383625c7b241f68a869166b3251675276247a2cdf9f)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

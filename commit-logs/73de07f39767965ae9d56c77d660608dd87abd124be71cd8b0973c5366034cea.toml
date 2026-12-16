@@ -1,0 +1,39 @@
+[[commit]]
+entry = 49
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "a96ecd7a7b056cb1f232f435c360482ed6575efb"
+message = "adminSys-0.6.0 genkey alignment: twin-host role makes .cgs/.ukey, secrets unlocked with pixi run genkey, Directory mode empty leaves mode as found\nData plan docs/06 and docs/02 section 11, spec frozen for D1-D8, short tickets for backup and private twins\nMolo1Takeover first steps only, fakes only: the MOLO1 run, conformity and HTB1 plan are still to do"
+authored_at = "2026-12-16T14:01:33+01:00"
+
+[[commit]]
+entry = 49
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "3659f6febfcf67ddee988810b586f8a3848b1753"
+message = "adminSys-0.6.0 genkey alignment: twin-host role makes .cgs/.ukey, secrets unlocked with pixi run genkey, Directory mode empty leaves mode as found\nData plan docs/06 and docs/02 section 11, spec frozen for D1-D8, short tickets for backup and private twins\nMolo1Takeover first steps only, fakes only: the MOLO1 run, conformity and HTB1 plan are still to do"
+authored_at = "2026-12-16T14:01:33+01:00"
+
+[[commit]]
+entry = 49
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "2dc861895a2ad0054097e7a10b20c4b6778a39d7"
+message = "adminSys-0.6.0 genkey alignment: twin-host role makes .cgs/.ukey, secrets unlocked with pixi run genkey, Directory mode empty leaves mode as found\nData plan docs/06 and docs/02 section 11, spec frozen for D1-D8, short tickets for backup and private twins\nMolo1Takeover first steps only, fakes only: the MOLO1 run, conformity and HTB1 plan are still to do"
+authored_at = "2026-12-16T14:01:33+01:00"
+
+[[commit]]
+entry = 49
+repository = "adminSys"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "081163de34c516645274ca78b04cb202e75ce949"
+message = "adminSys-0.6.0 genkey alignment: twin-host role makes .cgs/.ukey, secrets unlocked with pixi run genkey, Directory mode empty leaves mode as found\nData plan docs/06 and docs/02 section 11, spec frozen for D1-D8, short tickets for backup and private twins\nMolo1Takeover first steps only, fakes only: the MOLO1 run, conformity and HTB1 plan are still to do"
+authored_at = "2026-12-16T14:01:33+01:00"

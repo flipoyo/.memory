@@ -7,3 +7,13 @@ branch = "adminSys_HT-BETA"
 sha = "def248e7ab58bb742a4c5086b37e6ccbc7c8df0a"
 message = "adminSys-0.5.0 HostTakeover split: Molo1Takeover is the first deployment test of asys on MOLO1, surveyed then applied, with ht-synthcase-1 branch MOLO1 checked against the levels\nHtb1Takeover takes HTB1 over after MOLO1 with DEV1 signing every line; G4 now comes before G3, dependency ticket synthcase-molo1-cgs added\nStep 0 unchanged: its references to HostTakeover are listed as open point 16, to discuss with DEV1"
 authored_at = "2026-12-16T13:00:45+01:00"
+
+[[published]]
+entry = 48
+repository = ".dev"
+sha = "def248e7ab58bb742a4c5086b37e6ccbc7c8df0a"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-16T12:01:21+00:00"
+remote_commit = "def248e7ab58bb742a4c5086b37e6ccbc7c8df0a"
+observed_at = "2026-12-16T12:01:21+00:00"
