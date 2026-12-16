@@ -1,0 +1,19 @@
+[[commit]]
+entry = 63
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "c7bbfa7d362d1b5bd58f8e8700e0cf6d7962bb83"
+message = "adminSys-0.6.6 Docs for the restart: Install-a-GATE and README say what ran on MOLO1 Debian 13 (three applies, the second and third change nothing) and what has not run on AlmaLinux\nStep 2 points to the README recipe (pinned pixi, public https clone, no cgitsync on the host); Htb1Takeover gets a Proved on MOLO1 section\nDocs only, third apply on MOLO1 by the owner, workstation for the gates"
+authored_at = "2026-12-16T18:28:58+01:00"
+
+[[commit]]
+entry = 63
+repository = "adminSys"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "c9e653e1937c38a6e910ae96911abef033a1db0d"
+message = "adminSys-0.6.6 Docs for the restart: Install-a-GATE and README say what ran on MOLO1 Debian 13 (three applies, the second and third change nothing) and what has not run on AlmaLinux\nStep 2 points to the README recipe (pinned pixi, public https clone, no cgitsync on the host); Htb1Takeover gets a Proved on MOLO1 section\nDocs only, third apply on MOLO1 by the owner, workstation for the gates"
+authored_at = "2026-12-16T18:28:58+01:00"

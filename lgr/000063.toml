@@ -1,0 +1,23 @@
+[entry]
+seq = 63
+prev = "sha256:ebec33754924990b860968b54cebde3158c71a98325f8a4d9cde3ce582b3376b"
+recorded_at = "2026-12-16T17:28:59Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "adminSys-0.6.6 Docs for the restart: Install-a-GATE and README say what ran on MOLO1 Debian 13 (three applies, the second and third change nothing) and what has not run on AlmaLinux\nStep 2 points to the README recipe (pinned pixi, public https clone, no cgitsync on the host); Htb1Takeover gets a Proved on MOLO1 section\nDocs only, third apply on MOLO1 by the owner, workstation for the gates",
+]
+state_id = "state(50850717f39aad60c8c32a1374d81226e2adcf6e3cbdb198a7e443904a0a427a)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:845e030d324704b8de62da9c8ab3a324ddf2574672204a138a6b67b5b93fd762"
+entry_hash = "sha256:fa81e946d8b5004afa06a94776737ebe5bf3a0bc70a16011d5784e7c6b2547e0"
+environment = "env(558b2a92008e05e40b0abed25789053c28f881f264cc229cf460d5bb86d2044c)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
