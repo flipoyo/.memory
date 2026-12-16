@@ -1,0 +1,9 @@
+[[commit]]
+entry = 53
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "540d8acb85306922759956846b0fcea56736a510"
+message = "adminSys-0.6.1 genkey task keeps the caller directory so a relative secrets path works, pixi run genkey crypt-add secrets reaches the password prompt\nTickets and roadmap TowardsHTBS: genkey-secret-handling rank 1-4, identity-profiles in step 2, host-memory-clean-up transferred to sshKeyGen first\nWorkstation only, no host touched, Molo1Takeover stays open and the MOLO1 run is still to do"
+authored_at = "2026-12-16T15:40:03+01:00"
