@@ -17,3 +17,13 @@ branch = "HT-BETA"
 sha = "c9e653e1937c38a6e910ae96911abef033a1db0d"
 message = "adminSys-0.6.6 Docs for the restart: Install-a-GATE and README say what ran on MOLO1 Debian 13 (three applies, the second and third change nothing) and what has not run on AlmaLinux\nStep 2 points to the README recipe (pinned pixi, public https clone, no cgitsync on the host); Htb1Takeover gets a Proved on MOLO1 section\nDocs only, third apply on MOLO1 by the owner, workstation for the gates"
 authored_at = "2026-12-16T18:28:58+01:00"
+
+[[published]]
+entry = 64
+repository = "adminSys"
+sha = "c9e653e1937c38a6e910ae96911abef033a1db0d"
+remote = "github:flipoyo/adminSys"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-16T17:29:04+00:00"
+remote_commit = "c9e653e1937c38a6e910ae96911abef033a1db0d"
+observed_at = "2026-12-16T17:29:04+00:00"
