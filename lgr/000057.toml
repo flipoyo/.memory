@@ -1,0 +1,23 @@
+[entry]
+seq = 57
+prev = "sha256:37be0a074a8cc599cf0cf1f60469e8c069f5b0a08ed9f413f25d1bb79922a56a"
+recorded_at = "2026-12-16T16:09:43Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "adminSys-0.6.3 Gate A of Molo1Takeover: MOLO1 Debian 13 administered by asys, two applies, the second 0 to add and 0 to change, test logins checked at each level\nEvidence in docs/06 section 5, README status and audit row 2 updated, findings 9 to 12 and short ticket fail2ban-nftables recorded for Htb1Takeover\nRan on MOLO1 by the owner, wave B remains and the ticket stays open",
+]
+state_id = "state(0d25a3d40448b9d228940b9183a4f2f90150f1032efa8371ba58213c488c9560)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:103b735e38139f08f5f7d881df8e40ce78a77986026ce5b599f2523f7f194f7b"
+entry_hash = "sha256:1e205cb9ed0942aaf421df5a0ec00245e9f7735ff3f4641c8b586652b182cde5"
+environment = "env(474448373549c724d32d09086e1e8a6f274a69694a95ec2cc55b92d271454d25)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

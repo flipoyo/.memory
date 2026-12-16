@@ -27,3 +27,33 @@ branch = "HT-BETA"
 sha = "c3556c2007f714ff7a6f480d451eb74cc696e53e"
 message = "adminSys-0.6.2 Molo1Takeover M1 started: containers opt-in in asys because apptainer has no Debian 13 candidate, README section on getting a host ready\nFirst root plan on MOLO1 read: eight findings recorded for Htb1Takeover, install row 2 rewritten, short tickets pixi-pin and group-members-same-run\nRan on MOLO1 Debian 13 for the survey and one plan by the owner, no apply yet, the ticket stays open"
 authored_at = "2026-12-16T16:31:23+01:00"
+
+[[published]]
+entry = 56
+repository = "adminSys-secrets"
+sha = "e809e216f819680e539809b010a0ed709dba3ac0"
+remote = "github:flipoyo/adminSys-secrets"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-16T15:31:50+00:00"
+remote_commit = "e809e216f819680e539809b010a0ed709dba3ac0"
+observed_at = "2026-12-16T15:31:50+00:00"
+
+[[published]]
+entry = 56
+repository = ".dev"
+sha = "c44913ee7fd2e0f8b19f40d6f54a2ef4be9cddd3"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-16T15:31:50+00:00"
+remote_commit = "c44913ee7fd2e0f8b19f40d6f54a2ef4be9cddd3"
+observed_at = "2026-12-16T15:31:50+00:00"
+
+[[published]]
+entry = 56
+repository = "adminSys"
+sha = "c3556c2007f714ff7a6f480d451eb74cc696e53e"
+remote = "github:flipoyo/adminSys"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-16T15:31:50+00:00"
+remote_commit = "c3556c2007f714ff7a6f480d451eb74cc696e53e"
+observed_at = "2026-12-16T15:31:50+00:00"
