@@ -1,0 +1,23 @@
+[entry]
+seq = 42
+prev = "sha256:c13fa4921c4d617e2210803327ce5ad3494c0075c32d5bf562afbfac1754c49c"
+recorded_at = "2026-12-16T16:00:26Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "sshKeyGen-1.3.0 LocalMemoryCleanUp: genkey local-memory-clean-up cleans the clipboard and its managers, the trash, stray key files, the store bak copies, the agent and the shell history, with explore, dry-run, full and one confirmation\nA real clean asks the operating-system password, checked by sudo and never in an argument; explore and dry-run ask nothing; it installs nothing; a key file shows its path only under dry-run and is overwritten once, then deleted; tracked files, the ssh folder, the store and the wallet are kept\nCard 06, docs/clean-up.md, new rule S11, the CLAUDE.md files now say S1 to S11; ticket implemented at G1, pending G2",
+]
+state_id = "state(86949febc160645fd6061a7b6275d00aaf1a510a59140022f321f7980f76e53d)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:38cea4221fda77d7c93bedd054d335bc7bc9d99efd88359dc18dcd9fb729aa2d"
+entry_hash = "sha256:c0208f4b5bf5a0fb4671452cd3b947a531329da007564f9fcfbf16c10f911dfa"
+environment = "env(8f8a9fe424e9bedabc2a2c93d357d584eeb7bd72097f500fb185ff6f987acea6)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.55.0"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

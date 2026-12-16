@@ -7,3 +7,13 @@ branch = "sshKeyGen_HT-BETA"
 sha = "c4eb7b05e36ad0b31b446088b02a767b174d6cc2"
 message = "sshKeyGen-1.2.0 LocalMemoryCleanUp plan: genkey local-memory-clean-up explores then cleans the clipboard, the trash, key files out of place, the agent and secret history lines on the machine it runs on\nfull cleans the whole clipboard history and trash; dry-run shows paths, the run ends with counts only; os debian by default; ranked 1-1, HostLevelKeys 1.4.0, GitIdentities card 07"
 authored_at = "2026-12-16T16:20:52+01:00"
+
+[[published]]
+entry = 41
+repository = ".dev"
+sha = "c4eb7b05e36ad0b31b446088b02a767b174d6cc2"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-16T15:21:21+00:00"
+remote_commit = "c4eb7b05e36ad0b31b446088b02a767b174d6cc2"
+observed_at = "2026-12-16T15:21:21+00:00"

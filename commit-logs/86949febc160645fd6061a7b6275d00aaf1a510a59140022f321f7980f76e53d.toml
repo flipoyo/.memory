@@ -1,0 +1,39 @@
+[[commit]]
+entry = 42
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "02adbda56b635606eabae3cf88ae77d70508ff5f"
+message = "sshKeyGen-1.3.0 LocalMemoryCleanUp: genkey local-memory-clean-up cleans the clipboard and its managers, the trash, stray key files, the store bak copies, the agent and the shell history, with explore, dry-run, full and one confirmation\nA real clean asks the operating-system password, checked by sudo and never in an argument; explore and dry-run ask nothing; it installs nothing; a key file shows its path only under dry-run and is overwritten once, then deleted; tracked files, the ssh folder, the store and the wallet are kept\nCard 06, docs/clean-up.md, new rule S11, the CLAUDE.md files now say S1 to S11; ticket implemented at G1, pending G2"
+authored_at = "2026-12-16T17:00:25+01:00"
+
+[[commit]]
+entry = 42
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "2d198ba9eba7186dd2f80139267026336cf6fe70"
+message = "sshKeyGen-1.3.0 LocalMemoryCleanUp: genkey local-memory-clean-up cleans the clipboard and its managers, the trash, stray key files, the store bak copies, the agent and the shell history, with explore, dry-run, full and one confirmation\nA real clean asks the operating-system password, checked by sudo and never in an argument; explore and dry-run ask nothing; it installs nothing; a key file shows its path only under dry-run and is overwritten once, then deleted; tracked files, the ssh folder, the store and the wallet are kept\nCard 06, docs/clean-up.md, new rule S11, the CLAUDE.md files now say S1 to S11; ticket implemented at G1, pending G2"
+authored_at = "2026-12-16T17:00:25+01:00"
+
+[[commit]]
+entry = 42
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "689f4f863d59e16e875bd48439571d68bc8552be"
+message = "sshKeyGen-1.3.0 LocalMemoryCleanUp: genkey local-memory-clean-up cleans the clipboard and its managers, the trash, stray key files, the store bak copies, the agent and the shell history, with explore, dry-run, full and one confirmation\nA real clean asks the operating-system password, checked by sudo and never in an argument; explore and dry-run ask nothing; it installs nothing; a key file shows its path only under dry-run and is overwritten once, then deleted; tracked files, the ssh folder, the store and the wallet are kept\nCard 06, docs/clean-up.md, new rule S11, the CLAUDE.md files now say S1 to S11; ticket implemented at G1, pending G2"
+authored_at = "2026-12-16T17:00:25+01:00"
+
+[[commit]]
+entry = 42
+repository = "sshKeyGen"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "95cc40daefbcb0d94978d9e7a397c3ec7714a755"
+message = "sshKeyGen-1.3.0 LocalMemoryCleanUp: genkey local-memory-clean-up cleans the clipboard and its managers, the trash, stray key files, the store bak copies, the agent and the shell history, with explore, dry-run, full and one confirmation\nA real clean asks the operating-system password, checked by sudo and never in an argument; explore and dry-run ask nothing; it installs nothing; a key file shows its path only under dry-run and is overwritten once, then deleted; tracked files, the ssh folder, the store and the wallet are kept\nCard 06, docs/clean-up.md, new rule S11, the CLAUDE.md files now say S1 to S11; ticket implemented at G1, pending G2"
+authored_at = "2026-12-16T17:00:25+01:00"
