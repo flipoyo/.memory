@@ -37,3 +37,43 @@ branch = "HT-BETA"
 sha = "081163de34c516645274ca78b04cb202e75ce949"
 message = "adminSys-0.6.0 genkey alignment: twin-host role makes .cgs/.ukey, secrets unlocked with pixi run genkey, Directory mode empty leaves mode as found\nData plan docs/06 and docs/02 section 11, spec frozen for D1-D8, short tickets for backup and private twins\nMolo1Takeover first steps only, fakes only: the MOLO1 run, conformity and HTB1 plan are still to do"
 authored_at = "2026-12-16T14:01:33+01:00"
+
+[[published]]
+entry = 50
+repository = ".localSpec"
+sha = "a96ecd7a7b056cb1f232f435c360482ed6575efb"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-16T13:02:04+00:00"
+remote_commit = "a96ecd7a7b056cb1f232f435c360482ed6575efb"
+observed_at = "2026-12-16T13:02:04+00:00"
+
+[[published]]
+entry = 50
+repository = ".dev"
+sha = "3659f6febfcf67ddee988810b586f8a3848b1753"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-16T13:02:04+00:00"
+remote_commit = "3659f6febfcf67ddee988810b586f8a3848b1753"
+observed_at = "2026-12-16T13:02:04+00:00"
+
+[[published]]
+entry = 50
+repository = ".claude"
+sha = "2dc861895a2ad0054097e7a10b20c4b6778a39d7"
+remote = "github:flipoyo/.claude"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-16T13:02:04+00:00"
+remote_commit = "2dc861895a2ad0054097e7a10b20c4b6778a39d7"
+observed_at = "2026-12-16T13:02:04+00:00"
+
+[[published]]
+entry = 50
+repository = "adminSys"
+sha = "081163de34c516645274ca78b04cb202e75ce949"
+remote = "github:flipoyo/adminSys"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-16T13:02:04+00:00"
+remote_commit = "081163de34c516645274ca78b04cb202e75ce949"
+observed_at = "2026-12-16T13:02:04+00:00"

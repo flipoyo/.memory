@@ -7,3 +7,13 @@ branch = "HT-BETA"
 sha = "6ab87a11c169165a9fae78aa4c90ebec2f7fee66"
 message = "adminSys-0.5.0 secrets-first-unlock closed: adminSys-secrets holds HTB1 and MOLO1 encrypted, unlocked at secrets/, and both hosts reached by key\nHostTakeover is ready; open point 12 notes that HTB1 and MOLO1 variables carry the address only, not the login or port"
 authored_at = "2026-12-15T00:01:16+01:00"
+
+[[published]]
+entry = 50
+repository = "adminSys"
+sha = "6ab87a11c169165a9fae78aa4c90ebec2f7fee66"
+remote = "github:flipoyo/adminSys"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-16T13:02:04+00:00"
+remote_commit = "081163de34c516645274ca78b04cb202e75ce949"
+observed_at = "2026-12-16T13:02:04+00:00"

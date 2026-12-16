@@ -1,0 +1,23 @@
+[entry]
+seq = 51
+prev = "sha256:95db7617cecda273e67e08393903dcefaa5cdf73c113ca5ddab45290851706c5"
+recorded_at = "2026-12-16T14:34:09Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "adminSys-0.6.1 genkey task keeps the caller directory so a relative secrets path works, pixi run genkey crypt-add secrets reaches the password prompt\nTickets and roadmap TowardsHTBS: genkey-secret-handling rank 1-4 and host-memory-clean-up first for sshKeyGen, identity-profiles in step 2\nWorkstation only, no host touched, Molo1Takeover stays open and the MOLO1 run is still to do",
+]
+state_id = "state(ea01798cf42a9aae024644b5aedfc7de14f117241b818768198d72a5c55487fd)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:53648a622f08f83d7e080be6fe3b2a15dc37f663be511914fe4ea28c228e5a88"
+entry_hash = "sha256:8c2e88d3977a4c9e2f36d1a13d52c80a133bf3fcb17d7bbf5e8e5adfdbae5c92"
+environment = "env(2425a2c2131753233dbcb765cb1079c775fe57a9eb26a05230d466c0a0a98deb)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

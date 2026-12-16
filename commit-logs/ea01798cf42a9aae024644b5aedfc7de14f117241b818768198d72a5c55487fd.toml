@@ -1,0 +1,19 @@
+[[commit]]
+entry = 51
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "247c3e3c8f0fe7d69a1ca5beedfbf816680f7259"
+message = "adminSys-0.6.1 genkey task keeps the caller directory so a relative secrets path works, pixi run genkey crypt-add secrets reaches the password prompt\nTickets and roadmap TowardsHTBS: genkey-secret-handling rank 1-4 and host-memory-clean-up first for sshKeyGen, identity-profiles in step 2\nWorkstation only, no host touched, Molo1Takeover stays open and the MOLO1 run is still to do"
+authored_at = "2026-12-16T15:34:09+01:00"
+
+[[commit]]
+entry = 51
+repository = "adminSys"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "e99e0cea9ab0a9b55329abe6e776548da05e476d"
+message = "adminSys-0.6.1 genkey task keeps the caller directory so a relative secrets path works, pixi run genkey crypt-add secrets reaches the password prompt\nTickets and roadmap TowardsHTBS: genkey-secret-handling rank 1-4 and host-memory-clean-up first for sshKeyGen, identity-profiles in step 2\nWorkstation only, no host touched, Molo1Takeover stays open and the MOLO1 run is still to do"
+authored_at = "2026-12-16T15:34:09+01:00"
