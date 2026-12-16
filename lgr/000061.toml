@@ -1,0 +1,23 @@
+[entry]
+seq = 61
+prev = "sha256:f46a979690b799e083a9c644bf90545b0396a338a13dfbc52111fa8b180079db"
+recorded_at = "2026-12-16T17:20:46Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "adminSys-0.6.5 fail2ban fix proven on MOLO1: nftables is installed by the Debian security group before fail2ban, with a test, so a ban is enforced\nShort ticket fail2ban-nftables closed, roadmap TowardsHTBS row of Molo1Takeover updated, README status and Install-a-GATE base row follow\nRan on MOLO1 Debian 13 by the owner for the ban test, workstation for 531 tests, RHEL not run",
+]
+state_id = "state(c3b3b9cd3b3528306e4e97465dde4701421555fe9a217bc94c5108658f32d6f3)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:bf1d86ca431c904f62a7a58aa83f3af48b90c3ae1e4d9121649112a3b2ee9049"
+entry_hash = "sha256:3df7d606d52b6a5029ee25c03304c0d98224e146fbe01a90b97f5f52ba489295"
+environment = "env(60255a10e922de2805ecd6263926c8b989e2ae1ec41e88511a4dfa611c501b41)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

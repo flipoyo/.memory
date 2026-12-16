@@ -1,0 +1,19 @@
+[[commit]]
+entry = 61
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "27a0fc52abe4cfbc4068fadf0d18d4b4fb67a216"
+message = "adminSys-0.6.5 fail2ban fix proven on MOLO1: nftables is installed by the Debian security group before fail2ban, with a test, so a ban is enforced\nShort ticket fail2ban-nftables closed, roadmap TowardsHTBS row of Molo1Takeover updated, README status and Install-a-GATE base row follow\nRan on MOLO1 Debian 13 by the owner for the ban test, workstation for 531 tests, RHEL not run"
+authored_at = "2026-12-16T18:20:46+01:00"
+
+[[commit]]
+entry = 61
+repository = "adminSys"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "4a74063d46dd6842464aaa0acd7263117b9df220"
+message = "adminSys-0.6.5 fail2ban fix proven on MOLO1: nftables is installed by the Debian security group before fail2ban, with a test, so a ban is enforced\nShort ticket fail2ban-nftables closed, roadmap TowardsHTBS row of Molo1Takeover updated, README status and Install-a-GATE base row follow\nRan on MOLO1 Debian 13 by the owner for the ban test, workstation for 531 tests, RHEL not run"
+authored_at = "2026-12-16T18:20:46+01:00"
