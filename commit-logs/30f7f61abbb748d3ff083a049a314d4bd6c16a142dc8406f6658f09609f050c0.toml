@@ -7,3 +7,13 @@ branch = "adminSys_HT-BETA"
 sha = "db980087bc7860e609d62e4c77d9332733ff4ed2"
 message = "adminSys-0.5.0 git-crypt-keys closed: implemented in sshKeyGen, its dependency ticket archived and TowardsHTBS roadmap row set to done\nhtbs-poc-on-htb1 point 5 no longer waits and HostInventory may switch its unlock to genkey; open points 1 and 3 updated\nRoadmap and tickets only, no script changed, no version bump, gates not run"
 authored_at = "2026-12-15T00:35:32+01:00"
+
+[[published]]
+entry = 45
+repository = ".dev"
+sha = "db980087bc7860e609d62e4c77d9332733ff4ed2"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-15T14:30:50+00:00"
+remote_commit = "38cf508fb8de82199ea8c63c27d2ef7fb8c2e0c8"
+observed_at = "2026-12-15T14:30:50+00:00"

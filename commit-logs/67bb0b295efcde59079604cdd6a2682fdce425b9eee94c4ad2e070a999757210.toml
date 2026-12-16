@@ -7,3 +7,13 @@ branch = "adminSys_HT-BETA"
 sha = "db9d5e90995ff0508eb236bc571187d8ae043141"
 message = "adminSys-0.5.0 Roadmap TowardsHTBS: short ticket secrets-first-unlock placed in step 1 between HostInventory and HostTakeover\nThe owner created adminSys-secrets; the addresses and host files of HTB1 and MOLO1 are still to be written before the first unlock"
 authored_at = "2026-12-14T15:52:17+01:00"
+
+[[published]]
+entry = 45
+repository = ".dev"
+sha = "db9d5e90995ff0508eb236bc571187d8ae043141"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-15T14:30:50+00:00"
+remote_commit = "38cf508fb8de82199ea8c63c27d2ef7fb8c2e0c8"
+observed_at = "2026-12-15T14:30:50+00:00"

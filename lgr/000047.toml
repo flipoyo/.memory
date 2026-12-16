@@ -1,0 +1,24 @@
+[entry]
+seq = 47
+prev = "sha256:4390090480e59267a80b6ce1aa0bad879695f5e6d859166191d189140c1c236a"
+recorded_at = "2026-12-16T12:00:46Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "adminSys-0.5.0 HostTakeover split: Molo1Takeover is the first deployment test of asys on MOLO1, surveyed then applied, with ht-synthcase-1 branch MOLO1 checked against the levels\nHtb1Takeover takes HTB1 over after MOLO1 with DEV1 signing every line; G4 now comes before G3, dependency ticket synthcase-molo1-cgs added\nStep 0 unchanged: its references to HostTakeover are listed as open point 16, to discuss with DEV1",
+    "--human",
+]
+state_id = "state(8677978c2122989d2d629dbb3b15b9044cc1494a70e9cc2dba4ada4ae7fadfc3)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:5252c05c24da0d83ffc7e52bb32c3a02d8b12e52e35acf972cb565fe5b0372c3"
+entry_hash = "sha256:997b8885a3332725e817c84404a5e24ad70307c3a4e147116d3d52ed94039ae6"
+environment = "env(6cdf3c9ef30e26b7ce340b34cfee5abb679f1382fd9608d8e69a4711aa50373b)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
