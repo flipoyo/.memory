@@ -1,0 +1,29 @@
+[[commit]]
+entry = 48
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "4c0dabcbbfd5ad90d27a992b22ec17be94132663"
+message = "sshKeyGen-1.3.1 LocalMemoryCleanUpCheck: a real clean removes by default only ssh keys, git-crypt keys and sealed-file copies; any other private key is kept, not counted, removed only with --file\nA clipboard history outside the real home is kept even with --full; card 06 and docs/clean-up.md warn that ssh-add -D also unloads a forwarded agent; AdditionalSpecs 2.3, S11 and the digest follow\nTicket archived after a replay in a namespace hiding the real home; HostLevelKeys and GitIdentities re-ranked 1-1 and 1-2; the final check runs on the laptop and MOLO1"
+authored_at = "2026-12-17T10:42:08+01:00"
+
+[[commit]]
+entry = 48
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "09b486018d655e0fa0d36a6c85205183d8ad1517"
+message = "sshKeyGen-1.3.1 LocalMemoryCleanUpCheck: a real clean removes by default only ssh keys, git-crypt keys and sealed-file copies; any other private key is kept, not counted, removed only with --file\nA clipboard history outside the real home is kept even with --full; card 06 and docs/clean-up.md warn that ssh-add -D also unloads a forwarded agent; AdditionalSpecs 2.3, S11 and the digest follow\nTicket archived after a replay in a namespace hiding the real home; HostLevelKeys and GitIdentities re-ranked 1-1 and 1-2; the final check runs on the laptop and MOLO1"
+authored_at = "2026-12-17T10:42:08+01:00"
+
+[[commit]]
+entry = 48
+repository = "sshKeyGen"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "4366ffe0f1a1fb3aa1a382bf0e2afd622b25e812"
+message = "sshKeyGen-1.3.1 LocalMemoryCleanUpCheck: a real clean removes by default only ssh keys, git-crypt keys and sealed-file copies; any other private key is kept, not counted, removed only with --file\nA clipboard history outside the real home is kept even with --full; card 06 and docs/clean-up.md warn that ssh-add -D also unloads a forwarded agent; AdditionalSpecs 2.3, S11 and the digest follow\nTicket archived after a replay in a namespace hiding the real home; HostLevelKeys and GitIdentities re-ranked 1-1 and 1-2; the final check runs on the laptop and MOLO1"
+authored_at = "2026-12-17T10:42:08+01:00"
