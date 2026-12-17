@@ -1,0 +1,23 @@
+[entry]
+seq = 69
+prev = "sha256:464b9c9352d0cc5cc545a3a53271be6a77ea27c9c9ab1a795c99aa8ade0623c6"
+recorded_at = "2026-12-17T09:57:59Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "adminSys-0.6.6 Roadmap TowardsHTBS after sshKeyGen 1.3.1: host-memory-clean-up delivered as genkey local-memory-clean-up, HostLevelKeys now 1-1 and GitIdentities 1-2 in sshKeyGen\nFinal clean check on the laptop only, MOLO1 and HTB1 dropped by the owner; 1.3.1 not yet on sshKeyGen main, which the .genkey mount follows\nTickets and roadmap only, no version bump, no host touched",
+]
+state_id = "state(27d36ad3076b3d597c6621b5fa7e48a420c2334935450c45541ab6470f813420)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:e5c0b7d331b0d110c8f907e539703fa7c05757e577986c9d9e8e7ebf5e3d4f47"
+entry_hash = "sha256:1045cbfdd414cac89bd07ae0a81bf728ccbd4a38dbcb98b24c7014be51019cc9"
+environment = "env(558b2a92008e05e40b0abed25789053c28f881f264cc229cf460d5bb86d2044c)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

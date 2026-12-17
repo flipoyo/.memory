@@ -7,3 +7,13 @@ branch = "adminSys_HT-BETA"
 sha = "ec8e2352e8553f8cc14118493298729e385eecba"
 message = "adminSys-0.6.6 Roadmap TowardsHTBS brought up to date after Molo1Takeover: three applies on MOLO1, findings left to Htb1Takeover, open points 12 and 13 settled, point 20 added\nTickets and roadmap only, no script or user document changed, no version bump\nNo host touched"
 authored_at = "2026-12-16T18:34:00+01:00"
+
+[[published]]
+entry = 68
+repository = ".dev"
+sha = "ec8e2352e8553f8cc14118493298729e385eecba"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-16T17:37:24+00:00"
+remote_commit = "66c2bc5c6593f0f760e9c07bced0656292869360"
+observed_at = "2026-12-16T17:37:24+00:00"

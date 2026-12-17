@@ -7,3 +7,13 @@ branch = "adminSys_HT-BETA"
 sha = "66c2bc5c6593f0f760e9c07bced0656292869360"
 message = "adminSys-0.6.6 MOLO1TakeOver is done, so green on the roadmap"
 authored_at = "2026-12-16T18:36:50+01:00"
+
+[[published]]
+entry = 68
+repository = ".dev"
+sha = "66c2bc5c6593f0f760e9c07bced0656292869360"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-16T17:37:24+00:00"
+remote_commit = "66c2bc5c6593f0f760e9c07bced0656292869360"
+observed_at = "2026-12-16T17:37:24+00:00"

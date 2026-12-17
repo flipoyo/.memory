@@ -27,3 +27,13 @@ ref = "refs/heads/HT-BETA"
 at = "2026-12-16T17:20:53+00:00"
 remote_commit = "4a74063d46dd6842464aaa0acd7263117b9df220"
 observed_at = "2026-12-16T17:20:53+00:00"
+
+[[published]]
+entry = 68
+repository = ".dev"
+sha = "27a0fc52abe4cfbc4068fadf0d18d4b4fb67a216"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-16T17:37:24+00:00"
+remote_commit = "66c2bc5c6593f0f760e9c07bced0656292869360"
+observed_at = "2026-12-16T17:37:24+00:00"
