@@ -27,3 +27,33 @@ branch = "HT-BETA"
 sha = "f5f39e88ac0e87ae39d949a5c8ca51fe8ba5b778"
 message = "MetaDevSpace-0.3.0 xos members pull --rebase replays the unpushed commits of a member on top of what DEV1 pushed to HT-BETA, so the push stays direct with no merge and no pull request\nOn a conflict the rebase is aborted and the member left as it was, its files named for the owner; members push now refuses a member that origin is ahead of instead of failing\nMetaDevSpace.md, the dev guide, digest, audit and the README state the order: pull, change, commit, pull --rebase, push; tried on a scratch remote, no member touched"
 authored_at = "2026-12-18T13:16:50+01:00"
+
+[[published]]
+entry = 9
+repository = ".localSpec"
+sha = "0b369cfa1924838b41e858c374ac6d46008972cc"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/MetaDevSpace_HT-BETA"
+at = "2026-12-18T12:17:12+00:00"
+remote_commit = "0b369cfa1924838b41e858c374ac6d46008972cc"
+observed_at = "2026-12-18T12:17:12+00:00"
+
+[[published]]
+entry = 9
+repository = ".dev"
+sha = "d946897ad94403539b2092c21b6872a8f1d85497"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/MetaDevSpace_HT-BETA"
+at = "2026-12-18T12:17:12+00:00"
+remote_commit = "d946897ad94403539b2092c21b6872a8f1d85497"
+observed_at = "2026-12-18T12:17:12+00:00"
+
+[[published]]
+entry = 9
+repository = "MetaDevSpace"
+sha = "f5f39e88ac0e87ae39d949a5c8ca51fe8ba5b778"
+remote = "github:flipoyo/protoTw"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-18T12:17:12+00:00"
+remote_commit = "f5f39e88ac0e87ae39d949a5c8ca51fe8ba5b778"
+observed_at = "2026-12-18T12:17:12+00:00"
