@@ -1,0 +1,23 @@
+[entry]
+seq = 8
+prev = "sha256:3b94ba0c62e506b1ebe4789d905be97aba9fa22ca4fd1d9a7d5c78a0b4d97153"
+recorded_at = "2026-12-18T12:16:51Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "MetaDevSpace-0.3.0 xos members pull --rebase replays the unpushed commits of a member on top of what DEV1 pushed to HT-BETA, so the push stays direct with no merge and no pull request\nOn a conflict the rebase is aborted and the member left as it was, its files named for the owner; members push now refuses a member that origin is ahead of instead of failing\nMetaDevSpace.md, the dev guide, digest, audit and the README state the order: pull, change, commit, pull --rebase, push; tried on a scratch remote, no member touched",
+]
+state_id = "state(92692743df143cb4f664ca4a1781331df8579ac7e09c49a5bd3c1e9616b20df6)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:9db0eb41cfe373757e223984e3225af263ef89fb79eab6a1b13ed59573a52a6e"
+entry_hash = "sha256:8d93199c74b883ea9f8fbafb59545e8ffac05a6b19a13f201acb34356aacb793"
+environment = "env(5bed4d344950321029070c613fd8b25c4db5a59665e96422f88c027caf62df33)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
