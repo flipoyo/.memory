@@ -1,0 +1,67 @@
+format_version = 1
+environment_root = "root"
+tools = [
+    { name = "cgitsync", raw = "9.6.0", version = "9.6.0" },
+    { name = "dvc", raw = "none", version = "none" },
+    { name = "gh", raw = "gh version 2.46.0 (2025-12-13 Ubuntu 2.46.0-4)", version = "2.46.0" },
+    { name = "git", raw = "git version 2.56.1", version = "2.56.1" },
+    { name = "git-lfs", raw = "none", version = "none" },
+    { name = "pixi", raw = "pixi 0.66.0", version = "0.66.0" },
+    { name = "python", raw = "3.13.18", version = "3.13.18" },
+    { name = "ssh", raw = "OpenSSH_10.6p2, OpenSSL 3.6.5 29 Sep 2026", version = "10.6" },
+]
+credentials = [
+    { provider = "github", tool = "gh", available = true, authenticated = true },
+]
+
+[machine]
+architecture = "x86_64"
+pixi_platform = "linux-64"
+os_name = "ubuntu"
+os_version = "26.04"
+libc_name = "glibc"
+libc_version = "2.43"
+kernel_release = "7.0.0-48-generic"
+
+[[manifests]]
+repository = "root:.genkey"
+path = ".genkey/pixi.lock"
+digest = "sha256:6580082b2f7e17e43aadd4c31823227b7502d1d46d60e2e48df58021e5fa260f"
+platforms = [
+    "linux-64",
+    "osx-arm64",
+    "win-64",
+]
+
+[[manifests]]
+repository = "root:.genkey"
+path = ".genkey/pixi.toml"
+digest = "sha256:2a091a39fe44840013fbb0b4615fc688235d09fb590cddd8711369a8f219986a"
+platforms = []
+
+[[manifests]]
+repository = "root:.genkey"
+path = ".genkey/pyproject.toml"
+digest = "sha256:5ea13fdc727c100b49fd43561693e05c421e33d333cd315a33d5d47cf80f0be8"
+platforms = []
+
+[[manifests]]
+repository = "root"
+path = "pixi.lock"
+digest = "sha256:2161808f3e7633bba6167dcaa5af735286f56f814d0a7fa68c3299ac6e342825"
+platforms = [
+    "linux-64",
+    "osx-arm64",
+]
+
+[[manifests]]
+repository = "root"
+path = "pixi.toml"
+digest = "sha256:874d9f86b2e51befcedb1a75b63bc819649db30d57af99e406d76495018a4b83"
+platforms = []
+
+[[manifests]]
+repository = "root"
+path = "pyproject.toml"
+digest = "sha256:ae44827d64b50147ca5a579c016450ed506879644aee531bcc00a7a08d7c3298"
+platforms = []
