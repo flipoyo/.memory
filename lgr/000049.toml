@@ -1,22 +1,22 @@
 [entry]
 seq = 49
 prev = "sha256:06b9028854fd1fa759174a26e4d38229608db68fe3c7ef6b06923a3011ff842e"
-recorded_at = "2026-12-18T12:55:11Z"
-command = "clone"
+recorded_at = "2026-12-17T09:42:34Z"
+command = "push"
 argv = [
-    "bootstrap",
-    ".config/keygen-dev-beta.cgs",
+    "push",
+    "--all",
 ]
 state_id = "state(b36a8daf0ed81d085bb1fab7de06ac07d9c36d73dc5f42e07efb30e0fa3f0693)"
 state_dir = "state"
 outcome = "ok"
-commit_log = ""
-entry_hash = "sha256:a6b25f323acd5d7ae1b8ab96a13d953c212304a820371054e50c51ea75cc0235"
-environment = "env(61f1ae805b2197152b009caf0e928e6e0a7329936716dbf70622fde36ce659b5)"
+commit_log = "sha256:f84a1f50aa9440a3a4713686ae4745a9ff957bfd93fcb4d3497ced54fb754fd7"
+entry_hash = "sha256:d8178f40e0a8679ba1e8ad291f34ca28f1b49af2a6468d90fd05b4f47fa5d188"
+environment = "env(dd1bd8a9313a71dc4cf03c434fd4ef905765c45d4dee5b20fd73a9cd00da2f0b)"
 
 [entry.toolchain]
 cgitsync = "9.6.0"
 dvc = "none"
 git = "git version 2.55.0"
 git-lfs = "none"
-pixi = "pixi 0.66.0"
+pixi = "pixi 0.65.0"
