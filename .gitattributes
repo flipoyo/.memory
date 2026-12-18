@@ -1,0 +1,6 @@
+# ComplexGitSync_anonymous-2: every memory file is encrypted with git-crypt (owner, 2026-12-18).
+* filter=git-crypt diff=git-crypt
+# In clear: this file, the alias claim cgitsync reads from the remote without unlocking, the README.
+.gitattributes !filter !diff
+.cgitsync-alias !filter !diff
+README.md !filter !diff
