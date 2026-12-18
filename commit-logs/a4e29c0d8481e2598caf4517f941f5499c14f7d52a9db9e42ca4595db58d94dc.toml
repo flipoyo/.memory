@@ -1,0 +1,29 @@
+[[commit]]
+entry = 6
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "MetaDevSpace_HT-BETA"
+sha = "0e5a2e8cf2c0fa8ca632a994cf66bc683445274f"
+message = "MetaDevSpace-0.2.0 the local level adapted from ComplexGitSync to MetaDevSpace: CLAUDE.md orders, the dev guide renamed MetaDevSpace-dev.md and the .dev README now name the gates that exist in protoTw\nA member keeps its own gates run from here and owes its bump to its own OSp, lanes run without isolation on disjoint files, one commit message per Operating Space touched\nDigest, manifest, roles, audit and localSpec README rewritten for MetaDevSpace; AdditionalSpecs and MerkleCore removed, they stay on the ComplexGitSync planning branch"
+authored_at = "2026-12-18T12:55:03+01:00"
+
+[[commit]]
+entry = 6
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "MetaDevSpace_HT-BETA"
+sha = "72ba5740073fca69151896cec87ad5d6a3f93f98"
+message = "MetaDevSpace-0.2.0 the local level adapted from ComplexGitSync to MetaDevSpace: CLAUDE.md orders, the dev guide renamed MetaDevSpace-dev.md and the .dev README now name the gates that exist in protoTw\nA member keeps its own gates run from here and owes its bump to its own OSp, lanes run without isolation on disjoint files, one commit message per Operating Space touched\nDigest, manifest, roles, audit and localSpec README rewritten for MetaDevSpace; AdditionalSpecs and MerkleCore removed, they stay on the ComplexGitSync planning branch"
+authored_at = "2026-12-18T12:55:03+01:00"
+
+[[commit]]
+entry = 6
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "MetaDevSpace_HT-BETA"
+sha = "898501f9a1d74116d09f078f5e6ad916cc0b0293"
+message = "MetaDevSpace-0.2.0 the local level adapted from ComplexGitSync to MetaDevSpace: CLAUDE.md orders, the dev guide renamed MetaDevSpace-dev.md and the .dev README now name the gates that exist in protoTw\nA member keeps its own gates run from here and owes its bump to its own OSp, lanes run without isolation on disjoint files, one commit message per Operating Space touched\nDigest, manifest, roles, audit and localSpec README rewritten for MetaDevSpace; AdditionalSpecs and MerkleCore removed, they stay on the ComplexGitSync planning branch"
+authored_at = "2026-12-18T12:55:03+01:00"
