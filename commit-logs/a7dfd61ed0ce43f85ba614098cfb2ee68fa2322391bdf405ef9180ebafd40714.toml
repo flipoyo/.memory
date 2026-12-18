@@ -27,3 +27,33 @@ branch = "HT-BETA"
 sha = "7c5cc7c506bdca35028b5359fa350d041867c0d5"
 message = "MetaDevSpace-0.4.0 xos maps the dependencies folder HTAS to HydrologicalTwinAlphaSeries as an alias: one canonical key per Operating Space, so spaces, list and roadmap read its planning branch once and open and close use one worktree\nht-synthcase-1 has the standing agreement of DEV1 for merge request in MetaDevSpace.md, the audit gap on HTAS removed; plan Molo1FirstDemo implemented in three waves and archived with its orchestrator record\nQuoted by the orchestrator: links, tree integrity, agentic check, status errors=0, every member on HT-BETA and untouched"
 authored_at = "2026-12-18T15:06:21+01:00"
+
+[[published]]
+entry = 11
+repository = ".localSpec"
+sha = "91aa6c9f1196ade3db8b2b378b22d54b767cc8d5"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/MetaDevSpace_HT-BETA"
+at = "2026-12-18T14:06:50+00:00"
+remote_commit = "91aa6c9f1196ade3db8b2b378b22d54b767cc8d5"
+observed_at = "2026-12-18T14:06:50+00:00"
+
+[[published]]
+entry = 11
+repository = ".dev"
+sha = "66e9dac21658cff87417cec535d0c4bbf86fcd82"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/MetaDevSpace_HT-BETA"
+at = "2026-12-18T14:06:50+00:00"
+remote_commit = "66e9dac21658cff87417cec535d0c4bbf86fcd82"
+observed_at = "2026-12-18T14:06:50+00:00"
+
+[[published]]
+entry = 11
+repository = "MetaDevSpace"
+sha = "7c5cc7c506bdca35028b5359fa350d041867c0d5"
+remote = "github:flipoyo/protoTw"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-18T14:06:50+00:00"
+remote_commit = "7c5cc7c506bdca35028b5359fa350d041867c0d5"
+observed_at = "2026-12-18T14:06:50+00:00"
