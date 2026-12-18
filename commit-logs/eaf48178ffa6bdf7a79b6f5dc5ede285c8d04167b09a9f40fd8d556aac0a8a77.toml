@@ -1,0 +1,9 @@
+[[commit]]
+entry = 74
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "c617b9b39ee226481ebf705e0dd8b32bc4ffe538"
+message = "adminSys-0.6.6 write DevPlanTicket roadmap-readability: plan RoadmapReadability 1-8 ORX rewrites TowardsHTBS by Operating Space, the past moved to TowardsHTBS_Log\nRequests roadmap-numbering-and-view to MetaDevSpace and roadmap-form to .ticketing, point 7 of 0-6 asks DEV1 to fold SynthcasePocOnHtb1 into SynthcaseSplitTwin\nToolchain work 0-6 and 0-7 moved from DEV1 to DEV2, roadmap roles and history updated, short ticket closed"
+authored_at = "2026-12-18T21:33:54+01:00"

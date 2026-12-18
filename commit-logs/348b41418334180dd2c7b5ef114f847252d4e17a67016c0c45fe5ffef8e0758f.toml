@@ -7,3 +7,13 @@ branch = "adminSys_HT-BETA"
 sha = "7887c0db059ccb96c7d71c275add472b8f67c28d"
 message = "adminSys-0.6.6 write DevPlanTicket cawaqs-dependencies: plan CawaqsToolchain 1-7 DEV2, the build role on MOLO1 as the safety net of GD\nDependency tickets 0-6 synthcase-cawaqs-ht-beta for ht-synthcase-1 (cawaqs HT-BETA built by pixi) and 0-7 cawaqs-readme-toolchain for cawaqs\nRoadmap TowardsHTBS updated, open point 4 settled, Htb1Takeover D2 adds build on HTB1, short ticket closed"
 authored_at = "2026-12-18T21:06:51+01:00"
+
+[[published]]
+entry = 73
+repository = ".dev"
+sha = "7887c0db059ccb96c7d71c275add472b8f67c28d"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-18T20:15:26+00:00"
+remote_commit = "2d6580123ff7587c96dadb87f830c61b55c90ab1"
+observed_at = "2026-12-18T20:15:26+00:00"
