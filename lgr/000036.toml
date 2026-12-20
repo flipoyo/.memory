@@ -1,0 +1,24 @@
+[entry]
+seq = 36
+prev = "sha256:d9d31f9f7f3714f48b8853a3c87106634f65f0708f0ec7b25dd4fe4fdab1e4fd"
+recorded_at = "2026-12-20T19:37:25Z"
+command = "commit"
+argv = [
+    "commit",
+    "-m",
+    "MetaDevSpace-0.6.0 xos roadmap --list lists every roadmap of every planning branch, numbered, to choose from; no GOAL does the same; --show prints the roadmap itself\nREADME Read the roadmap and DevTickets README section 3 name them; one test added, pixi run test-xos passes",
+    "--all",
+]
+state_id = "state(a40f4d4c0e9eba706cf9dbe6041b4e1e2e5822b110101a28ae9a7687f61f3f94)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:af5d33d923368301956dd5c1238dab716ee83025f4f738bd7cc700bfd6183307"
+entry_hash = "sha256:64cf3c75c9d1017bb4b985a284ddaa94d9d685270b91f3d92c3176292bd52015"
+environment = "env(7b5bd8bfef09d596f6739317e16111bb7fdcbce2447127e15de96f599c2148cb)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
