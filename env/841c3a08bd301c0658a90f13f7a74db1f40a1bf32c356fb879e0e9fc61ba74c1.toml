@@ -1,0 +1,229 @@
+format_version = 1
+environment_root = ""
+credentials = [
+    { provider = "github", tool = "gh", available = false, authenticated = false },
+    { provider = "gitlab", tool = "glab", available = false, authenticated = false },
+]
+
+[machine]
+architecture = "x86_64"
+pixi_platform = "linux-64"
+os_name = "ubuntu"
+os_version = "24.04"
+libc_name = "glibc"
+libc_version = "2.39"
+kernel_release = "6.8.0-155-generic"
+
+[[tools]]
+name = "cgitsync"
+raw = "9.6.0"
+version = "9.6.0"
+
+[[tools]]
+name = "dvc"
+raw = "none"
+version = "none"
+
+[[tools]]
+name = "gh"
+raw = "none"
+version = "none"
+
+[[tools]]
+name = "git"
+raw = "git version 2.56.1"
+version = "2.56.1"
+
+[[tools]]
+name = "git-lfs"
+raw = "none"
+version = "none"
+
+[[tools]]
+name = "glab"
+raw = "none"
+version = "none"
+
+[[tools]]
+name = "pixi"
+raw = "pixi 0.66.0"
+version = "0.66.0"
+
+[[tools]]
+name = "python"
+raw = "3.13.18"
+version = "3.13.18"
+
+[[tools]]
+name = "ssh"
+raw = "OpenSSH_9.6p1 Ubuntu-3ubuntu13.20, OpenSSL 3.0.13 30 Jan 2024"
+version = "9.6"
+
+[[manifests]]
+repository = "root:ComplexGitSync"
+path = "ComplexGitSync/pixi.lock"
+digest = "sha256:161bd150895e86a577171cc31068b9f04e82fdcb7ec0f15c528def7cf9bb8a52"
+platforms = [
+    "linux-64",
+    "osx-arm64",
+    "win-64",
+]
+
+[[manifests]]
+repository = "root:ComplexGitSync"
+path = "ComplexGitSync/pixi.toml"
+digest = "sha256:29c034341861b72e3d4473a4898461ceb05374270a23fdaf5b0a0661dbedc1a6"
+platforms = []
+
+[[manifests]]
+repository = "root:ComplexGitSync"
+path = "ComplexGitSync/pyproject.toml"
+digest = "sha256:d98d8981b9d9653d9ce63e2cfc68806eb8c9ef825377a22e5bde6a581225019a"
+platforms = []
+
+[[manifests]]
+repository = "root:HydrologicalTwinAlphaSeries"
+path = "HydrologicalTwinAlphaSeries/pixi.lock"
+digest = "sha256:61d9271c48fa8f357761470a8bbc4494bf5e8baf92e20946f1509976224e92ae"
+platforms = [
+    "linux-64",
+]
+
+[[manifests]]
+repository = "root:HydrologicalTwinAlphaSeries"
+path = "HydrologicalTwinAlphaSeries/pixi.toml"
+digest = "sha256:8f3120c2be6dd78e6d297784280bee419c5b35da1f341c6371fbab487b17ecb1"
+platforms = []
+
+[[manifests]]
+repository = "root:HydrologicalTwinAlphaSeries"
+path = "HydrologicalTwinAlphaSeries/pyproject.toml"
+digest = "sha256:da99a9f481a9eb6358f325e3ecbb7dc84c06b7b81d93ccae78d634403491f6fa"
+platforms = []
+
+[[manifests]]
+repository = "root:HydrologicalTwinBetaSeries"
+path = "HydrologicalTwinBetaSeries/pixi.lock"
+digest = "sha256:7bcc231a1651862c2dc85b2b257953d9c09e6d36f3b6e9c35b9928ddcf71bbca"
+platforms = [
+    "linux-64",
+]
+
+[[manifests]]
+repository = "root:HydrologicalTwinBetaSeries"
+path = "HydrologicalTwinBetaSeries/pixi.toml"
+digest = "sha256:9bf3af3c99dfd93d8d072692357e4e8c0eb9ea0c9d8a1e7245d244c73f7bf94d"
+platforms = []
+
+[[manifests]]
+repository = "root:HydrologicalTwinBetaSeries"
+path = "HydrologicalTwinBetaSeries/pyproject.toml"
+digest = "sha256:dd334634edc131d197f16e863ead520d03f767c59f503b2a51d2b38f730cafe6"
+platforms = []
+
+[[manifests]]
+repository = "root:adminSys"
+path = "adminSys/pixi.lock"
+digest = "sha256:2161808f3e7633bba6167dcaa5af735286f56f814d0a7fa68c3299ac6e342825"
+platforms = [
+    "linux-64",
+    "osx-arm64",
+]
+
+[[manifests]]
+repository = "root:adminSys"
+path = "adminSys/pixi.toml"
+digest = "sha256:874d9f86b2e51befcedb1a75b63bc819649db30d57af99e406d76495018a4b83"
+platforms = []
+
+[[manifests]]
+repository = "root:adminSys"
+path = "adminSys/pyproject.toml"
+digest = "sha256:ae44827d64b50147ca5a579c016450ed506879644aee531bcc00a7a08d7c3298"
+platforms = []
+
+[[manifests]]
+repository = "root:atCGS"
+path = "atCGS/pixi.lock"
+digest = "sha256:7c4040a63d0ac060ddf4b1af6ce0419daebecedaee8e04cdad9ea8a1bba3a1a6"
+platforms = [
+    "linux-64",
+    "osx-arm64",
+    "win-64",
+]
+
+[[manifests]]
+repository = "root:atCGS"
+path = "atCGS/pixi.toml"
+digest = "sha256:9ee0b76d644fb8687aaa7b41bbd33c2cc844a9f6bd1212713ad04d27634c7b3a"
+platforms = []
+
+[[manifests]]
+repository = "root:atCGS"
+path = "atCGS/pyproject.toml"
+digest = "sha256:66031ae70322a3bf6784a34ccc4938f43f2229261b3834ab2be14cc77a5a4a85"
+platforms = []
+
+[[manifests]]
+repository = "root:cawaqs"
+path = "cawaqs/pixi.lock"
+digest = "sha256:80f2c77b22257db11aac89da45fc558bb9a269bdfff86e5ac5a1fff4f5905647"
+platforms = [
+    "linux-64",
+]
+
+[[manifests]]
+repository = "root:cawaqs"
+path = "cawaqs/pixi.toml"
+digest = "sha256:b27a17cc29789d5dbb46084dd1c685f5c309987407386ebb59c9a23c23d5f15f"
+platforms = []
+
+[[manifests]]
+repository = "root:cawaqsviz"
+path = "cawaqsviz/pixi.lock"
+digest = "sha256:2382416f9df813867a01d789c8f11632154d0c99e87459ff3f11a1c0a4b7d89a"
+platforms = [
+    "linux-64",
+]
+
+[[manifests]]
+repository = "root:cawaqsviz"
+path = "cawaqsviz/pixi.toml"
+digest = "sha256:a27989be72829050463f82039d9a744870425b24f3eb1f7c654fe7848b0234d3"
+platforms = []
+
+[[manifests]]
+repository = "root"
+path = "pixi.lock"
+digest = "sha256:fa511f734fb05cfcde8b27be1634c2fca3daf5e851910df65757217237ff995a"
+platforms = [
+    "linux-64",
+]
+
+[[manifests]]
+repository = "root"
+path = "pixi.toml"
+digest = "sha256:5bebd0b3d8ee0e844a804e269f51997ba8a0453b7a2f5e3a1a980f2ac1909b9d"
+platforms = []
+
+[[manifests]]
+repository = "root:sshKeyGen"
+path = "sshKeyGen/pixi.lock"
+digest = "sha256:3cbcaae5066f1b9567cf956be99cff5064c90e6135fac9278e1a1483ebecbf79"
+platforms = [
+    "linux-64",
+    "osx-arm64",
+    "win-64",
+]
+
+[[manifests]]
+repository = "root:sshKeyGen"
+path = "sshKeyGen/pixi.toml"
+digest = "sha256:a094e6951418da7abf925d921dd2bd5382764c7d11eece0a05def11bf4987407"
+platforms = []
+
+[[manifests]]
+repository = "root:sshKeyGen"
+path = "sshKeyGen/pyproject.toml"
+digest = "sha256:d2e37e3011a0116e9505b5ecf744a11e147057da8e28b64a9483514a68c7cd8f"
+platforms = []

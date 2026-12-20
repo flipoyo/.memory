@@ -7,3 +7,13 @@ branch = "MetaDevSpace_HT-BETA"
 sha = "1c5d8dedd47889eb1b2a4ac865c8cb03d6770daa"
 message = "MetaDevSpace-0.4.0 short ticket xos-commit: one command to commit and push every repository a MetaDevSpace change touched, members and xos worktrees included"
 authored_at = "2026-12-18T15:30:12+01:00"
+
+[[published]]
+entry = 15
+repository = ".dev"
+sha = "1c5d8dedd47889eb1b2a4ac865c8cb03d6770daa"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/MetaDevSpace_HT-BETA"
+at = "2026-12-20T15:59:21+00:00"
+remote_commit = "7a040d47bd7fe1798a8bdcfe293a5ddf91d3acbf"
+observed_at = "2026-12-20T15:59:21+00:00"

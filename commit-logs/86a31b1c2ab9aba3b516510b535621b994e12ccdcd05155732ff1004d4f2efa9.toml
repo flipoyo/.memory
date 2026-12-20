@@ -1,0 +1,39 @@
+[[commit]]
+entry = 18
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "MetaDevSpace_HT-BETA"
+sha = "4a6084c229bf475b6bb72d8d5354554c420f95e8"
+message = "MetaDevSpace-0.5.0 xos commit OSp -m MSG commits every repository one Operating Space holds in the tree, root and mounts through cgitsync, members and .xos worktrees with git, after tree_integrity and a message check\nxos status answers for the whole tree whether everything is committed and pushed; xos transfer --commit commits only its own paths; cawaqs mounted as a read-only member on HT-BETA, the four owner members no longer writable\nFirst test suite for xos in .dev/tests, pixi run test-xos"
+authored_at = "2026-12-20T17:32:07+01:00"
+
+[[commit]]
+entry = 18
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "MetaDevSpace_HT-BETA"
+sha = "34d027c96558c4839e758bddd1f0d716114ef58b"
+message = "MetaDevSpace-0.5.0 xos commit OSp -m MSG commits every repository one Operating Space holds in the tree, root and mounts through cgitsync, members and .xos worktrees with git, after tree_integrity and a message check\nxos status answers for the whole tree whether everything is committed and pushed; xos transfer --commit commits only its own paths; cawaqs mounted as a read-only member on HT-BETA, the four owner members no longer writable\nFirst test suite for xos in .dev/tests, pixi run test-xos"
+authored_at = "2026-12-20T17:32:07+01:00"
+
+[[commit]]
+entry = 18
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "MetaDevSpace_HT-BETA"
+sha = "8bdbdf8bc500cdf3ee7ba68b12f1ebe3fd54ce10"
+message = "MetaDevSpace-0.5.0 xos commit OSp -m MSG commits every repository one Operating Space holds in the tree, root and mounts through cgitsync, members and .xos worktrees with git, after tree_integrity and a message check\nxos status answers for the whole tree whether everything is committed and pushed; xos transfer --commit commits only its own paths; cawaqs mounted as a read-only member on HT-BETA, the four owner members no longer writable\nFirst test suite for xos in .dev/tests, pixi run test-xos"
+authored_at = "2026-12-20T17:32:07+01:00"
+
+[[commit]]
+entry = 18
+repository = "MetaDevSpace"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "e48be0bff7b3cc0f6466d6a8c7c87fa16e48ccc4"
+message = "MetaDevSpace-0.5.0 xos commit OSp -m MSG commits every repository one Operating Space holds in the tree, root and mounts through cgitsync, members and .xos worktrees with git, after tree_integrity and a message check\nxos status answers for the whole tree whether everything is committed and pushed; xos transfer --commit commits only its own paths; cawaqs mounted as a read-only member on HT-BETA, the four owner members no longer writable\nFirst test suite for xos in .dev/tests, pixi run test-xos"
+authored_at = "2026-12-20T17:32:07+01:00"

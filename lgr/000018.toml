@@ -1,0 +1,24 @@
+[entry]
+seq = 18
+prev = "sha256:2875cd78008055deefa9ff24da6ce33e2183476fde2c33d70a075a8153be72cb"
+recorded_at = "2026-12-20T16:32:07Z"
+command = "commit"
+argv = [
+    "commit",
+    "-m",
+    "MetaDevSpace-0.5.0 xos commit OSp -m MSG commits every repository one Operating Space holds in the tree, root and mounts through cgitsync, members and .xos worktrees with git, after tree_integrity and a message check\nxos status answers for the whole tree whether everything is committed and pushed; xos transfer --commit commits only its own paths; cawaqs mounted as a read-only member on HT-BETA, the four owner members no longer writable\nFirst test suite for xos in .dev/tests, pixi run test-xos",
+    "--all",
+]
+state_id = "state(86a31b1c2ab9aba3b516510b535621b994e12ccdcd05155732ff1004d4f2efa9)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:a575fca09904b6227839d4c270ff0687a0ed468b29e5ca159e1657af32917604"
+entry_hash = "sha256:52013cb6443d1ff20cfed79632048210ca8b2465f2710e8776ea2af9dd82a801"
+environment = "env(841c3a08bd301c0658a90f13f7a74db1f40a1bf32c356fb879e0e9fc61ba74c1)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

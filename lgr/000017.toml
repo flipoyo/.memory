@@ -1,0 +1,22 @@
+[entry]
+seq = 17
+prev = "sha256:142819790b7f3db25ae084ac73a8c898d4c54b001abbc44b384101a4e3eab811"
+recorded_at = "2026-12-20T16:29:53Z"
+command = "restart"
+argv = [
+    "pull",
+    ".config/protoTw.cgs",
+]
+state_id = "state(7489e23507625fbaa7d006714f01230509b33114158d4bd3eb35dd521e2ac4db)"
+state_dir = "state"
+outcome = "ok"
+commit_log = ""
+entry_hash = "sha256:2875cd78008055deefa9ff24da6ce33e2183476fde2c33d70a075a8153be72cb"
+environment = "env(841c3a08bd301c0658a90f13f7a74db1f40a1bf32c356fb879e0e9fc61ba74c1)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
