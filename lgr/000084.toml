@@ -1,0 +1,23 @@
+[entry]
+seq = 84
+prev = "sha256:ea64de455181b8942d08171c5ac30203255468c2f3f62dec418d83bc664a1086"
+recorded_at = "2026-12-20T18:12:43Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "adminSys-0.6.8 CawaqsToolchain: a twin builds with its own pixi toolchain, the build role stays the safety net of MOLO1 and HTB1 until GD\nAdditionalSpecs 8.13.2 and 8.13.5 and digest freeze the rule; README and Install-a-GATE say when build is needed; a test pins gcc, gfortran, make, bison, flex per family\nRan on the workstation only (533 tests); the MOLO1 plan, two applies and the five version checks are the owners to run, ticket stays open",
+]
+state_id = "state(6d2c2c538cce9442ac1d8bb2f0d1905b089b1018853429379a1618659f590985)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:0e48894bdf8f569bff94ece99555b9044f78cfa7ec3548d8015286148ce85167"
+entry_hash = "sha256:18af6f7ecf9e27b4432c3b54b972539b9cc49a79068ecd07045431192f6803bb"
+environment = "env(4012f11be4ff08fdeb5f16974cfa555c9f98a877e96b05e3df88b5ac41b2fde3)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
