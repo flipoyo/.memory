@@ -1,0 +1,19 @@
+[[commit]]
+entry = 13
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "cawaqs_HT-BETA"
+sha = "6ab7cd43a91d95d896c794d6a821a5e3caa0b7f5"
+message = "cawaqs-4.4.4\nREADME: Prerequisites name pixi.toml for the toolchain, no gcc number; parent-tree pixi build needs no system compiler\nRe-sync version copies to 4.4.4 with bump-version (README sentence, CITATION.cff)"
+authored_at = "2026-12-20T19:56:51+01:00"
+
+[[commit]]
+entry = 13
+repository = "cawaqs"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "95f4f1d0608d6fb39de6d12922a64f9ed67a74c2"
+message = "cawaqs-4.4.4\nREADME: Prerequisites name pixi.toml for the toolchain, no gcc number; parent-tree pixi build needs no system compiler\nRe-sync version copies to 4.4.4 with bump-version (README sentence, CITATION.cff)"
+authored_at = "2026-12-20T19:56:51+01:00"

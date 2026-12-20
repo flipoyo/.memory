@@ -1,0 +1,24 @@
+[entry]
+seq = 13
+prev = "sha256:56a367e5abc437fae10eed2a4c00ac5f237f2b41ef0994f329598eefcdc386c5"
+recorded_at = "2026-12-20T18:56:51Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "cawaqs-4.4.4\nREADME: Prerequisites name pixi.toml for the toolchain, no gcc number; parent-tree pixi build needs no system compiler\nRe-sync version copies to 4.4.4 with bump-version (README sentence, CITATION.cff)",
+    "--human",
+]
+state_id = "state(6779de80cfc3d173bd7e66901a6bab416272a5fd43e8ed19cfdb0bab23a41c7e)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:c93f3ba90574f5c5c56908ae80ba2d2de1b7dffcad56bebfdc1c26927f347481"
+entry_hash = "sha256:f69f087226de5c7449af20520a16a866a13a69c21025f6f983da403ce638ba06"
+environment = "env(331c6c573992a5a75f9e774f175a1f4a4b0611878c27a08d5a79df40fec558d2)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
