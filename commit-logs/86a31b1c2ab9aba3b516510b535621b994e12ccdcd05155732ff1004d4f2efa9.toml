@@ -37,3 +37,33 @@ branch = "HT-BETA"
 sha = "e48be0bff7b3cc0f6466d6a8c7c87fa16e48ccc4"
 message = "MetaDevSpace-0.5.0 xos commit OSp -m MSG commits every repository one Operating Space holds in the tree, root and mounts through cgitsync, members and .xos worktrees with git, after tree_integrity and a message check\nxos status answers for the whole tree whether everything is committed and pushed; xos transfer --commit commits only its own paths; cawaqs mounted as a read-only member on HT-BETA, the four owner members no longer writable\nFirst test suite for xos in .dev/tests, pixi run test-xos"
 authored_at = "2026-12-20T17:32:07+01:00"
+
+[[published]]
+entry = 19
+repository = ".localSpec"
+sha = "4a6084c229bf475b6bb72d8d5354554c420f95e8"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/MetaDevSpace_HT-BETA"
+at = "2026-12-20T16:34:14+00:00"
+remote_commit = "4a6084c229bf475b6bb72d8d5354554c420f95e8"
+observed_at = "2026-12-20T16:34:14+00:00"
+
+[[published]]
+entry = 19
+repository = ".dev"
+sha = "34d027c96558c4839e758bddd1f0d716114ef58b"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/MetaDevSpace_HT-BETA"
+at = "2026-12-20T16:34:14+00:00"
+remote_commit = "34d027c96558c4839e758bddd1f0d716114ef58b"
+observed_at = "2026-12-20T16:34:14+00:00"
+
+[[published]]
+entry = 19
+repository = ".claude"
+sha = "8bdbdf8bc500cdf3ee7ba68b12f1ebe3fd54ce10"
+remote = "github:flipoyo/.claude"
+ref = "refs/heads/MetaDevSpace_HT-BETA"
+at = "2026-12-20T16:34:14+00:00"
+remote_commit = "8bdbdf8bc500cdf3ee7ba68b12f1ebe3fd54ce10"
+observed_at = "2026-12-20T16:34:14+00:00"
