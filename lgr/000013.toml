@@ -1,0 +1,22 @@
+[entry]
+seq = 13
+prev = "sha256:31ea430da95d43bb6acbd0f0bee13c08cf981c85d0f6a5ad432e7fc1fd3ef3fe"
+recorded_at = "2026-12-20T15:46:38Z"
+command = "clone"
+argv = [
+    "bootstrap",
+    ".config/protoTw.cgs",
+]
+state_id = "state(9d6cd38863edb2bbd81ad7dcab62b8d4e90c38c5bb6602577a61495300ee351e)"
+state_dir = "state"
+outcome = "ok"
+commit_log = ""
+entry_hash = "sha256:7e71187b8302dd78b00240513514710685a1233c5ca00f316656502f1d51f2e3"
+environment = "env(d1ef9ba6b8e9c190e7781b98c1c91e8251adca6999b94452f01dfb5c515f2fc7)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
