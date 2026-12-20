@@ -1,0 +1,23 @@
+[entry]
+seq = 82
+prev = "sha256:8d42621506dcc584f9bf6240940a065e185808bd82285c296e9768918275e5a2"
+recorded_at = "2026-12-20T18:00:36Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "adminSys-0.6.7 Short ticket split-twin-hosts planned as SplitTwinHosts, DEV2 spec only for AdditionalSpecs 8.13.8, decisions D1 to D4 open\nPile 1 re-ranked by order of work: 1-1 CawaqsToolchain, 1-2 SplitTwinHosts, 1-3 Htb1Takeover, 1-4 HostAdminCheck, 1-5 PocCheck; bare 1-1 in prose now SynthcaseMolo1Cgs\nRoadmap Next up, section 3 and Log follow; tickets only, nothing run on a host",
+]
+state_id = "state(560c83efa2a5372c07289faf7e042d4952270b661e5c4c57a319c6f11a40b833)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:d402e1f59cdae5f362c6b34edb431b1277156b7dbd159e21a63edd93952900b3"
+entry_hash = "sha256:273972d4461253a7c76c65d8d513f88f4570b996ac413b2d901f2c3ed2dcf2d2"
+environment = "env(30e8b1202c1ba4f210911a5c30072ca584b939b1ea84e0b8d777054d066c84b7)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

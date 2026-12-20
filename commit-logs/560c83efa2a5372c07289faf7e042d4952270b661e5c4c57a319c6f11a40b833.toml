@@ -1,0 +1,9 @@
+[[commit]]
+entry = 82
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "5d0490f00f9846dd07b82281f06df266b4afe89c"
+message = "adminSys-0.6.7 Short ticket split-twin-hosts planned as SplitTwinHosts, DEV2 spec only for AdditionalSpecs 8.13.8, decisions D1 to D4 open\nPile 1 re-ranked by order of work: 1-1 CawaqsToolchain, 1-2 SplitTwinHosts, 1-3 Htb1Takeover, 1-4 HostAdminCheck, 1-5 PocCheck; bare 1-1 in prose now SynthcaseMolo1Cgs\nRoadmap Next up, section 3 and Log follow; tickets only, nothing run on a host"
+authored_at = "2026-12-20T19:00:36+01:00"
