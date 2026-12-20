@@ -7,3 +7,13 @@ branch = "MetaDevSpace_HT-BETA"
 sha = "254fcf5f5218570d8ea5ca95ef330bcabe450b1f"
 message = "MetaDevSpace-0.5.0 Plan RoadmapTransfers written from the short ticket adminSys-roadmap-updated, closed: nine requests of TowardsHTBS transferred in the roadmap order, its rows updated in adminSys\nA ranked list of the DevPlanTickets owed in each Operating Space; xos list to know MetaDevSpace and .ticketing; two decisions left for implement"
 authored_at = "2026-12-20T18:07:38+01:00"
+
+[[published]]
+entry = 23
+repository = ".dev"
+sha = "254fcf5f5218570d8ea5ca95ef330bcabe450b1f"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/MetaDevSpace_HT-BETA"
+at = "2026-12-20T17:08:00+00:00"
+remote_commit = "254fcf5f5218570d8ea5ca95ef330bcabe450b1f"
+observed_at = "2026-12-20T17:08:00+00:00"
