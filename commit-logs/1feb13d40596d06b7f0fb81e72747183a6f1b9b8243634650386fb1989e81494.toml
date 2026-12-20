@@ -7,3 +7,13 @@ branch = "cawaqs_HT-BETA"
 sha = "1538aafba6d14d08b3341e76e5459113f975cccc"
 message = "cawaqs-4.4.1 closing ad hoc DevPlanTicket"
 authored_at = "2026-12-08T22:54:01+01:00"
+
+[[published]]
+entry = 14
+repository = ".dev"
+sha = "1538aafba6d14d08b3341e76e5459113f975cccc"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/cawaqs_HT-BETA"
+at = "2026-12-20T18:58:17+00:00"
+remote_commit = "6ab7cd43a91d95d896c794d6a821a5e3caa0b7f5"
+observed_at = "2026-12-20T18:58:17+00:00"

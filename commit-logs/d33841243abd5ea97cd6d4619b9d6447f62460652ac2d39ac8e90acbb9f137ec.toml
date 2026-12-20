@@ -7,3 +7,13 @@ branch = "HT-BETA"
 sha = "391d36978a2e767ad1f093bda32d3106aca124f2"
 message = "cawaqs-4.4.2 pixi run whichcawaqs: tells which CaWaQS this root is (SemVer, root, binary built or not), script whichcawaqs.sh read from pixi.toml, replaces the cawaqs task whose cawaqs.sh the cawaqs* gitignore pattern removed\nNothing is run by it; patch bump 4.4.1 to 4.4.2 in every copy (pixi.toml, param_caw.h, Makefile, CITATION.cff, README)\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"
 authored_at = "2026-12-09T19:55:18+01:00"
+
+[[published]]
+entry = 14
+repository = "cawaqs"
+sha = "391d36978a2e767ad1f093bda32d3106aca124f2"
+remote = "gitlab:cawaqs/cawaqs"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-20T18:58:17+00:00"
+remote_commit = "95f4f1d0608d6fb39de6d12922a64f9ed67a74c2"
+observed_at = "2026-12-20T18:58:17+00:00"

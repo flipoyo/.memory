@@ -1,0 +1,24 @@
+[entry]
+seq = 16
+prev = "sha256:f1f151e12f1eed20f01a578be198eb6a55bc6052bdeb88dca965f3ad2465d900"
+recorded_at = "2026-12-20T19:04:58Z"
+command = "merge-into"
+argv = [
+    "merge",
+    "HT-BETA",
+    "--into",
+    "main",
+]
+state_id = "state(352078b1ae4d19f9a57febc5e43429d7cd386edf4b648bc02cad015442e34480)"
+state_dir = "state"
+outcome = "ok"
+commit_log = ""
+entry_hash = "sha256:b62f1f0ed9c88e287a97b99b03825b69b57180ca92d4441f38ffa16ade262b3e"
+environment = "env(331c6c573992a5a75f9e774f175a1f4a4b0611878c27a08d5a79df40fec558d2)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

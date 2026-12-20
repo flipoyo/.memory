@@ -17,3 +17,23 @@ branch = "HT-BETA"
 sha = "95f4f1d0608d6fb39de6d12922a64f9ed67a74c2"
 message = "cawaqs-4.4.4\nREADME: Prerequisites name pixi.toml for the toolchain, no gcc number; parent-tree pixi build needs no system compiler\nRe-sync version copies to 4.4.4 with bump-version (README sentence, CITATION.cff)"
 authored_at = "2026-12-20T19:56:51+01:00"
+
+[[published]]
+entry = 14
+repository = ".dev"
+sha = "6ab7cd43a91d95d896c794d6a821a5e3caa0b7f5"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/cawaqs_HT-BETA"
+at = "2026-12-20T18:58:17+00:00"
+remote_commit = "6ab7cd43a91d95d896c794d6a821a5e3caa0b7f5"
+observed_at = "2026-12-20T18:58:17+00:00"
+
+[[published]]
+entry = 14
+repository = "cawaqs"
+sha = "95f4f1d0608d6fb39de6d12922a64f9ed67a74c2"
+remote = "gitlab:cawaqs/cawaqs"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-20T18:58:17+00:00"
+remote_commit = "95f4f1d0608d6fb39de6d12922a64f9ed67a74c2"
+observed_at = "2026-12-20T18:58:17+00:00"
