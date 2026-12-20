@@ -1,0 +1,9 @@
+[[commit]]
+entry = 88
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "0ae954c94533932addd6be70b41b4e56e64d7f34"
+message = "adminSys-0.6.8 Roadmap TowardsHTBS: CawaqsReadmeToolchain done in cawaqs 4.4.4, sshKeyGen regrouped its plans, HostKeys replaces HostLevelKeys\nGitCryptGpg now waits for GenkeySecretHandling and HostKeys wave 1; Next up, graph, open points 3 and 24 and the Log follow\nTickets only, nothing run on a host"
+authored_at = "2026-12-20T20:10:50+01:00"

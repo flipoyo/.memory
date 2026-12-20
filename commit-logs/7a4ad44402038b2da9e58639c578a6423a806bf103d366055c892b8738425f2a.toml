@@ -7,3 +7,13 @@ branch = "adminSys_HT-BETA"
 sha = "09bd37287532f6e49c2bab65335169d3d7625c74"
 message = "adminSys-0.6.8 Roadmap TowardsHTBS cites each ticket as DPT or ST, Operating Space, role, name; section 2 gives the initials\nNext up, tables, gates, open points and graph labels follow; the note for 2026-12-21 and open point 21 use the labels\nTickets only, nothing run on a host"
 authored_at = "2026-12-20T20:01:55+01:00"
+
+[[published]]
+entry = 87
+repository = ".dev"
+sha = "09bd37287532f6e49c2bab65335169d3d7625c74"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-20T19:02:21+00:00"
+remote_commit = "09bd37287532f6e49c2bab65335169d3d7625c74"
+observed_at = "2026-12-20T19:02:21+00:00"
