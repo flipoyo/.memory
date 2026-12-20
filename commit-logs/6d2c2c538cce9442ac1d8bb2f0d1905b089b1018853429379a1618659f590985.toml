@@ -17,3 +17,23 @@ branch = "HT-BETA"
 sha = "1d9d177acd5d359d733a2c076a59108df13718d9"
 message = "adminSys-0.6.8 CawaqsToolchain: a twin builds with its own pixi toolchain, the build role stays the safety net of MOLO1 and HTB1 until GD\nAdditionalSpecs 8.13.2 and 8.13.5 and digest freeze the rule; README and Install-a-GATE say when build is needed; a test pins gcc, gfortran, make, bison, flex per family\nRan on the workstation only (533 tests); the MOLO1 plan, two applies and the five version checks are the owners to run, ticket stays open"
 authored_at = "2026-12-20T19:12:43+01:00"
+
+[[published]]
+entry = 85
+repository = ".localSpec"
+sha = "1e32d7f15b10c5d54d96625612a1765cf9429ce0"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-20T18:13:07+00:00"
+remote_commit = "1e32d7f15b10c5d54d96625612a1765cf9429ce0"
+observed_at = "2026-12-20T18:13:07+00:00"
+
+[[published]]
+entry = 85
+repository = "adminSys"
+sha = "1d9d177acd5d359d733a2c076a59108df13718d9"
+remote = "github:flipoyo/adminSys"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-20T18:13:07+00:00"
+remote_commit = "1d9d177acd5d359d733a2c076a59108df13718d9"
+observed_at = "2026-12-20T18:13:07+00:00"

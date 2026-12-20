@@ -1,0 +1,23 @@
+[entry]
+seq = 86
+prev = "sha256:133b65d077cdcef6c14025a4932e85cae163e6c3be68b2bf4aaabbf8d5165e84"
+recorded_at = "2026-12-20T19:01:55Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "adminSys-0.6.8 Roadmap TowardsHTBS cites each ticket as DPT or ST, Operating Space, role, name; section 2 gives the initials\nNext up, tables, gates, open points and graph labels follow; the note for 2026-12-21 and open point 21 use the labels\nTickets only, nothing run on a host",
+]
+state_id = "state(7a4ad44402038b2da9e58639c578a6423a806bf103d366055c892b8738425f2a)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:1d2a133df39bcce3d500fbaccc46b0944883a03ee4072b01688fba15442ebb48"
+entry_hash = "sha256:f87a989e7535ba8bcebaa5c17d42c2c9fe833555a5acae8c0bb5f7524f60de8a"
+environment = "env(4012f11be4ff08fdeb5f16974cfa555c9f98a877e96b05e3df88b5ac41b2fde3)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
