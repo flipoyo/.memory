@@ -1,0 +1,23 @@
+[entry]
+seq = 76
+prev = "sha256:a4f93bfe569ad0b3c97fc972a8832ee3f739becf62f1c3afa4a2e6437a2d0892"
+recorded_at = "2026-12-20T15:39:45Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "adminSys-0.6.7 Roadmap TowardsHTBS readable: section 3 by Operating Space, five kinds, one name per ticket, 7756 words cut to 3791, the past moved to TowardsHTBS_Log\nREADME of DevTickets names the kinds, the one-name rule and the Log; plan RoadmapReadability archived\nTickets and roadmap only, ran on the workstation, 449 of 454 old lines found verbatim and 5 headings replaced",
+]
+state_id = "state(ae6de4924da1440d77ab138bed761b72a26677931746da9c740316c237c4b76f)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:473599f718c0cd7f2cd2254a6c48d5b58f9099ae3e42908383f9491c0be5892c"
+entry_hash = "sha256:d2813c2fa1e8685c6e59468730f91a659a1193099427516fcd18d297237d339f"
+environment = "env(30e8b1202c1ba4f210911a5c30072ca584b939b1ea84e0b8d777054d066c84b7)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
