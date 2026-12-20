@@ -1,0 +1,23 @@
+[entry]
+seq = 78
+prev = "sha256:9fdbc13747794909d971adf4585674389a0bd78c44a0a5c7754506fe23e30b09"
+recorded_at = "2026-12-20T16:41:13Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "adminSys-0.6.7 Roadmap TowardsHTBS gets a Next up section at its head: one line per role, ORX and DEV1 to DEV4, saying what to do now, what comes then and what is not yet\nRead from sections 3, 4 and 7 as of 2026-12-20; folded into 0.6.7, no new version, CHANGELOG bullet added",
+]
+state_id = "state(fee3904fd55ac18bc9e67a03b27d384b930c37bedad1bc601d6208f60a3dbb8e)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:d59f3428d96bab9e3954f4db2ad4d1f9c26662aa1d36ac1da32c712edbb16bba"
+entry_hash = "sha256:f56427b83c45d5aec9b2a100965f6433b8e893cc5dbae2c910ddb3af213e7250"
+environment = "env(30e8b1202c1ba4f210911a5c30072ca584b939b1ea84e0b8d777054d066c84b7)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

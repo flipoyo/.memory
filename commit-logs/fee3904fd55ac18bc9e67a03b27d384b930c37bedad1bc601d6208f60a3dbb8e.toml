@@ -1,0 +1,19 @@
+[[commit]]
+entry = 78
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "9f7d5acad20ed8a4b31c15cdad9538c6585a160d"
+message = "adminSys-0.6.7 Roadmap TowardsHTBS gets a Next up section at its head: one line per role, ORX and DEV1 to DEV4, saying what to do now, what comes then and what is not yet\nRead from sections 3, 4 and 7 as of 2026-12-20; folded into 0.6.7, no new version, CHANGELOG bullet added"
+authored_at = "2026-12-20T17:41:13+01:00"
+
+[[commit]]
+entry = 78
+repository = "adminSys"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "ad9c7312be84243c1bf5bc8fff4417cb4c4f8cfa"
+message = "adminSys-0.6.7 Roadmap TowardsHTBS gets a Next up section at its head: one line per role, ORX and DEV1 to DEV4, saying what to do now, what comes then and what is not yet\nRead from sections 3, 4 and 7 as of 2026-12-20; folded into 0.6.7, no new version, CHANGELOG bullet added"
+authored_at = "2026-12-20T17:41:13+01:00"

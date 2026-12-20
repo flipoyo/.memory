@@ -7,3 +7,13 @@ branch = "adminSys_HT-BETA"
 sha = "50d3b7f1476d931afab0279a1ca5534b3c38c468"
 message = "adminSys-0.6.7 Roadmap TowardsHTBS readable: section 3 by Operating Space, five kinds, one name per ticket, 7756 words cut to 3791, the past moved to TowardsHTBS_Log\nREADME of DevTickets names the kinds, the one-name rule and the Log; plan RoadmapReadability archived\nTickets and roadmap only, ran on the workstation, 449 of 454 old lines found verbatim and 5 headings replaced"
 authored_at = "2026-12-20T16:39:45+01:00"
+
+[[published]]
+entry = 77
+repository = ".dev"
+sha = "50d3b7f1476d931afab0279a1ca5534b3c38c468"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-20T15:40:09+00:00"
+remote_commit = "50d3b7f1476d931afab0279a1ca5534b3c38c468"
+observed_at = "2026-12-20T15:40:09+00:00"
