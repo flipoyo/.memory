@@ -1,0 +1,9 @@
+[[commit]]
+entry = 54
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "f71d4b43e5d233caa03194affe0527f5b8807f0c"
+message = "sshKeyGen-1.4.0 write DevPlanTicket regroup the pile around DEV4: GenkeySecretHandling now 1-1 takes in WalletArchive, one sealed archive of the whole store; HostKeys 1-2 merges UkeyHostDeploy and HostLevelKeys and freezes the profile field\nGitIdentities now 1-3 and GitCryptGpg 2-1 build on them; four plans archived as dropped with deep copies; dependency ticket sshkeygen-dev4-regrouped for the adminSys roadmap"
+authored_at = "2026-12-20T19:34:54+01:00"

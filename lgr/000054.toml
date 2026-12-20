@@ -1,0 +1,23 @@
+[entry]
+seq = 54
+prev = "sha256:a09ed0a085c401ba00a6fc1179897033992b687ed618f7199f91256aba0dae38"
+recorded_at = "2026-12-20T18:34:54Z"
+command = "commit"
+argv = [
+    "commit",
+    "--private",
+    "sshKeyGen-1.4.0 write DevPlanTicket regroup the pile around DEV4: GenkeySecretHandling now 1-1 takes in WalletArchive, one sealed archive of the whole store; HostKeys 1-2 merges UkeyHostDeploy and HostLevelKeys and freezes the profile field\nGitIdentities now 1-3 and GitCryptGpg 2-1 build on them; four plans archived as dropped with deep copies; dependency ticket sshkeygen-dev4-regrouped for the adminSys roadmap",
+]
+state_id = "state(1dc9779cc992fd415ae3a1eb35a799eee6da50819ec92a07f17d6b5882d40575)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:887c8d3eafc6e9da2378c911aad198fa9d918d367b4da92ac45efae6b62b8b48"
+entry_hash = "sha256:08af53eb94ad342f876d8fc1ae4f4a9d15fd4ca02d038118b1b7e60e89270b51"
+environment = "env(4b1dc69e08c8e78ff769ce2fa6dd83a273f3d486103ab826f7f564ddf033a45d)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.55.0"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
