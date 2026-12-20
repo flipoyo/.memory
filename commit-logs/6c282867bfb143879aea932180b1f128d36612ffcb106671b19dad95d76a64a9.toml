@@ -1,0 +1,9 @@
+[[commit]]
+entry = 33
+repository = "MetaDevSpace"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "68cf7a9910aeda030f754595885c5d509a22d324"
+message = "MetaDevSpace-0.5.1 README gains Read the roadmap: how to see TowardsHTBS of adminSys from MetaDevSpace, in the terminal, the editor and the browser"
+authored_at = "2026-12-20T20:30:44+01:00"
