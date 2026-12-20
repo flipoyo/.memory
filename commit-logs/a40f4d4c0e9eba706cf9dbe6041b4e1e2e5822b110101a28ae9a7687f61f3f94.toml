@@ -17,3 +17,13 @@ branch = "HT-BETA"
 sha = "cc11e717711bfdf5fc1198c97802f03ef8f676ec"
 message = "MetaDevSpace-0.6.0 xos roadmap --list lists every roadmap of every planning branch, numbered, to choose from; no GOAL does the same; --show prints the roadmap itself\nREADME Read the roadmap and DevTickets README section 3 name them; one test added, pixi run test-xos passes"
 authored_at = "2026-12-20T20:37:25+01:00"
+
+[[published]]
+entry = 37
+repository = ".dev"
+sha = "277148bee6f472e845b8cbe1a93fc66a77a5fe8a"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/MetaDevSpace_HT-BETA"
+at = "2026-12-20T19:41:26+00:00"
+remote_commit = "277148bee6f472e845b8cbe1a93fc66a77a5fe8a"
+observed_at = "2026-12-20T19:41:26+00:00"
