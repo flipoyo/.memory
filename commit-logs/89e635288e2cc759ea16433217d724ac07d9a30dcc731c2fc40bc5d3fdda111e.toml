@@ -1,0 +1,9 @@
+[[commit]]
+entry = 90
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "812127ac8822e2b125dd06ee23415f50d61e35d7"
+message = "adminSys-0.6.8 Short tickets shortTicket-adminSys, tuto-groups-logins-acl and mapping-partitions-securite planned as AccessProfiles, DEV2, rank 1-1\nasys takes over the profiles as-orx, as-devx, as-usrx made by hand on MOLO1, host-wide, person lines refused, the twin ACLs and tw-connect; two TUTOS and a README in four asys verbs, D1 to D10 open\nPile 1 re-ranked 1-2 to 1-6, Htb1Takeover now waits for AccessProfiles, GateLevels to re-decide its per-twin derivation, roadmap and Log follow; tickets only, nothing run on a host"
+authored_at = "2026-12-22T11:56:30+01:00"
