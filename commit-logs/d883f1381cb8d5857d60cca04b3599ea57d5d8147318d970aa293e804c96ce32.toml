@@ -37,3 +37,43 @@ branch = "HT-BETA"
 sha = "7f75daa581af327346a85e9a0fdfdbf58c0bb34b"
 message = "sshKeyGen-2.0.1 GenkeySecretHandling: the archive file and its attachment are TS-uid.bck.ukey with no e-mail; the wallet holds one secure-note item per backup titled TS-email.bck.ukey, the only place the e-mail is written\nbck-up load and wallet pull take the newest backup of your e-mail, with --at to pick a moment and --item (replacing --attachment) to name one; a refusal lists every file no --email opens and the next command\nNew rule S15: no printed line pairs an e-mail with a uid, so identities show as main identity and identity N and the wallet line names no item; AdditionalSpecs 2.4 and the digest follow"
 authored_at = "2026-12-22T18:34:21+01:00"
+
+[[published]]
+entry = 61
+repository = ".localSpec"
+sha = "d51270d4f260355b90590f82703f61c82abfb1c7"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-22T17:35:26+00:00"
+remote_commit = "d51270d4f260355b90590f82703f61c82abfb1c7"
+observed_at = "2026-12-22T17:35:26+00:00"
+
+[[published]]
+entry = 61
+repository = ".dev"
+sha = "c16ca4fa4d46690488b1d580a89091e5e8876873"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-22T17:35:26+00:00"
+remote_commit = "c16ca4fa4d46690488b1d580a89091e5e8876873"
+observed_at = "2026-12-22T17:35:26+00:00"
+
+[[published]]
+entry = 61
+repository = ".claude"
+sha = "427b884dabfe45e8a6f1298c90cd6129cc0c7c4b"
+remote = "github:flipoyo/.claude"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-22T17:35:26+00:00"
+remote_commit = "427b884dabfe45e8a6f1298c90cd6129cc0c7c4b"
+observed_at = "2026-12-22T17:35:26+00:00"
+
+[[published]]
+entry = 61
+repository = "sshKeyGen"
+sha = "7f75daa581af327346a85e9a0fdfdbf58c0bb34b"
+remote = "github:flipoyo/sshKeyGen"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-22T17:35:26+00:00"
+remote_commit = "7f75daa581af327346a85e9a0fdfdbf58c0bb34b"
+observed_at = "2026-12-22T17:35:26+00:00"

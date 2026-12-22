@@ -1,0 +1,23 @@
+[entry]
+seq = 62
+prev = "sha256:f8e2a6c40f3ac37d0968f29a36e53d26e6085b6679fdfbd30f0d48a210ad9054"
+recorded_at = "2026-12-22T18:12:32Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "sshKeyGen-2.1.0 GenkeySecretHandling wave 2: crypt-add --from-wallet takes a git-crypt key from the wallet into the crypt store with no file; crypt-unlock relocks by itself (--remain) and crypt-run opens, runs a command and closes\nNew genkey identity list shows keys and crypt repositories by rank, never an e-mail beside a uid; rules S13 to S15, docs/secrets.md, card 05 and AdditionalSpecs 2.4 follow\nTicket archived; the real-bw round trip and the real crypt-add and crypt-run checks stay with the owner",
+]
+state_id = "state(27f2bda0e9f7b667e6f018923bf55b1e0a702d72ab9838afd8d0296bcc724123)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:2157a28a28c077899dec5d4ea37091cc8c0a7d93f60965d5ca0721120c065d91"
+entry_hash = "sha256:ad7fbdf52066084af77d0ce93ab303716f64647f27be4023c75bbfaa4d5eb813"
+environment = "env(9e514d8090cd13688d93115354452c1bdd28f35cc2a0cb2c6bcbc7dc9dd1a9af)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.55.0"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
