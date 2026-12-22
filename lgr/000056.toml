@@ -1,0 +1,23 @@
+[entry]
+seq = 56
+prev = "sha256:3e4fbc629e5ab3f328b019b605e8592b45701d1404815318f05587478fa597b2"
+recorded_at = "2026-12-22T15:57:19Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "sshKeyGen-2.0.0 GenkeySecretHandling wave 1: genkey bck-up create and load seal the whole store into one archive, kept in a file or the wallet; wallet push and pull are its short forms, and the snap bw works\nThe 1.4.0 two-attachment wallet layout is dropped (MAJOR), archive purpose gk/backup/v1, wallet push asks the master password, wallet pull needs --force to replace a differing file\nCard 03, AdditionalSpecs 2.4 and S12 to S14, digest; crypt-add --from-wallet, --remain, crypt-run and identity list come in the next release",
+]
+state_id = "state(3311dfdb7cfa52096569c001071ba805446d7d645d988531f0fb1c149a7713a7)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:0311926570ad30a6182e94f165098efd949de8b199a3c0459391b10b3635315c"
+entry_hash = "sha256:a255bb4c530a4232dbad8e17f483ace79654547254c81258b6434cdddd6b4027"
+environment = "env(33395c4505d7f7b15a1f93d395e7658c8323405da077715ac51c502d6350b9ae)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.55.0"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

@@ -27,3 +27,23 @@ branch = "HT-BETA"
 sha = "1b44e2943e9940890ec5175fa1456f3a5d6c5f92"
 message = "sshKeyGen-1.4.0 WalletConnector: genkey wallet push and pull copy the sealed files to one Bitwarden entry and back, through bw only\npush asks no password and runs only when asked; pull checks each file opens, keeps the old one as .bak, refuses a git work tree\nNew module wallet.py, card 03, README, AdditionalSpecs 2.4 and S12, digest"
 authored_at = "2026-12-18T15:22:56+01:00"
+
+[[published]]
+entry = 53
+repository = ".dev"
+sha = "8351c41b8a9ea8755cc4517fafdc5f51fab9e26d"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-18T17:21:05+00:00"
+remote_commit = "4fceea4decd21336ed9b2269319f737e54fefb8a"
+observed_at = "2026-12-18T17:21:05+00:00"
+
+[[published]]
+entry = 53
+repository = "sshKeyGen"
+sha = "1b44e2943e9940890ec5175fa1456f3a5d6c5f92"
+remote = "github:flipoyo/sshKeyGen"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-18T17:21:05+00:00"
+remote_commit = "40f4f2cc6a8476e18e5f83029c1bd4fb59b1f07b"
+observed_at = "2026-12-18T17:21:05+00:00"

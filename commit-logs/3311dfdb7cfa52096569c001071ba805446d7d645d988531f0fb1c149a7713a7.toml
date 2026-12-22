@@ -1,0 +1,39 @@
+[[commit]]
+entry = 56
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "f8a1daf97e49896cd9aba36163cf6ad9999acce0"
+message = "sshKeyGen-2.0.0 GenkeySecretHandling wave 1: genkey bck-up create and load seal the whole store into one archive, kept in a file or the wallet; wallet push and pull are its short forms, and the snap bw works\nThe 1.4.0 two-attachment wallet layout is dropped (MAJOR), archive purpose gk/backup/v1, wallet push asks the master password, wallet pull needs --force to replace a differing file\nCard 03, AdditionalSpecs 2.4 and S12 to S14, digest; crypt-add --from-wallet, --remain, crypt-run and identity list come in the next release"
+authored_at = "2026-12-22T16:57:13+01:00"
+
+[[commit]]
+entry = 56
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "dd7d747620a5a953f210b26c9f8d9695e17f2ca4"
+message = "sshKeyGen-2.0.0 GenkeySecretHandling wave 1: genkey bck-up create and load seal the whole store into one archive, kept in a file or the wallet; wallet push and pull are its short forms, and the snap bw works\nThe 1.4.0 two-attachment wallet layout is dropped (MAJOR), archive purpose gk/backup/v1, wallet push asks the master password, wallet pull needs --force to replace a differing file\nCard 03, AdditionalSpecs 2.4 and S12 to S14, digest; crypt-add --from-wallet, --remain, crypt-run and identity list come in the next release"
+authored_at = "2026-12-22T16:57:13+01:00"
+
+[[commit]]
+entry = 56
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "44c74551348e14513e63f1e9d76e99cef964b8b2"
+message = "sshKeyGen-2.0.0 GenkeySecretHandling wave 1: genkey bck-up create and load seal the whole store into one archive, kept in a file or the wallet; wallet push and pull are its short forms, and the snap bw works\nThe 1.4.0 two-attachment wallet layout is dropped (MAJOR), archive purpose gk/backup/v1, wallet push asks the master password, wallet pull needs --force to replace a differing file\nCard 03, AdditionalSpecs 2.4 and S12 to S14, digest; crypt-add --from-wallet, --remain, crypt-run and identity list come in the next release"
+authored_at = "2026-12-22T16:57:14+01:00"
+
+[[commit]]
+entry = 56
+repository = "sshKeyGen"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "a1448ef056ab08edb537e9cd5f5c198557c46dd6"
+message = "sshKeyGen-2.0.0 GenkeySecretHandling wave 1: genkey bck-up create and load seal the whole store into one archive, kept in a file or the wallet; wallet push and pull are its short forms, and the snap bw works\nThe 1.4.0 two-attachment wallet layout is dropped (MAJOR), archive purpose gk/backup/v1, wallet push asks the master password, wallet pull needs --force to replace a differing file\nCard 03, AdditionalSpecs 2.4 and S12 to S14, digest; crypt-add --from-wallet, --remain, crypt-run and identity list come in the next release"
+authored_at = "2026-12-22T16:57:14+01:00"
