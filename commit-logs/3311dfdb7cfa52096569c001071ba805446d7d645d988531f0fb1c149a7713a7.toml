@@ -37,3 +37,43 @@ branch = "HT-BETA"
 sha = "a1448ef056ab08edb537e9cd5f5c198557c46dd6"
 message = "sshKeyGen-2.0.0 GenkeySecretHandling wave 1: genkey bck-up create and load seal the whole store into one archive, kept in a file or the wallet; wallet push and pull are its short forms, and the snap bw works\nThe 1.4.0 two-attachment wallet layout is dropped (MAJOR), archive purpose gk/backup/v1, wallet push asks the master password, wallet pull needs --force to replace a differing file\nCard 03, AdditionalSpecs 2.4 and S12 to S14, digest; crypt-add --from-wallet, --remain, crypt-run and identity list come in the next release"
 authored_at = "2026-12-22T16:57:14+01:00"
+
+[[published]]
+entry = 57
+repository = ".localSpec"
+sha = "f8a1daf97e49896cd9aba36163cf6ad9999acce0"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-22T15:58:32+00:00"
+remote_commit = "f8a1daf97e49896cd9aba36163cf6ad9999acce0"
+observed_at = "2026-12-22T15:58:32+00:00"
+
+[[published]]
+entry = 57
+repository = ".dev"
+sha = "dd7d747620a5a953f210b26c9f8d9695e17f2ca4"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-22T15:58:32+00:00"
+remote_commit = "dd7d747620a5a953f210b26c9f8d9695e17f2ca4"
+observed_at = "2026-12-22T15:58:32+00:00"
+
+[[published]]
+entry = 57
+repository = ".claude"
+sha = "44c74551348e14513e63f1e9d76e99cef964b8b2"
+remote = "github:flipoyo/.claude"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-22T15:58:32+00:00"
+remote_commit = "44c74551348e14513e63f1e9d76e99cef964b8b2"
+observed_at = "2026-12-22T15:58:32+00:00"
+
+[[published]]
+entry = 57
+repository = "sshKeyGen"
+sha = "a1448ef056ab08edb537e9cd5f5c198557c46dd6"
+remote = "github:flipoyo/sshKeyGen"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-22T15:58:32+00:00"
+remote_commit = "a1448ef056ab08edb537e9cd5f5c198557c46dd6"
+observed_at = "2026-12-22T15:58:32+00:00"

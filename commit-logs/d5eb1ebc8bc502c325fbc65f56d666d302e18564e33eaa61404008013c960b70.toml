@@ -1,0 +1,19 @@
+[[commit]]
+entry = 58
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "ae04097f4723c5be31298921351976bfd9f76090"
+message = "sshKeyGen-2.0.1 GenkeySecretHandling: the archive file and its attachment are TS-uid.bck.ukey with no e-mail; the wallet holds one secure-note item per backup titled TS-email.bck.ukey, the only place the e-mail is written\nbck-up load and wallet pull take the newest backup of your e-mail, with --at to pick a moment and --item (replacing --attachment) to name one; bck-up create says which identity opens each file\nA file sealed under an e-mail you did not give is refused with every such file listed and the next command; refusal lists show at most 10 titles; AdditionalSpecs 2.4 and the digest follow"
+authored_at = "2026-12-22T18:16:51+01:00"
+
+[[commit]]
+entry = 58
+repository = "sshKeyGen"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "7c0c41de7cb698640bae5f5f29391162c542f2c4"
+message = "sshKeyGen-2.0.1 GenkeySecretHandling: the archive file and its attachment are TS-uid.bck.ukey with no e-mail; the wallet holds one secure-note item per backup titled TS-email.bck.ukey, the only place the e-mail is written\nbck-up load and wallet pull take the newest backup of your e-mail, with --at to pick a moment and --item (replacing --attachment) to name one; bck-up create says which identity opens each file\nA file sealed under an e-mail you did not give is refused with every such file listed and the next command; refusal lists show at most 10 titles; AdditionalSpecs 2.4 and the digest follow"
+authored_at = "2026-12-22T18:16:51+01:00"
