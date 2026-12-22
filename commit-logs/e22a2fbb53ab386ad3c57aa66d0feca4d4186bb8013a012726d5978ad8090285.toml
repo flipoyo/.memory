@@ -7,3 +7,13 @@ branch = "MetaDevSpace_HT-BETA"
 sha = "655e8cdb2c251029e6e6b8b2980dc00acbf14473"
 message = "MetaDevSpace-1.0.0 transfer ticket ht-synthcase-1-cgs-local-variables received from ComplexGitSync following roadmap TowardsHTBS: the recipe DATA in valid TOML for DEV1"
 authored_at = "2026-12-22T21:56:17+01:00"
+
+[[published]]
+entry = 46
+repository = ".dev"
+sha = "655e8cdb2c251029e6e6b8b2980dc00acbf14473"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/MetaDevSpace_HT-BETA"
+at = "2026-12-22T20:57:11+00:00"
+remote_commit = "655e8cdb2c251029e6e6b8b2980dc00acbf14473"
+observed_at = "2026-12-22T20:57:11+00:00"
