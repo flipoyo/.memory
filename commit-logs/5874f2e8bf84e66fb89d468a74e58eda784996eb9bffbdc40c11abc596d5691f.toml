@@ -1,0 +1,39 @@
+[[commit]]
+entry = 41
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "MetaDevSpace_HT-BETA"
+sha = "0827dea9cbebfed6cfb510cf618d66fa3f8cf209"
+message = "MetaDevSpace-1.0.0 ht-synthcase-1 mounted on its own HT-BETA as a member like the others, its old line 10-synthcase-poc-htb1 dropped; its tickets stay hosted\nMetaDevSpace.md, CLAUDE.md, digest, audit, dev guide, DevTickets README and the root README follow; branch adopt took the live branch into the snapshot\nMajor release by the Versioning table, a member changed branch; test-xos passes, cgitsync status errors=0"
+authored_at = "2026-12-22T14:25:13+01:00"
+
+[[commit]]
+entry = 41
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "MetaDevSpace_HT-BETA"
+sha = "e864e05a8797c75838f5620603f68d327024f692"
+message = "MetaDevSpace-1.0.0 ht-synthcase-1 mounted on its own HT-BETA as a member like the others, its old line 10-synthcase-poc-htb1 dropped; its tickets stay hosted\nMetaDevSpace.md, CLAUDE.md, digest, audit, dev guide, DevTickets README and the root README follow; branch adopt took the live branch into the snapshot\nMajor release by the Versioning table, a member changed branch; test-xos passes, cgitsync status errors=0"
+authored_at = "2026-12-22T14:25:13+01:00"
+
+[[commit]]
+entry = 41
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "MetaDevSpace_HT-BETA"
+sha = "d0b54d90b3bfd9f5374b91ca83e14591d944fb78"
+message = "MetaDevSpace-1.0.0 ht-synthcase-1 mounted on its own HT-BETA as a member like the others, its old line 10-synthcase-poc-htb1 dropped; its tickets stay hosted\nMetaDevSpace.md, CLAUDE.md, digest, audit, dev guide, DevTickets README and the root README follow; branch adopt took the live branch into the snapshot\nMajor release by the Versioning table, a member changed branch; test-xos passes, cgitsync status errors=0"
+authored_at = "2026-12-22T14:25:13+01:00"
+
+[[commit]]
+entry = 41
+repository = "MetaDevSpace"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "4f19403a98ce09fc1c0ae54195c56db5def01dcc"
+message = "MetaDevSpace-1.0.0 ht-synthcase-1 mounted on its own HT-BETA as a member like the others, its old line 10-synthcase-poc-htb1 dropped; its tickets stay hosted\nMetaDevSpace.md, CLAUDE.md, digest, audit, dev guide, DevTickets README and the root README follow; branch adopt took the live branch into the snapshot\nMajor release by the Versioning table, a member changed branch; test-xos passes, cgitsync status errors=0"
+authored_at = "2026-12-22T14:25:13+01:00"

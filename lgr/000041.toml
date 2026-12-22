@@ -1,0 +1,24 @@
+[entry]
+seq = 41
+prev = "sha256:11c79ead4bf0285c2e047a38eafba13d22d750207e3403a6eb83fcbe3605b12b"
+recorded_at = "2026-12-22T13:25:19Z"
+command = "commit"
+argv = [
+    "commit",
+    "-m",
+    "MetaDevSpace-1.0.0 ht-synthcase-1 mounted on its own HT-BETA as a member like the others, its old line 10-synthcase-poc-htb1 dropped; its tickets stay hosted\nMetaDevSpace.md, CLAUDE.md, digest, audit, dev guide, DevTickets README and the root README follow; branch adopt took the live branch into the snapshot\nMajor release by the Versioning table, a member changed branch; test-xos passes, cgitsync status errors=0",
+    "--all",
+]
+state_id = "state(5874f2e8bf84e66fb89d468a74e58eda784996eb9bffbdc40c11abc596d5691f)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:a73b4fbb2ab6c024891acf8050c95305259b5c3c5662d856443a04d11e71a1c4"
+entry_hash = "sha256:6436e3add4a0a0603111adedb8e2b307998a414309a54405ec0b962caff938a2"
+environment = "env(10b9884682bbc85a839110901b542809da4322ac043400161c30f16a4583e123)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
