@@ -7,3 +7,13 @@ branch = "MetaDevSpace_HT-BETA"
 sha = "5a697e6f040eb8f6af0b1cb81402b423ea2dade9"
 message = "MetaDevSpace-0.6.0 merge request x2 following roadmap TowardsHTBS: cgs-local-variables transferred to ComplexGitSync and genkey-profile-keys to sshKeyGen, both closed here"
 authored_at = "2026-12-22T14:19:35+01:00"
+
+[[published]]
+entry = 42
+repository = ".dev"
+sha = "5a697e6f040eb8f6af0b1cb81402b423ea2dade9"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/MetaDevSpace_HT-BETA"
+at = "2026-12-22T13:27:46+00:00"
+remote_commit = "e864e05a8797c75838f5620603f68d327024f692"
+observed_at = "2026-12-22T13:27:46+00:00"

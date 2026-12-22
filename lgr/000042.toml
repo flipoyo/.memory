@@ -1,0 +1,22 @@
+[entry]
+seq = 42
+prev = "sha256:6436e3add4a0a0603111adedb8e2b307998a414309a54405ec0b962caff938a2"
+recorded_at = "2026-12-22T13:28:18Z"
+command = "push"
+argv = [
+    "push",
+    "--all",
+]
+state_id = "state(1fe65dd1f6b3cf2dbae5a731e64ff6d8687b457d77d5a6a1e10c71a28c735498)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:0a3566dfdff7543f7e8f1877d1c3b1688082b480db2f40e8372435a4b8ce04c5"
+entry_hash = "sha256:78b4be158810662ab9cfeda04153538a8e18a32870c2b3c710b1c10650624b09"
+environment = "env(10b9884682bbc85a839110901b542809da4322ac043400161c30f16a4583e123)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
