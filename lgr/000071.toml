@@ -1,0 +1,23 @@
+[entry]
+seq = 71
+prev = "sha256:bd465524c8e541aca0990de2788d1f1d07040256cb0a6591db1f534c20efbb8a"
+recorded_at = "2026-12-22T20:40:15Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "sshKeyGen-2.4.0 GitCryptGpg: git-crypt in GPG mode with one sealed GPG key per repository in its own file; gpg-create, gpg-list, crypt-add-user, crypt-users, crypt-migrate and crypt-remove-user, which removes the user and rotates the key and says what it cannot revoke\ncrypt-unlock and crypt-run unlock by the GPG key; the file travels in the archive and the wallet; the where wallet list now includes the index file; card 07, docs, AdditionalSpecs 2.6 with S18 to S20 and the digest follow\nGitCryptGpg ticket archived with its deep copy and the first plan renamed to free the name",
+]
+state_id = "state(734e038ffeb9f4aecae3e99958902987da4c9b225a966a3cfe969e6585326aae)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:fa63613ac167dceabaaa2b931b74408da20f3ae7552e1cdee9955cf53560821c"
+entry_hash = "sha256:49b2697cefd3c8a9532f7e17c5398a8e27222769e0d418793bdac77a7e59bfc8"
+environment = "env(d8dcf53ecbbcbfc13afdbd377aa66a8aeedc88dd879d90fecc336bf63f3385c9)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.55.0"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

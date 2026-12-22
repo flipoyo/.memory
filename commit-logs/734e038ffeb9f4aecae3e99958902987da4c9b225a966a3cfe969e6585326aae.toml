@@ -1,0 +1,39 @@
+[[commit]]
+entry = 71
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "eb504dd4cf74c1498e9de3ec7cc8c330454b13e0"
+message = "sshKeyGen-2.4.0 GitCryptGpg: git-crypt in GPG mode with one sealed GPG key per repository in its own file; gpg-create, gpg-list, crypt-add-user, crypt-users, crypt-migrate and crypt-remove-user, which removes the user and rotates the key and says what it cannot revoke\ncrypt-unlock and crypt-run unlock by the GPG key; the file travels in the archive and the wallet; the where wallet list now includes the index file; card 07, docs, AdditionalSpecs 2.6 with S18 to S20 and the digest follow\nGitCryptGpg ticket archived with its deep copy and the first plan renamed to free the name"
+authored_at = "2026-12-22T21:40:09+01:00"
+
+[[commit]]
+entry = 71
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "20fd4ba447a3c5c415df66b418136bd1103328d2"
+message = "sshKeyGen-2.4.0 GitCryptGpg: git-crypt in GPG mode with one sealed GPG key per repository in its own file; gpg-create, gpg-list, crypt-add-user, crypt-users, crypt-migrate and crypt-remove-user, which removes the user and rotates the key and says what it cannot revoke\ncrypt-unlock and crypt-run unlock by the GPG key; the file travels in the archive and the wallet; the where wallet list now includes the index file; card 07, docs, AdditionalSpecs 2.6 with S18 to S20 and the digest follow\nGitCryptGpg ticket archived with its deep copy and the first plan renamed to free the name"
+authored_at = "2026-12-22T21:40:09+01:00"
+
+[[commit]]
+entry = 71
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "381c579cd3d3021f7eb81c1601984106452db6d0"
+message = "sshKeyGen-2.4.0 GitCryptGpg: git-crypt in GPG mode with one sealed GPG key per repository in its own file; gpg-create, gpg-list, crypt-add-user, crypt-users, crypt-migrate and crypt-remove-user, which removes the user and rotates the key and says what it cannot revoke\ncrypt-unlock and crypt-run unlock by the GPG key; the file travels in the archive and the wallet; the where wallet list now includes the index file; card 07, docs, AdditionalSpecs 2.6 with S18 to S20 and the digest follow\nGitCryptGpg ticket archived with its deep copy and the first plan renamed to free the name"
+authored_at = "2026-12-22T21:40:09+01:00"
+
+[[commit]]
+entry = 71
+repository = "sshKeyGen"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "3f12b1a16cb1ebbe8c60c05646df880a84f5888f"
+message = "sshKeyGen-2.4.0 GitCryptGpg: git-crypt in GPG mode with one sealed GPG key per repository in its own file; gpg-create, gpg-list, crypt-add-user, crypt-users, crypt-migrate and crypt-remove-user, which removes the user and rotates the key and says what it cannot revoke\ncrypt-unlock and crypt-run unlock by the GPG key; the file travels in the archive and the wallet; the where wallet list now includes the index file; card 07, docs, AdditionalSpecs 2.6 with S18 to S20 and the digest follow\nGitCryptGpg ticket archived with its deep copy and the first plan renamed to free the name"
+authored_at = "2026-12-22T21:40:10+01:00"

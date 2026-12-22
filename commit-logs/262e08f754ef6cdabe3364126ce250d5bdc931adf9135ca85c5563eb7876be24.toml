@@ -17,3 +17,23 @@ branch = "sshKeyGen_HT-BETA"
 sha = "1b28e0373c6f8f7053da52ac594dbe7889f2dbb6"
 message = "sshKeyGen-2.3.0 GitIdentities plan dropped and archived with its deep copy: sshKeyGen is agnostic of git identities, accounts, signing keys and tokens, so none of it is part of sshKeyGen\nTwo lines that pointed at it are corrected, in the audit and in AdditionalSpecs 2.4, and so is the unsent adminSys ticket\nNo source change, so no version bump"
 authored_at = "2026-12-22T20:52:12+01:00"
+
+[[published]]
+entry = 70
+repository = ".localSpec"
+sha = "ce9f89c4f89640583245db3036752d671b60e790"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-22T19:53:15+00:00"
+remote_commit = "ce9f89c4f89640583245db3036752d671b60e790"
+observed_at = "2026-12-22T19:53:15+00:00"
+
+[[published]]
+entry = 70
+repository = ".dev"
+sha = "1b28e0373c6f8f7053da52ac594dbe7889f2dbb6"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-22T19:53:15+00:00"
+remote_commit = "1b28e0373c6f8f7053da52ac594dbe7889f2dbb6"
+observed_at = "2026-12-22T19:53:15+00:00"
