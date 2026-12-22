@@ -1,0 +1,23 @@
+[entry]
+seq = 183
+prev = "sha256:0a08271304250a4924b5934af9c2d803677cfbc0632b3ecb0f2196377d05897e"
+recorded_at = "2026-12-22T18:48:49Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "cgitsync-9.7.0 LocalVariables: a .cgs declares local variables such as DATA and places a repository below one, each install gives them a value with the new mount command, NAME=PATH on bootstrap and initialise, or CGSDATA, so one recipe and one State serve every host\nThe recipe and the gts keep the DATA/ template as written, status and view-tree print place= beside it, a place outside CGSHOME is named and confirmed by initialise, release load and pull --force (--yes when not interactive), and the gts schema stays 1.5 with a tree that has no variable unchanged\nTutorial 09, the user guide and the API docs say so; ceilings of minimalist, release_command, client, installer, cgs_format, git_tree, registry and the cli init raised by the exact lines, released as a minor version",
+]
+state_id = "state(3b5f302a8e1947d3c95a2327eb21dc9a86cb67a2b0ae85e1524185c09c41e314)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:4a86d4b0f211927368b831a3b62e240be6104b44ef935f80b8c07486ed19dd09"
+entry_hash = "sha256:616784c6dea2c146003eafbe5e39144570b6c30365b6f9b94d8ef3995ffb58b5"
+environment = "env(e7f986ee4895c053f9e6ac2bc51a206ffbaf8845d5ad8d5569696d71ff9a3185)"
+
+[entry.toolchain]
+cgitsync = "9.7.0"
+dvc = "none"
+git = "git version 2.34.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

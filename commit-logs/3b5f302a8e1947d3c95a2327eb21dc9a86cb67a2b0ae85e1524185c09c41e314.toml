@@ -1,0 +1,39 @@
+[[commit]]
+entry = 183
+repository = "DocComplexGitSync"
+repo_id = "root:docs"
+scope = "project"
+branch = "ComplexGitSync_HT-BETA"
+sha = "cb875920100d03a3051b0eb30f2b236e5af2c985"
+message = "cgitsync-9.7.0 LocalVariables: a .cgs declares local variables such as DATA and places a repository below one, each install gives them a value with the new mount command, NAME=PATH on bootstrap and initialise, or CGSDATA, so one recipe and one State serve every host\nThe recipe and the gts keep the DATA/ template as written, status and view-tree print place= beside it, a place outside CGSHOME is named and confirmed by initialise, release load and pull --force (--yes when not interactive), and the gts schema stays 1.5 with a tree that has no variable unchanged\nTutorial 09, the user guide and the API docs say so; ceilings of minimalist, release_command, client, installer, cgs_format, git_tree, registry and the cli init raised by the exact lines, released as a minor version"
+authored_at = "2026-12-22T19:48:43+01:00"
+
+[[commit]]
+entry = 183
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "f190629408e07600634952abc1b3765200876c13"
+message = "cgitsync-9.7.0 LocalVariables: a .cgs declares local variables such as DATA and places a repository below one, each install gives them a value with the new mount command, NAME=PATH on bootstrap and initialise, or CGSDATA, so one recipe and one State serve every host\nThe recipe and the gts keep the DATA/ template as written, status and view-tree print place= beside it, a place outside CGSHOME is named and confirmed by initialise, release load and pull --force (--yes when not interactive), and the gts schema stays 1.5 with a tree that has no variable unchanged\nTutorial 09, the user guide and the API docs say so; ceilings of minimalist, release_command, client, installer, cgs_format, git_tree, registry and the cli init raised by the exact lines, released as a minor version"
+authored_at = "2026-12-22T19:48:43+01:00"
+
+[[commit]]
+entry = 183
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "ComplexGitSync_HT-BETA"
+sha = "474e9cdf87bcebe96bfbf81cb5d9807a49afa15f"
+message = "cgitsync-9.7.0 LocalVariables: a .cgs declares local variables such as DATA and places a repository below one, each install gives them a value with the new mount command, NAME=PATH on bootstrap and initialise, or CGSDATA, so one recipe and one State serve every host\nThe recipe and the gts keep the DATA/ template as written, status and view-tree print place= beside it, a place outside CGSHOME is named and confirmed by initialise, release load and pull --force (--yes when not interactive), and the gts schema stays 1.5 with a tree that has no variable unchanged\nTutorial 09, the user guide and the API docs say so; ceilings of minimalist, release_command, client, installer, cgs_format, git_tree, registry and the cli init raised by the exact lines, released as a minor version"
+authored_at = "2026-12-22T19:48:43+01:00"
+
+[[commit]]
+entry = 183
+repository = "ComplexGitSync"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "7ac4afb36a0bb726fccd52cefcae3ebdf3bc71ac"
+message = "cgitsync-9.7.0 LocalVariables: a .cgs declares local variables such as DATA and places a repository below one, each install gives them a value with the new mount command, NAME=PATH on bootstrap and initialise, or CGSDATA, so one recipe and one State serve every host\nThe recipe and the gts keep the DATA/ template as written, status and view-tree print place= beside it, a place outside CGSHOME is named and confirmed by initialise, release load and pull --force (--yes when not interactive), and the gts schema stays 1.5 with a tree that has no variable unchanged\nTutorial 09, the user guide and the API docs say so; ceilings of minimalist, release_command, client, installer, cgs_format, git_tree, registry and the cli init raised by the exact lines, released as a minor version"
+authored_at = "2026-12-22T19:48:43+01:00"
