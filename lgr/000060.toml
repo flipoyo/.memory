@@ -1,0 +1,23 @@
+[entry]
+seq = 60
+prev = "sha256:e1c14229a9a8d29c65152938f1a79f0729826a3c4952692152882e57901598eb"
+recorded_at = "2026-12-22T17:34:27Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "sshKeyGen-2.0.1 GenkeySecretHandling: the archive file and its attachment are TS-uid.bck.ukey with no e-mail; the wallet holds one secure-note item per backup titled TS-email.bck.ukey, the only place the e-mail is written\nbck-up load and wallet pull take the newest backup of your e-mail, with --at to pick a moment and --item (replacing --attachment) to name one; a refusal lists every file no --email opens and the next command\nNew rule S15: no printed line pairs an e-mail with a uid, so identities show as main identity and identity N and the wallet line names no item; AdditionalSpecs 2.4 and the digest follow",
+]
+state_id = "state(d883f1381cb8d5857d60cca04b3599ea57d5d8147318d970aa293e804c96ce32)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:9b0c06a6b0da802b241b58fe6947b2417414dec2c869d1948dbabafd4f553563"
+entry_hash = "sha256:86d14736f83d14691555e3acb2f432096f49a0c29ed72769f7801302a9b7e7fc"
+environment = "env(3a3f7409035879fce02e618c36421f69cf4c584a7b176770b7674451de91e6c2)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.55.0"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
