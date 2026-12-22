@@ -1,0 +1,29 @@
+[[commit]]
+entry = 67
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "85443453d21e6d33e27fda0dff55807a171de41d"
+message = "sshKeyGen-2.3.0 HostKeys wave 2: genkey create --server S --level NAME makes a key, alias and index record of its own for each label, any short word of lower case letters and digits that genkey gives no meaning\nWithout --level every name, block and message is unchanged; the label is refused before any write when misused; card 04 step, AdditionalSpecs 2.5 and the digest follow\nHostKeys ticket archived with its deep copy and the first plan renamed to free the name; GitCryptGpg now reads as ready"
+authored_at = "2026-12-22T20:37:33+01:00"
+
+[[commit]]
+entry = 67
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "012fbdad2add88bae8fb49c64b5f2cb6cc462209"
+message = "sshKeyGen-2.3.0 HostKeys wave 2: genkey create --server S --level NAME makes a key, alias and index record of its own for each label, any short word of lower case letters and digits that genkey gives no meaning\nWithout --level every name, block and message is unchanged; the label is refused before any write when misused; card 04 step, AdditionalSpecs 2.5 and the digest follow\nHostKeys ticket archived with its deep copy and the first plan renamed to free the name; GitCryptGpg now reads as ready"
+authored_at = "2026-12-22T20:37:33+01:00"
+
+[[commit]]
+entry = 67
+repository = "sshKeyGen"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "f5ed7fa7e2c8ba78894f4b48859a2e55cc7fbe68"
+message = "sshKeyGen-2.3.0 HostKeys wave 2: genkey create --server S --level NAME makes a key, alias and index record of its own for each label, any short word of lower case letters and digits that genkey gives no meaning\nWithout --level every name, block and message is unchanged; the label is refused before any write when misused; card 04 step, AdditionalSpecs 2.5 and the digest follow\nHostKeys ticket archived with its deep copy and the first plan renamed to free the name; GitCryptGpg now reads as ready"
+authored_at = "2026-12-22T20:37:33+01:00"
