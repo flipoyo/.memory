@@ -1,0 +1,19 @@
+[[commit]]
+entry = 69
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "ce9f89c4f89640583245db3036752d671b60e790"
+message = "sshKeyGen-2.3.0 GitIdentities plan dropped and archived with its deep copy: sshKeyGen is agnostic of git identities, accounts, signing keys and tokens, so none of it is part of sshKeyGen\nTwo lines that pointed at it are corrected, in the audit and in AdditionalSpecs 2.4, and so is the unsent adminSys ticket\nNo source change, so no version bump"
+authored_at = "2026-12-22T20:52:12+01:00"
+
+[[commit]]
+entry = 69
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "1b28e0373c6f8f7053da52ac594dbe7889f2dbb6"
+message = "sshKeyGen-2.3.0 GitIdentities plan dropped and archived with its deep copy: sshKeyGen is agnostic of git identities, accounts, signing keys and tokens, so none of it is part of sshKeyGen\nTwo lines that pointed at it are corrected, in the audit and in AdditionalSpecs 2.4, and so is the unsent adminSys ticket\nNo source change, so no version bump"
+authored_at = "2026-12-22T20:52:12+01:00"
