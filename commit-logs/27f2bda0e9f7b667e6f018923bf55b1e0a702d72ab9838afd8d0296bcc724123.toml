@@ -27,3 +27,33 @@ branch = "HT-BETA"
 sha = "31f5b5a545610a015741204b012b7525e5930365"
 message = "sshKeyGen-2.1.0 GenkeySecretHandling wave 2: crypt-add --from-wallet takes a git-crypt key from the wallet into the crypt store with no file; crypt-unlock relocks by itself (--remain) and crypt-run opens, runs a command and closes\nNew genkey identity list shows keys and crypt repositories by rank, never an e-mail beside a uid; rules S13 to S15, docs/secrets.md, card 05 and AdditionalSpecs 2.4 follow\nTicket archived; the real-bw round trip and the real crypt-add and crypt-run checks stay with the owner"
 authored_at = "2026-12-22T19:12:27+01:00"
+
+[[published]]
+entry = 64
+repository = ".localSpec"
+sha = "84bb5c214a8f0d610763d17a5f723cc9f4dc5029"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-22T18:27:25+00:00"
+remote_commit = "1d898c4e7293c726276ef5d549a76cbc7090b210"
+observed_at = "2026-12-22T18:27:25+00:00"
+
+[[published]]
+entry = 64
+repository = ".dev"
+sha = "37415f3b6ce6ec62f8343fc939f016caa756b7a3"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-22T18:27:25+00:00"
+remote_commit = "9fe03329eae6800bd6237c7a47cbf944fcc05011"
+observed_at = "2026-12-22T18:27:25+00:00"
+
+[[published]]
+entry = 64
+repository = "sshKeyGen"
+sha = "31f5b5a545610a015741204b012b7525e5930365"
+remote = "github:flipoyo/sshKeyGen"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-22T18:27:25+00:00"
+remote_commit = "65bd9c56cc699517ec083762df9dda8c53122554"
+observed_at = "2026-12-22T18:27:25+00:00"

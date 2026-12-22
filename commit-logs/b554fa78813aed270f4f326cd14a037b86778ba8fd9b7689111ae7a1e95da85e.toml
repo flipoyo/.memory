@@ -1,0 +1,39 @@
+[[commit]]
+entry = 65
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "7a8d59d8244a331ed3ef8af56c27c5bb5013db32"
+message = "sshKeyGen-2.2.0 HostKeys wave 1: a sealed index of each key Host block, genkey deploy and adopt rebuild a host keys and its part of the ssh config, bck-up load and wallet pull take --deploy\nOne key now has one name; new blocks go into genkey marked part of the ssh config and blocks outside it are never touched; the archive, where and identity list know the index file\nAdditionalSpecs 2.5 with rules S16 and S17, card 03 step, digest and CHANGELOG; the label option comes in wave 2"
+authored_at = "2026-12-22T20:19:33+01:00"
+
+[[commit]]
+entry = 65
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "2c68644952a2e9b3edff7d3bc348778f0f445e93"
+message = "sshKeyGen-2.2.0 HostKeys wave 1: a sealed index of each key Host block, genkey deploy and adopt rebuild a host keys and its part of the ssh config, bck-up load and wallet pull take --deploy\nOne key now has one name; new blocks go into genkey marked part of the ssh config and blocks outside it are never touched; the archive, where and identity list know the index file\nAdditionalSpecs 2.5 with rules S16 and S17, card 03 step, digest and CHANGELOG; the label option comes in wave 2"
+authored_at = "2026-12-22T20:19:33+01:00"
+
+[[commit]]
+entry = 65
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "d3ba87dc21c56ca8c9bff7681356315670f17247"
+message = "sshKeyGen-2.2.0 HostKeys wave 1: a sealed index of each key Host block, genkey deploy and adopt rebuild a host keys and its part of the ssh config, bck-up load and wallet pull take --deploy\nOne key now has one name; new blocks go into genkey marked part of the ssh config and blocks outside it are never touched; the archive, where and identity list know the index file\nAdditionalSpecs 2.5 with rules S16 and S17, card 03 step, digest and CHANGELOG; the label option comes in wave 2"
+authored_at = "2026-12-22T20:19:33+01:00"
+
+[[commit]]
+entry = 65
+repository = "sshKeyGen"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "75b9056cbbf4a37dafc8ea0c0857e4f6202756b0"
+message = "sshKeyGen-2.2.0 HostKeys wave 1: a sealed index of each key Host block, genkey deploy and adopt rebuild a host keys and its part of the ssh config, bck-up load and wallet pull take --deploy\nOne key now has one name; new blocks go into genkey marked part of the ssh config and blocks outside it are never touched; the archive, where and identity list know the index file\nAdditionalSpecs 2.5 with rules S16 and S17, card 03 step, digest and CHANGELOG; the label option comes in wave 2"
+authored_at = "2026-12-22T20:19:33+01:00"
