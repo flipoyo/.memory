@@ -1,0 +1,23 @@
+[entry]
+seq = 92
+prev = "sha256:3bc95f3e5fb073393939ed050efe08443b00b532bdb1b4679f14f06cc61d37f7"
+recorded_at = "2026-12-22T12:06:37Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "adminSys-0.7.0 AccessProfiles: host-wide profiles as-orx, as-devx and as-usrx in [host], [[person]] refused, as- names reserved, TreeAcl and File, tw-connect installed by asys\nVerbs users, system, rebuild and twin-ready; README opens with the four commands, new TUTOS Groups-logins-ACL and Host-security-levels, docs 02 and 06 follow\nRan on the workstation only, on fakes (650 tests); nothing run through asys on a host, closure on MOLO1 is the owners, ticket stays open",
+]
+state_id = "state(aa2bcfa67f2b378f8f5b12f4b25ced8ba21e898b795f7574990988c94e1a35b2)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:68d5f1f5b12ea10ee129edcf98049041dd6f941505b4ebef02eee67d7ac30fcf"
+entry_hash = "sha256:08e8df5a3078b5ad10068c70a46d7f1116e1599c9091be55a88572d3ff1d714e"
+environment = "env(768e49ed1e9492320cb30bfaff533eb2f1e715ef5e0b01206f77ccd5d7fb8473)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

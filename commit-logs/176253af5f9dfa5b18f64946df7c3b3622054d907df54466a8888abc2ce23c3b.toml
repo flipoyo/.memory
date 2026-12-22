@@ -7,3 +7,13 @@ branch = "adminSys_HT-BETA"
 sha = "0ae954c94533932addd6be70b41b4e56e64d7f34"
 message = "adminSys-0.6.8 Roadmap TowardsHTBS: CawaqsReadmeToolchain done in cawaqs 4.4.4, sshKeyGen regrouped its plans, HostKeys replaces HostLevelKeys\nGitCryptGpg now waits for GenkeySecretHandling and HostKeys wave 1; Next up, graph, open points 3 and 24 and the Log follow\nTickets only, nothing run on a host"
 authored_at = "2026-12-20T20:10:50+01:00"
+
+[[published]]
+entry = 91
+repository = ".dev"
+sha = "0ae954c94533932addd6be70b41b4e56e64d7f34"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-22T10:57:41+00:00"
+remote_commit = "812127ac8822e2b125dd06ee23415f50d61e35d7"
+observed_at = "2026-12-22T10:57:41+00:00"

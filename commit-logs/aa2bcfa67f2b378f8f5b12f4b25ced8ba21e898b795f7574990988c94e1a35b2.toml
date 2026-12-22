@@ -1,0 +1,29 @@
+[[commit]]
+entry = 92
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "f726fb3933053fc4c85dd731c5a041807bc9f3a6"
+message = "adminSys-0.7.0 AccessProfiles: host-wide profiles as-orx, as-devx and as-usrx in [host], [[person]] refused, as- names reserved, TreeAcl and File, tw-connect installed by asys\nVerbs users, system, rebuild and twin-ready; README opens with the four commands, new TUTOS Groups-logins-ACL and Host-security-levels, docs 02 and 06 follow\nRan on the workstation only, on fakes (650 tests); nothing run through asys on a host, closure on MOLO1 is the owners, ticket stays open"
+authored_at = "2026-12-22T13:06:31+01:00"
+
+[[commit]]
+entry = 92
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "3199fc824fd2afb235743a3320e105a972e8ade9"
+message = "adminSys-0.7.0 AccessProfiles: host-wide profiles as-orx, as-devx and as-usrx in [host], [[person]] refused, as- names reserved, TreeAcl and File, tw-connect installed by asys\nVerbs users, system, rebuild and twin-ready; README opens with the four commands, new TUTOS Groups-logins-ACL and Host-security-levels, docs 02 and 06 follow\nRan on the workstation only, on fakes (650 tests); nothing run through asys on a host, closure on MOLO1 is the owners, ticket stays open"
+authored_at = "2026-12-22T13:06:31+01:00"
+
+[[commit]]
+entry = 92
+repository = "adminSys"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "3620df34235de2d6cf03450fd23ccfa7628de1fa"
+message = "adminSys-0.7.0 AccessProfiles: host-wide profiles as-orx, as-devx and as-usrx in [host], [[person]] refused, as- names reserved, TreeAcl and File, tw-connect installed by asys\nVerbs users, system, rebuild and twin-ready; README opens with the four commands, new TUTOS Groups-logins-ACL and Host-security-levels, docs 02 and 06 follow\nRan on the workstation only, on fakes (650 tests); nothing run through asys on a host, closure on MOLO1 is the owners, ticket stays open"
+authored_at = "2026-12-22T13:06:31+01:00"
