@@ -1,0 +1,24 @@
+[entry]
+seq = 53
+prev = "sha256:ea57fa60f91820aa110c1167a6213790d428438f693d4cb21fd2ac594cd1d140"
+recorded_at = "2026-12-23T14:46:11Z"
+command = "commit"
+argv = [
+    "commit",
+    "-m",
+    "MetaDevSpace-1.0.0 merge request poc-twin: transferred to HydrologicalTwinBetaSeries and closed here",
+    "--all",
+]
+state_id = "state(d883e40f5774e5c108ab2ed11773f1297ce057e1863e5462b410f4e5e8e5490d)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:b82b23285cdeadb9a72e30c2fb3f82bc24cbe0b30123a9e112b09480cd464619"
+entry_hash = "sha256:984e0685a74fe06dedfd5dc3ef7acd360e938e4df84fc19921edd1cc2025d4c8"
+environment = "env(dc4eaef03c4ebca9ca0b38de3a5217c3235abd07585d0f7281eba3afa07f024a)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
