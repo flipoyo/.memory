@@ -7,3 +7,13 @@ branch = "MetaDevSpace_HT-BETA"
 sha = "6832d522fe952e1b2345148941d0de2f82cd2813"
 message = "MetaDevSpace-1.0.0 merge request genkey-temp-keys following roadmap TowardsHTBS: transferred to sshKeyGen and closed here"
 authored_at = "2026-12-23T10:12:10+01:00"
+
+[[published]]
+entry = 50
+repository = ".dev"
+sha = "6832d522fe952e1b2345148941d0de2f82cd2813"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/MetaDevSpace_HT-BETA"
+at = "2026-12-23T09:13:05+00:00"
+remote_commit = "6832d522fe952e1b2345148941d0de2f82cd2813"
+observed_at = "2026-12-23T09:13:05+00:00"

@@ -1,0 +1,24 @@
+[entry]
+seq = 51
+prev = "sha256:9511e0fc82fb8a610d638289812d742b2bef0624bfafc6776730d69b593d53dd"
+recorded_at = "2026-12-23T14:24:09Z"
+command = "commit"
+argv = [
+    "commit",
+    "-m",
+    "MetaDevSpace-1.0.0 request poc-twin to HydrologicalTwinBetaSeries: pixi run htbs tw-connect NAME, the TWX POC on MOLO1 with synthcase, with the owner answers of 2026-12-23\nThe short ticket poc-twin moved unchanged into the request; it supersedes TwinCli in HTBS; tickets only",
+    "--all",
+]
+state_id = "state(23c4ad4ef36a6a1b01544e598011b2e80f31d8fbb3b4377557955ee3c508fb9c)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:f9d83b1951c4757d597793753d6be242992333d542435fffba4a710af49e34fd"
+entry_hash = "sha256:8c8ed2a99156b56ad48990f8aa8182d54852676ff438463e29bc9a6753687d16"
+environment = "env(dc4eaef03c4ebca9ca0b38de3a5217c3235abd07585d0f7281eba3afa07f024a)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

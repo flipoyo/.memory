@@ -1,0 +1,9 @@
+[[commit]]
+entry = 51
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "MetaDevSpace_HT-BETA"
+sha = "98902f1f463ecc5ad1732579471ca1fc45b40706"
+message = "MetaDevSpace-1.0.0 request poc-twin to HydrologicalTwinBetaSeries: pixi run htbs tw-connect NAME, the TWX POC on MOLO1 with synthcase, with the owner answers of 2026-12-23\nThe short ticket poc-twin moved unchanged into the request; it supersedes TwinCli in HTBS; tickets only"
+authored_at = "2026-12-23T15:24:03+01:00"
