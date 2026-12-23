@@ -1,0 +1,39 @@
+[[commit]]
+entry = 75
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "cca17c561b075c491fa003236842ed25228e731f"
+message = "sshKeyGen-2.5.0 TempKeys: genkey temp create, list, revoke, expire and agent make ssh keys that end, one per name and repository, served by one ssh-agent per name for a lifetime\nrevoke and expire take a key out of its agent before its files go and say the public key stays registered at the provider; no built-in owner; every command has a dry run that prints plain bash\nCard 08, docs, AdditionalSpecs 2.7 with S21 to S24 and the digest follow; ticket archived with its deep copy"
+authored_at = "2026-12-23T11:00:17+01:00"
+
+[[commit]]
+entry = 75
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "de7d01876bff279aa5102e8931e17d27cd1dbf20"
+message = "sshKeyGen-2.5.0 TempKeys: genkey temp create, list, revoke, expire and agent make ssh keys that end, one per name and repository, served by one ssh-agent per name for a lifetime\nrevoke and expire take a key out of its agent before its files go and say the public key stays registered at the provider; no built-in owner; every command has a dry run that prints plain bash\nCard 08, docs, AdditionalSpecs 2.7 with S21 to S24 and the digest follow; ticket archived with its deep copy"
+authored_at = "2026-12-23T11:00:17+01:00"
+
+[[commit]]
+entry = 75
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "8f5d4c9439fc97f428c24d7055ef874abcd3cc0d"
+message = "sshKeyGen-2.5.0 TempKeys: genkey temp create, list, revoke, expire and agent make ssh keys that end, one per name and repository, served by one ssh-agent per name for a lifetime\nrevoke and expire take a key out of its agent before its files go and say the public key stays registered at the provider; no built-in owner; every command has a dry run that prints plain bash\nCard 08, docs, AdditionalSpecs 2.7 with S21 to S24 and the digest follow; ticket archived with its deep copy"
+authored_at = "2026-12-23T11:00:17+01:00"
+
+[[commit]]
+entry = 75
+repository = "sshKeyGen"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "93b232df377c55981dd043370f71e88b2b021198"
+message = "sshKeyGen-2.5.0 TempKeys: genkey temp create, list, revoke, expire and agent make ssh keys that end, one per name and repository, served by one ssh-agent per name for a lifetime\nrevoke and expire take a key out of its agent before its files go and say the public key stays registered at the provider; no built-in owner; every command has a dry run that prints plain bash\nCard 08, docs, AdditionalSpecs 2.7 with S21 to S24 and the digest follow; ticket archived with its deep copy"
+authored_at = "2026-12-23T11:00:17+01:00"

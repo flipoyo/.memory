@@ -37,3 +37,43 @@ branch = "HT-BETA"
 sha = "3f12b1a16cb1ebbe8c60c05646df880a84f5888f"
 message = "sshKeyGen-2.4.0 GitCryptGpg: git-crypt in GPG mode with one sealed GPG key per repository in its own file; gpg-create, gpg-list, crypt-add-user, crypt-users, crypt-migrate and crypt-remove-user, which removes the user and rotates the key and says what it cannot revoke\ncrypt-unlock and crypt-run unlock by the GPG key; the file travels in the archive and the wallet; the where wallet list now includes the index file; card 07, docs, AdditionalSpecs 2.6 with S18 to S20 and the digest follow\nGitCryptGpg ticket archived with its deep copy and the first plan renamed to free the name"
 authored_at = "2026-12-22T21:40:10+01:00"
+
+[[published]]
+entry = 72
+repository = ".localSpec"
+sha = "eb504dd4cf74c1498e9de3ec7cc8c330454b13e0"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-22T20:41:15+00:00"
+remote_commit = "eb504dd4cf74c1498e9de3ec7cc8c330454b13e0"
+observed_at = "2026-12-22T20:41:15+00:00"
+
+[[published]]
+entry = 72
+repository = ".dev"
+sha = "20fd4ba447a3c5c415df66b418136bd1103328d2"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-22T20:41:15+00:00"
+remote_commit = "20fd4ba447a3c5c415df66b418136bd1103328d2"
+observed_at = "2026-12-22T20:41:15+00:00"
+
+[[published]]
+entry = 72
+repository = ".claude"
+sha = "381c579cd3d3021f7eb81c1601984106452db6d0"
+remote = "github:flipoyo/.claude"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-22T20:41:15+00:00"
+remote_commit = "381c579cd3d3021f7eb81c1601984106452db6d0"
+observed_at = "2026-12-22T20:41:15+00:00"
+
+[[published]]
+entry = 72
+repository = "sshKeyGen"
+sha = "3f12b1a16cb1ebbe8c60c05646df880a84f5888f"
+remote = "github:flipoyo/sshKeyGen"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-22T20:41:15+00:00"
+remote_commit = "3f12b1a16cb1ebbe8c60c05646df880a84f5888f"
+observed_at = "2026-12-22T20:41:15+00:00"

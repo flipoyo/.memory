@@ -1,0 +1,23 @@
+[entry]
+seq = 75
+prev = "sha256:69c5b1ed077df656ee35a4e36f7679c572eb9a73f180ea4c0cc5a3be23bd61f6"
+recorded_at = "2026-12-23T10:00:22Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "sshKeyGen-2.5.0 TempKeys: genkey temp create, list, revoke, expire and agent make ssh keys that end, one per name and repository, served by one ssh-agent per name for a lifetime\nrevoke and expire take a key out of its agent before its files go and say the public key stays registered at the provider; no built-in owner; every command has a dry run that prints plain bash\nCard 08, docs, AdditionalSpecs 2.7 with S21 to S24 and the digest follow; ticket archived with its deep copy",
+]
+state_id = "state(ef8356071d9ec3e5e584bc640c6e6f781672bd037085e5916498ec46352e66be)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:e6c332ec1531b83f3711ecd01252de06ac59b7656109a0bc42584840d6e2647a"
+entry_hash = "sha256:9c1445772256af8a298dc0619191e62db4f4f8e931a0786fb86bbc774f2e86e8"
+environment = "env(afd4a2b16a1784aadcbd39199cb34adc85eb953de64b0bfeb2d45b23220e1b2d)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.55.0"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
