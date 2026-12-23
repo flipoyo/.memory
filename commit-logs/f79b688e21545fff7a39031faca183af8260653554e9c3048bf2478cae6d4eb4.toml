@@ -1,0 +1,39 @@
+[[commit]]
+entry = 79
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "fcefd7c763afbd20eedbc649f80c878f4822953c"
+message = "sshKeyGen-2.7.0 TempGpgKeys: genkey temp create --kind gpg, temp unlock and temp run make and use a temporary GPG key per name and repository; an ended key still opens a repository until crypt-remove-user rotates it\nlist has a KIND column; AdditionalSpecs 2.9 with S26 to S28, the digest, card 09 and docs follow; ticket archived with its deep copy"
+authored_at = "2026-12-23T16:18:14+01:00"
+
+[[commit]]
+entry = 79
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "38ea0819da5aa0bcc45375b4262c827ea99f782e"
+message = "sshKeyGen-2.7.0 TempGpgKeys: genkey temp create --kind gpg, temp unlock and temp run make and use a temporary GPG key per name and repository; an ended key still opens a repository until crypt-remove-user rotates it\nlist has a KIND column; AdditionalSpecs 2.9 with S26 to S28, the digest, card 09 and docs follow; ticket archived with its deep copy"
+authored_at = "2026-12-23T16:18:14+01:00"
+
+[[commit]]
+entry = 79
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "8db268638a7c20ef1e5d283c42b6f8992f1edcad"
+message = "sshKeyGen-2.7.0 TempGpgKeys: genkey temp create --kind gpg, temp unlock and temp run make and use a temporary GPG key per name and repository; an ended key still opens a repository until crypt-remove-user rotates it\nlist has a KIND column; AdditionalSpecs 2.9 with S26 to S28, the digest, card 09 and docs follow; ticket archived with its deep copy"
+authored_at = "2026-12-23T16:18:14+01:00"
+
+[[commit]]
+entry = 79
+repository = "sshKeyGen"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "41b15051b61d77e0084134482394ac4c81500cb8"
+message = "sshKeyGen-2.7.0 TempGpgKeys: genkey temp create --kind gpg, temp unlock and temp run make and use a temporary GPG key per name and repository; an ended key still opens a repository until crypt-remove-user rotates it\nlist has a KIND column; AdditionalSpecs 2.9 with S26 to S28, the digest, card 09 and docs follow; ticket archived with its deep copy"
+authored_at = "2026-12-23T16:18:14+01:00"

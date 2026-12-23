@@ -37,3 +37,43 @@ branch = "HT-BETA"
 sha = "80abf62deb79f9aa4cc2cf8645eb1be0a32d0670"
 message = "sshKeyGen-2.6.0 FinalCleanup: local-memory-clean-up keeps a leftover backup archive unless named with --archive-in-wallet and opened by the master password, and erases it then; the tmpfs fallback reads a typed git-crypt flag\nWallet names are imported directly, the word identity is defined in the specs and docs, AdditionalSpecs 2.8 with S25 and the digest follow\nFinalCleanup ticket archived with its deep copy"
 authored_at = "2026-12-23T14:35:30+01:00"
+
+[[published]]
+entry = 78
+repository = ".localSpec"
+sha = "b51c77339107aac68b4b4672bd6394c52ddcb870"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-23T13:36:35+00:00"
+remote_commit = "b51c77339107aac68b4b4672bd6394c52ddcb870"
+observed_at = "2026-12-23T13:36:35+00:00"
+
+[[published]]
+entry = 78
+repository = ".dev"
+sha = "72686ae1dfcd61383d443056a56a7a2040f24931"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-23T13:36:35+00:00"
+remote_commit = "72686ae1dfcd61383d443056a56a7a2040f24931"
+observed_at = "2026-12-23T13:36:35+00:00"
+
+[[published]]
+entry = 78
+repository = ".claude"
+sha = "f22406235bb070100790123bcbec59911bc6d776"
+remote = "github:flipoyo/.claude"
+ref = "refs/heads/sshKeyGen_HT-BETA"
+at = "2026-12-23T13:36:35+00:00"
+remote_commit = "f22406235bb070100790123bcbec59911bc6d776"
+observed_at = "2026-12-23T13:36:35+00:00"
+
+[[published]]
+entry = 78
+repository = "sshKeyGen"
+sha = "80abf62deb79f9aa4cc2cf8645eb1be0a32d0670"
+remote = "github:flipoyo/sshKeyGen"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-23T13:36:35+00:00"
+remote_commit = "80abf62deb79f9aa4cc2cf8645eb1be0a32d0670"
+observed_at = "2026-12-23T13:36:35+00:00"

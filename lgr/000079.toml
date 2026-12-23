@@ -1,0 +1,23 @@
+[entry]
+seq = 79
+prev = "sha256:5adc0788a4abcbef3ee436d9c1ee29c000cb5110108450804a6b0415d01cce28"
+recorded_at = "2026-12-23T15:18:20Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "sshKeyGen-2.7.0 TempGpgKeys: genkey temp create --kind gpg, temp unlock and temp run make and use a temporary GPG key per name and repository; an ended key still opens a repository until crypt-remove-user rotates it\nlist has a KIND column; AdditionalSpecs 2.9 with S26 to S28, the digest, card 09 and docs follow; ticket archived with its deep copy",
+]
+state_id = "state(f79b688e21545fff7a39031faca183af8260653554e9c3048bf2478cae6d4eb4)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:478bbab6ea69d2374e2ea1a7c23e2616983ff96b4e166d88aefe73242d26d861"
+entry_hash = "sha256:dd365b7e159f71126c6b9a4355781bacc8feef7f0190d231746aa753b9563564"
+environment = "env(1d2262d7f5107000b05103b500b75b3b918a3eaed484514ae078fabd46b05b8a)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.55.0"
+git-lfs = "none"
+pixi = "pixi 0.65.0"
