@@ -1,0 +1,23 @@
+[entry]
+seq = 77
+prev = "sha256:cd6da4f76f769cb28075afc7b646b66714658e8c4a42b331f07f5018ab51e839"
+recorded_at = "2026-12-23T13:35:35Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "sshKeyGen-2.6.0 FinalCleanup: local-memory-clean-up keeps a leftover backup archive unless named with --archive-in-wallet and opened by the master password, and erases it then; the tmpfs fallback reads a typed git-crypt flag\nWallet names are imported directly, the word identity is defined in the specs and docs, AdditionalSpecs 2.8 with S25 and the digest follow\nFinalCleanup ticket archived with its deep copy",
+]
+state_id = "state(a4240876b53b2e1e9863d16673bbaa1a4a3be79e5ec7f8d08c384f39a6dbf93d)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:9169cac4b1c433f0bceb482ba173c694e1dfee9a544f3de6b57b16d3424f5025"
+entry_hash = "sha256:0018e878034fc7000a43cb82bbfa88a20b306e2cc604e32178daefaf05966628"
+environment = "env(0dee11aa973a7c8e3dbdc114f5dd0f97885958f18e794a5806d6abba94215308)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.55.0"
+git-lfs = "none"
+pixi = "pixi 0.65.0"

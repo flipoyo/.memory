@@ -1,0 +1,39 @@
+[[commit]]
+entry = 77
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "b51c77339107aac68b4b4672bd6394c52ddcb870"
+message = "sshKeyGen-2.6.0 FinalCleanup: local-memory-clean-up keeps a leftover backup archive unless named with --archive-in-wallet and opened by the master password, and erases it then; the tmpfs fallback reads a typed git-crypt flag\nWallet names are imported directly, the word identity is defined in the specs and docs, AdditionalSpecs 2.8 with S25 and the digest follow\nFinalCleanup ticket archived with its deep copy"
+authored_at = "2026-12-23T14:35:30+01:00"
+
+[[commit]]
+entry = 77
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "72686ae1dfcd61383d443056a56a7a2040f24931"
+message = "sshKeyGen-2.6.0 FinalCleanup: local-memory-clean-up keeps a leftover backup archive unless named with --archive-in-wallet and opened by the master password, and erases it then; the tmpfs fallback reads a typed git-crypt flag\nWallet names are imported directly, the word identity is defined in the specs and docs, AdditionalSpecs 2.8 with S25 and the digest follow\nFinalCleanup ticket archived with its deep copy"
+authored_at = "2026-12-23T14:35:30+01:00"
+
+[[commit]]
+entry = 77
+repository = ".claude"
+repo_id = "root:.agent/.local/.claude"
+scope = "private"
+branch = "sshKeyGen_HT-BETA"
+sha = "f22406235bb070100790123bcbec59911bc6d776"
+message = "sshKeyGen-2.6.0 FinalCleanup: local-memory-clean-up keeps a leftover backup archive unless named with --archive-in-wallet and opened by the master password, and erases it then; the tmpfs fallback reads a typed git-crypt flag\nWallet names are imported directly, the word identity is defined in the specs and docs, AdditionalSpecs 2.8 with S25 and the digest follow\nFinalCleanup ticket archived with its deep copy"
+authored_at = "2026-12-23T14:35:30+01:00"
+
+[[commit]]
+entry = 77
+repository = "sshKeyGen"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "80abf62deb79f9aa4cc2cf8645eb1be0a32d0670"
+message = "sshKeyGen-2.6.0 FinalCleanup: local-memory-clean-up keeps a leftover backup archive unless named with --archive-in-wallet and opened by the master password, and erases it then; the tmpfs fallback reads a typed git-crypt flag\nWallet names are imported directly, the word identity is defined in the specs and docs, AdditionalSpecs 2.8 with S25 and the digest follow\nFinalCleanup ticket archived with its deep copy"
+authored_at = "2026-12-23T14:35:30+01:00"
