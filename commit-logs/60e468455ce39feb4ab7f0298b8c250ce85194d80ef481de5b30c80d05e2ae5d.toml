@@ -1,0 +1,29 @@
+[[commit]]
+entry = 99
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "7cbd9236ee68b16c3e30cd2c667fdac1bcdb3f09"
+message = "adminSys-0.8.0 GateServe: a GATE serves tw-connect NAME, with asys register, unregister and sshd AllowGroups\ntw-serve and its sudo rules are removed, tw-connect is installed on a serving GATE only\nRan on an Ubuntu workstation only, on fakes and in the sandbox, never with htbs or on a real host"
+authored_at = "2026-12-24T06:25:57+01:00"
+
+[[commit]]
+entry = 99
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "716341160d99cae3ffa73cdb5a9214ab0cc78424"
+message = "adminSys-0.8.0 GateServe: a GATE serves tw-connect NAME, with asys register, unregister and sshd AllowGroups\ntw-serve and its sudo rules are removed, tw-connect is installed on a serving GATE only\nRan on an Ubuntu workstation only, on fakes and in the sandbox, never with htbs or on a real host"
+authored_at = "2026-12-24T06:25:57+01:00"
+
+[[commit]]
+entry = 99
+repository = "adminSys"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "7afe0f5f1e7c5096937b8b22afc28c7dfe4f795c"
+message = "adminSys-0.8.0 GateServe: a GATE serves tw-connect NAME, with asys register, unregister and sshd AllowGroups\ntw-serve and its sudo rules are removed, tw-connect is installed on a serving GATE only\nRan on an Ubuntu workstation only, on fakes and in the sandbox, never with htbs or on a real host"
+authored_at = "2026-12-24T06:25:57+01:00"

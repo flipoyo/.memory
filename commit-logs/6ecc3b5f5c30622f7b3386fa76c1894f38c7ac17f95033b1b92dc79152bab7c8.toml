@@ -27,3 +27,33 @@ branch = "HT-BETA"
 sha = "715116c2f009ea3e877a4058d4b3f827653576b8"
 message = "adminSys-0.7.1 Twin .cgs closed to all but its account, twin-ready reads ACLs on Ubuntu, tw-serve finds pixi on RHEL, new sandbox tests of the real apply\nAccessProfiles dropped with no run on MOLO1, its closure moves to Htb1Takeover\nRan on an Ubuntu workstation only, on fakes and in the sandbox (722 tests), nothing run on a real host"
 authored_at = "2026-12-24T04:37:41+01:00"
+
+[[published]]
+entry = 98
+repository = ".localSpec"
+sha = "a08b7ad8d5045a4d24d420fdab859e839352c666"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-24T03:38:13+00:00"
+remote_commit = "a08b7ad8d5045a4d24d420fdab859e839352c666"
+observed_at = "2026-12-24T03:38:13+00:00"
+
+[[published]]
+entry = 98
+repository = ".dev"
+sha = "b6d2cf820660be20e6d0e86cb8acbfb13604b295"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/adminSys_HT-BETA"
+at = "2026-12-24T03:38:13+00:00"
+remote_commit = "b6d2cf820660be20e6d0e86cb8acbfb13604b295"
+observed_at = "2026-12-24T03:38:13+00:00"
+
+[[published]]
+entry = 98
+repository = "adminSys"
+sha = "715116c2f009ea3e877a4058d4b3f827653576b8"
+remote = "github:flipoyo/adminSys"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-24T03:38:13+00:00"
+remote_commit = "715116c2f009ea3e877a4058d4b3f827653576b8"
+observed_at = "2026-12-24T03:38:13+00:00"

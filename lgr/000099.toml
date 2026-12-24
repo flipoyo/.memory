@@ -1,0 +1,23 @@
+[entry]
+seq = 99
+prev = "sha256:1689720ebe71ebcd1bcd4ca44bebcc203603f544aad9e80fd22c140a947f582d"
+recorded_at = "2026-12-24T05:25:57Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "adminSys-0.8.0 GateServe: a GATE serves tw-connect NAME, with asys register, unregister and sshd AllowGroups\ntw-serve and its sudo rules are removed, tw-connect is installed on a serving GATE only\nRan on an Ubuntu workstation only, on fakes and in the sandbox, never with htbs or on a real host",
+]
+state_id = "state(60e468455ce39feb4ab7f0298b8c250ce85194d80ef481de5b30c80d05e2ae5d)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:6187e9d7f0f7eba70f2804a1021c70e264141e7da83b04786a83202d460e1b39"
+entry_hash = "sha256:a031a6043362147d324d4f75116eee69aa6e5cc5de0cd5311b683b5cde51792f"
+environment = "env(1fab7a00345a6c0c8d10c6725ade3c7778abfe1e22214c6211ff919626eaddac)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
