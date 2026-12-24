@@ -17,3 +17,13 @@ branch = "HT-BETA"
 sha = "e96f71de815f97b1b6f4a85d7fd80ccc588eb0fb"
 message = "HydrologicalTwinBetaSeries-0.3.0 CLAUDE.md and AGENT.md are now linked at the root of the project, so a coding agent loads the project rules from the start of a session"
 authored_at = "2026-12-10T00:11:05+01:00"
+
+[[published]]
+entry = 19
+repository = "HydrologicalTwinBetaSeries"
+sha = "e96f71de815f97b1b6f4a85d7fd80ccc588eb0fb"
+remote = "github:flipoyo/HydrologicalTwinBetaSeries"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-24T03:21:36+00:00"
+remote_commit = "a9d7b0b9d5913faad0e2506c44cf4cda0183be0a"
+observed_at = "2026-12-24T03:21:36+00:00"

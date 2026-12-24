@@ -27,3 +27,33 @@ branch = "HT-BETA"
 sha = "a9d7b0b9d5913faad0e2506c44cf4cda0183be0a"
 message = "HydrologicalTwinBetaSeries-0.7.1 htbs tw-connect no longer runs ssh-copy-id: a GATE takes no password, so an unknown key prints the request for ORX at once\nThe tutorial has no password step and the docs say htbs asks the GATE as your own login\nA ticket for adminSys says that docs/tw-connect.md changed"
 authored_at = "2026-12-24T04:20:51+01:00"
+
+[[published]]
+entry = 19
+repository = ".localSpec"
+sha = "d920e22b0ce6407abcd63a4e745010a232a03325"
+remote = "github:flipoyo/.localSpec"
+ref = "refs/heads/HydrologicalTwinBetaSeries_HT-BETA"
+at = "2026-12-24T03:21:36+00:00"
+remote_commit = "d920e22b0ce6407abcd63a4e745010a232a03325"
+observed_at = "2026-12-24T03:21:36+00:00"
+
+[[published]]
+entry = 19
+repository = ".dev"
+sha = "3191180e36f628d936917acb7b5efcf48fe568a9"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/HydrologicalTwinBetaSeries_HT-BETA"
+at = "2026-12-24T03:21:36+00:00"
+remote_commit = "3191180e36f628d936917acb7b5efcf48fe568a9"
+observed_at = "2026-12-24T03:21:36+00:00"
+
+[[published]]
+entry = 19
+repository = "HydrologicalTwinBetaSeries"
+sha = "a9d7b0b9d5913faad0e2506c44cf4cda0183be0a"
+remote = "github:flipoyo/HydrologicalTwinBetaSeries"
+ref = "refs/heads/HT-BETA"
+at = "2026-12-24T03:21:36+00:00"
+remote_commit = "a9d7b0b9d5913faad0e2506c44cf4cda0183be0a"
+observed_at = "2026-12-24T03:21:36+00:00"

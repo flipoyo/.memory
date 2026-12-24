@@ -1,0 +1,9 @@
+[[commit]]
+entry = 20
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "HydrologicalTwinBetaSeries_HT-BETA"
+sha = "6691abdfe89f460bc88c92d9edba5575577b12b6"
+message = "HydrologicalTwinBetaSeries-0.7.1 htbs tw-connect no longer runs ssh-copy-id, so an unknown key prints the request for ORX at once\nTwConnect is archived on the owner order, and its real run on MOLO1 was dropped and never run\nA ticket for adminSys says that docs/tw-connect.md changed and that milestone M1 has not happened"
+authored_at = "2026-12-24T04:30:01+01:00"
