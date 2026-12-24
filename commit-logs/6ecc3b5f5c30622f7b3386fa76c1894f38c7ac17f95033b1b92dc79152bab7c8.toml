@@ -1,0 +1,29 @@
+[[commit]]
+entry = 97
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "a08b7ad8d5045a4d24d420fdab859e839352c666"
+message = "adminSys-0.7.1 Twin .cgs closed to all but its account, twin-ready reads ACLs on Ubuntu, tw-serve finds pixi on RHEL, new sandbox tests of the real apply\nAccessProfiles dropped with no run on MOLO1, its closure moves to Htb1Takeover\nRan on an Ubuntu workstation only, on fakes and in the sandbox (722 tests), nothing run on a real host"
+authored_at = "2026-12-24T04:37:41+01:00"
+
+[[commit]]
+entry = 97
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "adminSys_HT-BETA"
+sha = "b6d2cf820660be20e6d0e86cb8acbfb13604b295"
+message = "adminSys-0.7.1 Twin .cgs closed to all but its account, twin-ready reads ACLs on Ubuntu, tw-serve finds pixi on RHEL, new sandbox tests of the real apply\nAccessProfiles dropped with no run on MOLO1, its closure moves to Htb1Takeover\nRan on an Ubuntu workstation only, on fakes and in the sandbox (722 tests), nothing run on a real host"
+authored_at = "2026-12-24T04:37:41+01:00"
+
+[[commit]]
+entry = 97
+repository = "adminSys"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "715116c2f009ea3e877a4058d4b3f827653576b8"
+message = "adminSys-0.7.1 Twin .cgs closed to all but its account, twin-ready reads ACLs on Ubuntu, tw-serve finds pixi on RHEL, new sandbox tests of the real apply\nAccessProfiles dropped with no run on MOLO1, its closure moves to Htb1Takeover\nRan on an Ubuntu workstation only, on fakes and in the sandbox (722 tests), nothing run on a real host"
+authored_at = "2026-12-24T04:37:41+01:00"

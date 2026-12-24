@@ -1,0 +1,23 @@
+[entry]
+seq = 97
+prev = "sha256:40279d34982bafea987a24165f829ab653ab6ca9676a9be9e89466dfe21b1998"
+recorded_at = "2026-12-24T03:37:42Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "adminSys-0.7.1 Twin .cgs closed to all but its account, twin-ready reads ACLs on Ubuntu, tw-serve finds pixi on RHEL, new sandbox tests of the real apply\nAccessProfiles dropped with no run on MOLO1, its closure moves to Htb1Takeover\nRan on an Ubuntu workstation only, on fakes and in the sandbox (722 tests), nothing run on a real host",
+]
+state_id = "state(6ecc3b5f5c30622f7b3386fa76c1894f38c7ac17f95033b1b92dc79152bab7c8)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:a2c0c6901baf8d36da9d3e73b2971763ffd8c5d657460650493f3cbe7c03680e"
+entry_hash = "sha256:82429bba2bb7c3638adbba6be1a69615818c384a934f713396611b4a16c5491a"
+environment = "env(b223daa7bbf396114080cf14f8abd159f6afa0e810f5fda87cab17e8b2edf754)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"
