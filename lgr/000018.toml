@@ -1,0 +1,23 @@
+[entry]
+seq = 18
+prev = "sha256:d01710b9dc12b9af67651607ad328f963d36be5116d7e427d5df4f0b5e441fce"
+recorded_at = "2026-12-24T03:20:52Z"
+command = "commit"
+argv = [
+    "commit",
+    "--all",
+    "HydrologicalTwinBetaSeries-0.7.1 htbs tw-connect no longer runs ssh-copy-id: a GATE takes no password, so an unknown key prints the request for ORX at once\nThe tutorial has no password step and the docs say htbs asks the GATE as your own login\nA ticket for adminSys says that docs/tw-connect.md changed",
+]
+state_id = "state(a3e89b19861b4ccd75eb6aab5e1620e07a51544a159d383cdfff08901f124b83)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:56cebad3bc3e85f23ca7e71c9cd0cbcaecca214cb940d4d649d5ac64185af70b"
+entry_hash = "sha256:37456fa9c8697ed6ec4582b35ee6c26402c816274521a488c8e4a54c778e4a95"
+environment = "env(e71a0ab84b121cbdad44680a3df5b94b81d86de9022c1824d488e108734c92fc)"
+
+[entry.toolchain]
+cgitsync = "9.7.0"
+dvc = "none"
+git = "git version 2.55.0"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

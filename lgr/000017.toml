@@ -1,0 +1,22 @@
+[entry]
+seq = 17
+prev = "sha256:2076f4be22773609aeb5be8ebddf1a91e9b6b0525c11fddc021f10ff12f933b8"
+recorded_at = "2026-12-24T03:05:34Z"
+command = "clone"
+argv = [
+    "bootstrap",
+    ".config/htbs-dev-beta.cgs",
+]
+state_id = "state(210b9ae22601dc722b934f2697576c7145698f3743977674d562f15949fa075e)"
+state_dir = "state"
+outcome = "ok"
+commit_log = ""
+entry_hash = "sha256:d01710b9dc12b9af67651607ad328f963d36be5116d7e427d5df4f0b5e441fce"
+environment = "env(0a63a0718f8454829a457be766837986356ef7e4d203499ba4ff1b770b14cd89)"
+
+[entry.toolchain]
+cgitsync = "9.7.0"
+dvc = "none"
+git = "git version 2.55.0"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

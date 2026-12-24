@@ -1,0 +1,29 @@
+[[commit]]
+entry = 18
+repository = ".localSpec"
+repo_id = "root:.agent/.local/.localSpec"
+scope = "private"
+branch = "HydrologicalTwinBetaSeries_HT-BETA"
+sha = "d920e22b0ce6407abcd63a4e745010a232a03325"
+message = "HydrologicalTwinBetaSeries-0.7.1 htbs tw-connect no longer runs ssh-copy-id: a GATE takes no password, so an unknown key prints the request for ORX at once\nThe tutorial has no password step and the docs say htbs asks the GATE as your own login\nA ticket for adminSys says that docs/tw-connect.md changed"
+authored_at = "2026-12-24T04:20:51+01:00"
+
+[[commit]]
+entry = 18
+repository = ".dev"
+repo_id = "root:.agent/.local/.dev"
+scope = "private"
+branch = "HydrologicalTwinBetaSeries_HT-BETA"
+sha = "3191180e36f628d936917acb7b5efcf48fe568a9"
+message = "HydrologicalTwinBetaSeries-0.7.1 htbs tw-connect no longer runs ssh-copy-id: a GATE takes no password, so an unknown key prints the request for ORX at once\nThe tutorial has no password step and the docs say htbs asks the GATE as your own login\nA ticket for adminSys says that docs/tw-connect.md changed"
+authored_at = "2026-12-24T04:20:51+01:00"
+
+[[commit]]
+entry = 18
+repository = "HydrologicalTwinBetaSeries"
+repo_id = "root"
+scope = "project"
+branch = "HT-BETA"
+sha = "a9d7b0b9d5913faad0e2506c44cf4cda0183be0a"
+message = "HydrologicalTwinBetaSeries-0.7.1 htbs tw-connect no longer runs ssh-copy-id: a GATE takes no password, so an unknown key prints the request for ORX at once\nThe tutorial has no password step and the docs say htbs asks the GATE as your own login\nA ticket for adminSys says that docs/tw-connect.md changed"
+authored_at = "2026-12-24T04:20:51+01:00"
