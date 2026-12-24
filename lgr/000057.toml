@@ -1,0 +1,24 @@
+[entry]
+seq = 57
+prev = "sha256:68c203f8084f2a543373a227986b0e2d5de378462e319ffa049d096dc27b7a22"
+recorded_at = "2026-12-24T03:08:08Z"
+command = "commit"
+argv = [
+    "commit",
+    "-m",
+    "MetaDevSpace-1.0.0 Clean-up: the README and DevTickets README point to sections 2 and 3 of the roadmap and say the tree is installed, cgs-local-variables moved to the hosted pile of ht-synthcase-1; no version moved",
+    "--all",
+]
+state_id = "state(90f16573b33c6b614b25e1495b1d1adab66819e237643f27ba977137edb9cd97)"
+state_dir = "state"
+outcome = "ok"
+commit_log = "sha256:a4b6eab8644e21cf69572f7d37da088c54236577c6466004219a9d13dd1f5481"
+entry_hash = "sha256:ff1310ef1c17ff9ef4ee4da06e3d92463a0f5912687f14889dcc0132484a186d"
+environment = "env(5bfac66c61eb33d793ccf2b73eb2634de9c92fe81806fb9745ebe91e1d9bfedc)"
+
+[entry.toolchain]
+cgitsync = "9.6.0"
+dvc = "none"
+git = "git version 2.56.1"
+git-lfs = "none"
+pixi = "pixi 0.66.0"

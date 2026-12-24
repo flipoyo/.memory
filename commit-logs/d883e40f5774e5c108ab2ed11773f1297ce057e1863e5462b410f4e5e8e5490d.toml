@@ -7,3 +7,13 @@ branch = "MetaDevSpace_HT-BETA"
 sha = "cf84290e47314a405ad0c10c75dea1ba419f6a63"
 message = "MetaDevSpace-1.0.0 merge request poc-twin: transferred to HydrologicalTwinBetaSeries and closed here"
 authored_at = "2026-12-23T15:46:06+01:00"
+
+[[published]]
+entry = 56
+repository = ".dev"
+sha = "cf84290e47314a405ad0c10c75dea1ba419f6a63"
+remote = "github:flipoyo/.dev"
+ref = "refs/heads/MetaDevSpace_HT-BETA"
+at = "2026-12-24T02:52:40+00:00"
+remote_commit = "37c6110a221c9bf5f92c5159e94412a3184a5a81"
+observed_at = "2026-12-24T02:52:40+00:00"
